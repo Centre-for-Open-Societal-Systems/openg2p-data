@@ -5,21 +5,27 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "FEMALE",
-      "value_code": "FEMALE",
+      "value_id": "Female",
+      "value_code": "Female",
       "value_display": "Female",
       "sort_order": 1,
       "roles": [
         "female"
       ],
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "value": "female"
+      }
     },
     {
-      "value_id": "MALE",
-      "value_code": "MALE",
+      "value_id": "Male",
+      "value_code": "Male",
       "value_display": "Male",
       "sort_order": 2,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "value": "male"
+      }
     },
     {
       "value_id": "OTHER",
@@ -35,5 +41,16 @@
       "sort_order": 4,
       "display_i18n": {}
     }
-  ]
+  ],
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "value": {
+        "type": "string",
+        "title": "Value",
+        "description": "From Gen1"
+      }
+    },
+    "additionalProperties": false
+  }
 }

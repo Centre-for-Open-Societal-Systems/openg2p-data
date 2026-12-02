@@ -6,20 +6,40 @@
   "is_hierarchical": false,
   "attribute_schema": {
     "type": "object",
+    "required": [
+      "species"
+    ],
     "properties": {
+      "source": {
+        "type": "string",
+        "title": "Source"
+      },
       "species": {
         "type": "string",
-        "x-list-ref": "LIVESTOCK_TYPE",
-        "title": "Species"
+        "title": "Species",
+        "x-list-ref": "LIVESTOCK_TYPE"
+      },
+      "breed_code": {
+        "type": "string",
+        "title": "Breed Code"
       },
       "breed_type": {
         "type": "string",
         "title": "Breed type"
+      },
+      "abbreviation": {
+        "type": "string",
+        "title": "Abbreviation"
+      },
+      "in_etlits_registry": {
+        "type": "boolean",
+        "title": "In ET-LITS Registry"
+      },
+      "in_national_standard": {
+        "type": "boolean",
+        "title": "In National Standard"
       }
     },
-    "required": [
-      "species"
-    ],
     "additionalProperties": false
   },
   "values": [
@@ -30,8 +50,13 @@
       "sort_order": 1,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.01",
+        "breed_type": "Indigenous",
+        "abbreviation": "ABE",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -41,8 +66,13 @@
       "sort_order": 2,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.02",
+        "breed_type": "Indigenous",
+        "abbreviation": "ABI",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -52,8 +82,13 @@
       "sort_order": 3,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.03",
+        "breed_type": "Indigenous",
+        "abbreviation": "ADW",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -63,8 +98,13 @@
       "sort_order": 4,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.04",
+        "breed_type": "Indigenous",
+        "abbreviation": "AFA",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -74,8 +114,13 @@
       "sort_order": 5,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.05",
+        "breed_type": "Indigenous",
+        "abbreviation": "AMB",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -85,8 +130,13 @@
       "sort_order": 6,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.06",
+        "breed_type": "Indigenous",
+        "abbreviation": "ARA",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -96,8 +146,13 @@
       "sort_order": 7,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.07",
+        "breed_type": "Indigenous",
+        "abbreviation": "ARS",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -107,8 +162,13 @@
       "sort_order": 8,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.08",
+        "breed_type": "Indigenous",
+        "abbreviation": "BAL",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -118,8 +178,13 @@
       "sort_order": 9,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.09",
+        "breed_type": "Indigenous",
+        "abbreviation": "BEGc",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -129,8 +194,13 @@
       "sort_order": 10,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.10",
+        "breed_type": "Indigenous",
+        "abbreviation": "BOR",
+        "in_etlits_registry": true,
+        "in_national_standard": true
       }
     },
     {
@@ -140,8 +210,13 @@
       "sort_order": 11,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.11",
+        "breed_type": "Indigenous",
+        "abbreviation": "FOG",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -151,8 +226,13 @@
       "sort_order": 12,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.12",
+        "breed_type": "Indigenous",
+        "abbreviation": "GOF",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -162,8 +242,13 @@
       "sort_order": 13,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.13",
+        "breed_type": "Indigenous",
+        "abbreviation": "GUR",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -173,8 +258,13 @@
       "sort_order": 14,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.14",
+        "breed_type": "Indigenous",
+        "abbreviation": "HAM",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -184,8 +274,13 @@
       "sort_order": 15,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.15",
+        "breed_type": "Indigenous",
+        "abbreviation": "HAR",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -195,8 +290,13 @@
       "sort_order": 16,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.16",
+        "breed_type": "Indigenous",
+        "abbreviation": "HORc",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -206,8 +306,13 @@
       "sort_order": 17,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.17",
+        "breed_type": "Indigenous",
+        "abbreviation": "JEM",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -217,8 +322,13 @@
       "sort_order": 18,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.18",
+        "breed_type": "Indigenous",
+        "abbreviation": "JID",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -228,8 +338,13 @@
       "sort_order": 19,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.19",
+        "breed_type": "Indigenous",
+        "abbreviation": "JIJ",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -239,8 +354,13 @@
       "sort_order": 20,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.20",
+        "breed_type": "Indigenous",
+        "abbreviation": "MED",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -250,8 +370,13 @@
       "sort_order": 21,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.21",
+        "breed_type": "Indigenous",
+        "abbreviation": "MUR",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -261,8 +386,13 @@
       "sort_order": 22,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.22",
+        "breed_type": "Indigenous",
+        "abbreviation": "OGA",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -272,8 +402,13 @@
       "sort_order": 23,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.23",
+        "breed_type": "Indigenous",
+        "abbreviation": "RAY-A",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -283,8 +418,13 @@
       "sort_order": 24,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.24",
+        "breed_type": "Indigenous",
+        "abbreviation": "SHE",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -294,8 +434,13 @@
       "sort_order": 25,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.01.25",
+        "breed_type": "Indigenous",
+        "abbreviation": "SMA",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -305,8 +450,13 @@
       "sort_order": 26,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.02.01",
+        "breed_type": "Exotic",
+        "abbreviation": "HOL",
+        "in_etlits_registry": true,
+        "in_national_standard": true
       }
     },
     {
@@ -316,8 +466,13 @@
       "sort_order": 27,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.02.02",
+        "breed_type": "Exotic",
+        "abbreviation": "JER",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -327,8 +482,13 @@
       "sort_order": 28,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.02.03",
+        "breed_type": "Exotic",
+        "abbreviation": "SIM",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -338,8 +498,13 @@
       "sort_order": 29,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.02.04",
+        "breed_type": "Exotic",
+        "abbreviation": "AYR",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -349,8 +514,13 @@
       "sort_order": 30,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.03.02.01-01.16",
+        "breed_type": "Cross",
+        "abbreviation": "HOL-HOR",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -360,8 +530,13 @@
       "sort_order": 31,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.03.02.02-01.07",
+        "breed_type": "Cross",
+        "abbreviation": "JER-ARS",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -371,8 +546,13 @@
       "sort_order": 32,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.03.02.02-01.16",
+        "breed_type": "Cross",
+        "abbreviation": "JER-HOR",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -382,8 +562,13 @@
       "sort_order": 33,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.03.02.03-01.10",
+        "breed_type": "Cross",
+        "abbreviation": "SIM-BOR",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -393,8 +578,13 @@
       "sort_order": 34,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "cattle",
+        "breed_code": "1.03.02.03-01.16",
+        "breed_type": "Cross",
+        "abbreviation": "SIM-HOR",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -404,8 +594,13 @@
       "sort_order": 35,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.01",
+        "breed_type": "Indigenous",
+        "abbreviation": "ABEg",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -415,8 +610,13 @@
       "sort_order": 36,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.02",
+        "breed_type": "Indigenous",
+        "abbreviation": "AFAg",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -426,8 +626,13 @@
       "sort_order": 37,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.03",
+        "breed_type": "Indigenous",
+        "abbreviation": "AGE",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -437,8 +642,13 @@
       "sort_order": 38,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.04",
+        "breed_type": "Indigenous",
+        "abbreviation": "ARA",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -448,8 +658,13 @@
       "sort_order": 39,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.05",
+        "breed_type": "Indigenous",
+        "abbreviation": "ARS-BAL",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -459,8 +674,13 @@
       "sort_order": 40,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.06",
+        "breed_type": "Indigenous",
+        "abbreviation": "BEGg",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -470,8 +690,13 @@
       "sort_order": 41,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.07",
+        "breed_type": "Indigenous",
+        "abbreviation": "CEN-HIG",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -481,8 +706,13 @@
       "sort_order": 42,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.08",
+        "breed_type": "Indigenous",
+        "abbreviation": "FEL",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -492,8 +722,13 @@
       "sort_order": 43,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.09",
+        "breed_type": "Indigenous",
+        "abbreviation": "GUM",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -503,8 +738,13 @@
       "sort_order": 44,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.10",
+        "breed_type": "Indigenous",
+        "abbreviation": "HAR-HIG",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -514,8 +754,13 @@
       "sort_order": 45,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.11",
+        "breed_type": "Indigenous",
+        "abbreviation": "KEF",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -525,8 +770,13 @@
       "sort_order": 46,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.12",
+        "breed_type": "Indigenous",
+        "abbreviation": "ILLg",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -536,8 +786,13 @@
       "sort_order": 47,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.13",
+        "breed_type": "Indigenous",
+        "abbreviation": "LON-EAR-SOM",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -547,8 +802,13 @@
       "sort_order": 48,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.14",
+        "breed_type": "Indigenous",
+        "abbreviation": "MAE",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -558,8 +818,13 @@
       "sort_order": 49,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.15",
+        "breed_type": "Indigenous",
+        "abbreviation": "SHO-EAR-SOM",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -569,8 +834,12 @@
       "sort_order": 50,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.16",
+        "breed_type": "Indigenous",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -580,8 +849,13 @@
       "sort_order": 51,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.17",
+        "breed_type": "Indigenous",
+        "abbreviation": "WES-LOW",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -591,8 +865,13 @@
       "sort_order": 52,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.18",
+        "breed_type": "Indigenous",
+        "abbreviation": "WID",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -602,8 +881,12 @@
       "sort_order": 53,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.01.19",
+        "breed_type": "Indigenous",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -613,8 +896,13 @@
       "sort_order": 54,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.02.01",
+        "breed_type": "Exotic",
+        "abbreviation": "ANG-N",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -624,8 +912,13 @@
       "sort_order": 55,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.02.02",
+        "breed_type": "Exotic",
+        "abbreviation": "TOG",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -635,8 +928,13 @@
       "sort_order": 56,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.03.02.01-01.10",
+        "breed_type": "Cross",
+        "abbreviation": "ANG-N-HAR-HIG",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -646,8 +944,13 @@
       "sort_order": 57,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.03.02.01-01.13",
+        "breed_type": "Cross",
+        "abbreviation": "ANG-N-LON-EAR-SOM",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -657,8 +960,13 @@
       "sort_order": 58,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "goat",
+        "breed_code": "2.03.02.02-01.10",
+        "breed_type": "Cross",
+        "abbreviation": "TOG-HAR-HIG",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -668,8 +976,13 @@
       "sort_order": 59,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.01",
+        "breed_type": "Indigenous",
+        "abbreviation": "ABEs",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -679,8 +992,13 @@
       "sort_order": 60,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.02",
+        "breed_type": "Indigenous",
+        "abbreviation": "AFAs",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -690,8 +1008,13 @@
       "sort_order": 61,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.03",
+        "breed_type": "Indigenous",
+        "abbreviation": "ARSs",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -701,8 +1024,13 @@
       "sort_order": 62,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.04",
+        "breed_type": "Indigenous",
+        "abbreviation": "BEGs",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -712,8 +1040,13 @@
       "sort_order": 63,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.05",
+        "breed_type": "Indigenous",
+        "abbreviation": "BEG-DEG",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -723,8 +1056,13 @@
       "sort_order": 64,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.06",
+        "breed_type": "Indigenous",
+        "abbreviation": "BLA-HEA-SOM",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -734,8 +1072,13 @@
       "sort_order": 65,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.07",
+        "breed_type": "Indigenous",
+        "abbreviation": "BON",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -745,8 +1088,13 @@
       "sort_order": 66,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.08",
+        "breed_type": "Indigenous",
+        "abbreviation": "DAN",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -756,8 +1104,13 @@
       "sort_order": 67,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.09",
+        "breed_type": "Indigenous",
+        "abbreviation": "FAR",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -767,8 +1120,13 @@
       "sort_order": 68,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.10",
+        "breed_type": "Indigenous",
+        "abbreviation": "HORs",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -778,8 +1136,13 @@
       "sort_order": 69,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.11",
+        "breed_type": "Indigenous",
+        "abbreviation": "ILLs",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -789,8 +1152,13 @@
       "sort_order": 70,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.12",
+        "breed_type": "Indigenous",
+        "abbreviation": "MEN",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -800,8 +1168,13 @@
       "sort_order": 71,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.01.13",
+        "breed_type": "Indigenous",
+        "abbreviation": "TUK",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -811,8 +1184,13 @@
       "sort_order": 72,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.02.01",
+        "breed_type": "Exotic",
+        "abbreviation": "AWA",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -822,8 +1200,13 @@
       "sort_order": 73,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.02.02",
+        "breed_type": "Exotic",
+        "abbreviation": "BLE-DU-MAI",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -833,8 +1216,13 @@
       "sort_order": 74,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.02.03",
+        "breed_type": "Exotic",
+        "abbreviation": "COR",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -844,8 +1232,13 @@
       "sort_order": 75,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.02.04",
+        "breed_type": "Exotic",
+        "abbreviation": "DOR",
+        "in_etlits_registry": true,
+        "in_national_standard": true
       }
     },
     {
@@ -855,8 +1248,13 @@
       "sort_order": 76,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.02.05",
+        "breed_type": "Exotic",
+        "abbreviation": "HAMs",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -866,8 +1264,13 @@
       "sort_order": 77,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.02.06",
+        "breed_type": "Exotic",
+        "abbreviation": "MER",
+        "in_etlits_registry": true,
+        "in_national_standard": true
       }
     },
     {
@@ -877,8 +1280,13 @@
       "sort_order": 78,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Exotic"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.02.07",
+        "breed_type": "Exotic",
+        "abbreviation": "ROM",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -888,8 +1296,13 @@
       "sort_order": 79,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.03.02.01-01.12",
+        "breed_type": "Cross",
+        "abbreviation": "AWA-MEN",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -899,8 +1312,13 @@
       "sort_order": 80,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.03.02.02-01.12",
+        "breed_type": "Cross",
+        "abbreviation": "BLE-DU-MAI-MEN",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -910,8 +1328,13 @@
       "sort_order": 81,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.03.02.04-01.12",
+        "breed_type": "Cross",
+        "abbreviation": "DOR-MEN",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -921,8 +1344,13 @@
       "sort_order": 82,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.03.02.05-01.12",
+        "breed_type": "Cross",
+        "abbreviation": "HAM-MEN",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -932,8 +1360,13 @@
       "sort_order": 83,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_SHEEP",
-        "breed_type": "Cross"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "sheep",
+        "breed_code": "3.03.02.07-01.12",
+        "breed_type": "Cross",
+        "abbreviation": "ROM-MEN",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -943,8 +1376,13 @@
       "sort_order": 84,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CAMEL",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "camel",
+        "breed_code": "4.01.01",
+        "breed_type": "Indigenous",
+        "abbreviation": "AMI",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -954,8 +1392,13 @@
       "sort_order": 85,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CAMEL",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "camel",
+        "breed_code": "4.01.02",
+        "breed_type": "Indigenous",
+        "abbreviation": "GEL",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -965,8 +1408,13 @@
       "sort_order": 86,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CAMEL",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "camel",
+        "breed_code": "4.01.03",
+        "breed_type": "Indigenous",
+        "abbreviation": "HOO",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -976,8 +1424,13 @@
       "sort_order": 87,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CAMEL",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "camel",
+        "breed_code": "4.01.04",
+        "breed_type": "Indigenous",
+        "abbreviation": "JIJc",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -987,8 +1440,13 @@
       "sort_order": 88,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CAMEL",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "camel",
+        "breed_code": "4.01.05",
+        "breed_type": "Indigenous",
+        "abbreviation": "LIB",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -998,8 +1456,13 @@
       "sort_order": 89,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CAMEL",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "camel",
+        "breed_code": "4.01.06",
+        "breed_type": "Indigenous",
+        "abbreviation": "MIL",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -1009,8 +1472,13 @@
       "sort_order": 90,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CAMEL",
-        "breed_type": "Indigenous"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "camel",
+        "breed_code": "4.01.07",
+        "breed_type": "Indigenous",
+        "abbreviation": "SHI",
+        "in_etlits_registry": false,
+        "in_national_standard": true
       }
     },
     {
@@ -1020,8 +1488,11 @@
       "sort_order": 91,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_GOAT",
-        "breed_type": "Exotic"
+        "source": "ET-LITS registry",
+        "species": "goat",
+        "breed_type": "Exotic",
+        "in_etlits_registry": true,
+        "in_national_standard": false
       }
     },
     {
@@ -1031,8 +1502,11 @@
       "sort_order": 92,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CATTLE",
-        "breed_type": "Exotic"
+        "source": "ET-LITS registry",
+        "species": "cattle",
+        "breed_type": "Exotic",
+        "in_etlits_registry": true,
+        "in_national_standard": false
       }
     },
     {
@@ -1042,8 +1516,11 @@
       "sort_order": 93,
       "display_i18n": {},
       "attributes": {
-        "species": "LSTK_CAMEL",
-        "breed_type": "Indigenous"
+        "source": "ET-LITS registry",
+        "species": "camel",
+        "breed_type": "Indigenous",
+        "in_etlits_registry": true,
+        "in_national_standard": false
       }
     }
   ]

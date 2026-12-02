@@ -34,3 +34,9 @@ where `x-list-ref` names another list (a crop's `category` is a `CROP_CATEGORY`
 code; a variety's `crop` is a `CROP_COMMODITY` code). `validate_pack.py` checks
 them. On an existing install, approve the `CROP_COMMODITY` draft before
 `SEED_VARIETY`'s, whose varieties refer to the new crops.
+
+ETH-OAN also carries the COSS enrichment that used to be applied with SQL: Ethio-Seed / MoA fields
+on `CROP_COMMODITY` (`es_code`, `known_for`, `isolation_distance`, …), `CROP_CATEGORY`,
+`AGRO_ECOLOGICAL_ZONE`, `SEED_TYPE`, `SEED_VARIETY` and the livestock lists, `certification_status`
+on the catalogues, and `INPUT_CATALOG` (`input_catalog.json`, agricultural inputs). Codes are the
+Gen1 codes where Gen1 has the value (`scripts/packs/apply_gen1_alignment.py`).

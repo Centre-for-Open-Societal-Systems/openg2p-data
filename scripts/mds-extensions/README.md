@@ -1,5 +1,12 @@
 # MDS COSS extensions (SQL)
 
+> **Reference data is not seeded with SQL.** The lists, schemas and values these files used to write
+> are in the ETH-OAN pack JSON now (`packs/ETH-OAN/codelists/`, `packs/ETH-OAN/domains/agriculture/`,
+> including `input_catalog.json` and the Ethio-Seed / MoA fields), loaded by the official pack loader,
+> which opens a DRAFT for every changed list. The `mds_id` and certification triggers are installed by
+> the Master Data API hook (COSS mds repo, `sitecustomize.py`). `01` and `02` are kept only for a
+> database seeded before that; add new data to the pack JSON, never here.
+
 Database changes the COSS Master Data Service extension applies on top of the **ETH** country
 pack. They extend the pack's own lists in place (no `*_CATALOG` copies). Run them after the pack
 has been loaded (`load_geo_pack.py --load geo,codelists --domains agriculture`), in this order:
