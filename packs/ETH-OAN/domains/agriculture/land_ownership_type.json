@@ -26,16 +26,10 @@
       "display_i18n": {}
     },
     {
-      "value_id": "hybrid",
-      "value_code": "hybrid",
-      "value_display": "Hybrid",
-      "sort_order": 4
-    },
-    {
       "value_id": "family_gift",
       "value_code": "family_gift",
       "value_display": "Family gift",
-      "sort_order": 5
+      "sort_order": 4
     }
   ]
 }

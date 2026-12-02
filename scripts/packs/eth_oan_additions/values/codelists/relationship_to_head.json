@@ -1,5 +1,5 @@
 {
-  "description": "The value that carries the head_of_household role, which the pack contract requires and the base list no longer has. The farmer registry marks the head with Is Head; Self is accepted only for that member. Gen1's other relationships are added beside the base list's; Gen1's Head is SELF.",
+  "description": "The value that carries the head_of_household role, which the pack contract requires and the base list no longer has. The farmer registry marks the head with Is Head; Self is accepted only for that member. Gen1's relationships map to the base list's values (Head: SELF, Wife/Husband - Head: SPOUSE, Son/Daughter: CHILD, Other: OTHER_RELATIVE); the registry accepts only those.",
   "values": [
     {
       "value_id": "SELF",
@@ -12,51 +12,6 @@
       "display_i18n": {},
       "attributes": {
         "is_unique": true
-      }
-    },
-    {
-      "value_id": "Wife - Head",
-      "value_code": "Wife - Head",
-      "value_display": "Wife - Head",
-      "sort_order": 8,
-      "attributes": {
-        "is_unique": false
-      }
-    },
-    {
-      "value_id": "Husband - Head",
-      "value_code": "Husband - Head",
-      "value_display": "Husband - Head",
-      "sort_order": 9,
-      "attributes": {
-        "is_unique": false
-      }
-    },
-    {
-      "value_id": "Son",
-      "value_code": "Son",
-      "value_display": "Son",
-      "sort_order": 10,
-      "attributes": {
-        "is_unique": false
-      }
-    },
-    {
-      "value_id": "Daughter",
-      "value_code": "Daughter",
-      "value_display": "Daughter",
-      "sort_order": 11,
-      "attributes": {
-        "is_unique": false
-      }
-    },
-    {
-      "value_id": "Other",
-      "value_code": "Other",
-      "value_display": "Other",
-      "sort_order": 12,
-      "attributes": {
-        "is_unique": false
       }
     }
   ]
