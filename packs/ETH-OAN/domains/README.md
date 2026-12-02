@@ -38,7 +38,8 @@ them. On an existing install, approve the `CROP_COMMODITY` draft before
 ETH-OAN also carries the COSS enrichment that used to be applied with SQL: Ethio-Seed / MoA fields
 on `CROP_COMMODITY` (`es_code`, `known_for`, `isolation_distance`, …), `CROP_CATEGORY`,
 `AGRO_ECOLOGICAL_ZONE`, `SEED_TYPE`, `SEED_VARIETY` and the livestock lists, `certification_status`
-on the catalogues, and `INPUT_CATALOG` (`input_catalog.json`, agricultural inputs). Codes are the
-Gen1 codes where Gen1 has the value. All of it comes from `scripts/packs/eth_oan_additions/`
-(`recodes/` for the Gen1 codes, `removals/` for crops this pack does not offer); rebuild with
+on the catalogues, and `INPUT_CATALOG` (`input_catalog.json`, agricultural inputs). Gen1 values that
+`ETH` lacks are added with Gen1's codes; a value `ETH` already has keeps its code, so registries
+and stored records are unaffected (`scripts/packs/sources/gen1_alignment/crosswalk.csv` pairs the
+two). All of it comes from `scripts/packs/eth_oan_additions/`; rebuild with
 `build_eth_oan_pack.py`, never edit these files by hand.

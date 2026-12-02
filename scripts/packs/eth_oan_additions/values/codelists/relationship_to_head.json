@@ -1,9 +1,10 @@
 {
+  "description": "The value that carries the head_of_household role, which the pack contract requires and the base list no longer has. The farmer registry marks the head with Is Head; Self is accepted only for that member. Gen1's other relationships are added beside the base list's; Gen1's Head is SELF.",
   "values": [
     {
-      "value_id": "Head",
-      "value_code": "Head",
-      "value_display": "Head",
+      "value_id": "SELF",
+      "value_code": "SELF",
+      "value_display": "Head of household",
       "sort_order": 1,
       "roles": [
         "head_of_household"

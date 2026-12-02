@@ -8,7 +8,7 @@
       "display_i18n": {},
       "attributes": {
         "es_code": "97",
-        "category": "cereals",
+        "category": "CROPCAT_CEREAL",
         "known_for": "Forage",
         "description": "Avena sativa",
         "scientific_name": "Avena sativa L.",
@@ -25,7 +25,7 @@
       "display_i18n": {},
       "attributes": {
         "es_code": "96",
-        "category": "pulses",
+        "category": "CROPCAT_FOOD_LEGUME",
         "known_for": "Forage",
         "description": "Cajanus cajan L.)",
         "scientific_name": "Cajanus cajan (L.) Millsp.",
@@ -75,7 +75,7 @@
       "value_display": "Wheat",
       "sort_order": 126,
       "attributes": {
-        "category": "cereals",
+        "category": "CROPCAT_CEREAL",
         "certification_status": "CERTIFIED"
       }
     },
@@ -86,7 +86,7 @@
       "sort_order": 127,
       "attributes": {
         "es_code": "4",
-        "category": "cereals",
+        "category": "CROPCAT_CEREAL",
         "known_for": "The crop is now grown worldwide with  greater concentration in temperate areas and high altitudes of the  tropics and subtropics",
         "description": "Hordeum vulgare",
         "isolation_distance": 0,
@@ -126,7 +126,7 @@
       "sort_order": 131,
       "attributes": {
         "es_code": "5",
-        "category": "cereals",
+        "category": "CROPCAT_CEREAL",
         "known_for": "The major (90%) raw material for beer  production. Characterized as two-rowed and six rowed barley in  which only the middle spiklet of each three produces seed, the other  two being sterile or male",
         "description": "Hordeum distichon",
         "isolation_distance": 0,
@@ -141,7 +141,7 @@
       "sort_order": 1008,
       "attributes": {
         "es_code": "8",
-        "category": "cereals",
+        "category": "CROPCAT_CEREAL",
         "known_for": "Soil acidity tolerant",
         "isolation_distance": 0,
         "certification_status": "CERTIFIED",
@@ -155,7 +155,7 @@
       "sort_order": 1018,
       "attributes": {
         "es_code": "18",
-        "category": "cereals",
+        "category": "CROPCAT_CEREAL",
         "known_for": "Food",
         "description": "Avena sativa",
         "scientific_name": "Avena sativa",

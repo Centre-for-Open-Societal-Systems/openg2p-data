@@ -62,9 +62,9 @@
     "additionalProperties": false
   },
   "values": {
-    "teff": {
+    "CROP_TEFF": {
       "es_code": "6",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "Tef is a gluten-free an important cereal crop in Ethiopia.",
       "description": "Tef is a gluten-free an important cereal crop in Ethiopia. It is the most adapted crop in the diverse\nagro-ecologies of the country.",
       "scientific_name": "Eragrostis tef",
@@ -75,7 +75,7 @@
     },
     "CROP_QUINOA": {
       "es_code": "17",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "Gibito",
       "description": "Chenopodium quinoa Willd",
       "scientific_name": "Chenopodium quinoa Willd.",
@@ -85,7 +85,7 @@
     },
     "CROP_BREAD_WHEAT": {
       "es_code": "2",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "Specially for bread preparation ,  It is the major cereal crop",
       "description": "Bread Wheat is one of the major cereal crops in the Ethiopian highlands, which range\nbetween 6 and 16°N, 35 and 42°E, and from 1500 to 2800 m. \nAltitude plays an important role in the distribution of wheat production\nthrough its influence on rainfall, temperature, and diseases. In Arsi,\nBale and Shewa regions, the soil, moisture and disease conditions\nwithin the range of 1900-2300m altitude zone are favorable for the\nproduction of early and intermediate maturing varieties of bread wheat.",
       "scientific_name": "Triticum aestivum",
@@ -97,7 +97,7 @@
     },
     "CROP_DURUM_WHEAT": {
       "es_code": "3",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "To make spaghetti, macaroni and other  pastas.",
       "description": "Triticum turgidum var.durum . \nDurum or macaroni wheat is indigenous to Ethiopia and it has been\nunder cultivation since ancient times. Ethiopia is considered to be the\ncenter of genetic diversity of this crop. It is a tetraploid wheat species\nand traditionally grown on heavy black clay soils (Vertisols) of the\ncentral and northern highlands of Ethiopia between 1800-2800 meters\nabove sea level.",
       "scientific_name": "Triticum turgidum var. durum",
@@ -108,7 +108,7 @@
     },
     "CROP_TRITICALE": {
       "es_code": "12",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "Tolerant of soil acidity",
       "description": "X-Triticosecale",
       "scientific_name": "× Triticosecale",
@@ -118,7 +118,7 @@
     },
     "CROP_EMMER_WHEAT": {
       "es_code": "13",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "Maternal care",
       "description": "Triticum dicoccum",
       "scientific_name": "Triticum dicoccum",
@@ -128,7 +128,7 @@
     },
     "CROP_BUCKWHEAT": {
       "es_code": "14",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "Is a recent introduction  where its cultivation and use is new to Ethiopia",
       "description": "Buck wheat (Fagopyrum esculentum Monench) is a recent introduction\nwhere its cultivation and use is new to Ethiopia. It is relatively low\nyielder compared to other grain crops, however, its unique characters\nsuch as its ability to perform better relatively on poor soils and its quick\nmaturity, suiting areas with very short rains and as a catch crop where\nother crops failed or planting is delayed, makes it important.",
       "scientific_name": "Fagopyrum esculentum Moench",
@@ -137,9 +137,9 @@
       "preferred_ecological_zone": "AEZ_KOLLA",
       "num_field_inspection_needed": 3
     },
-    "malt_barley": {
+    "CROP_MALT_BARLEY": {
       "es_code": "5",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "The major (90%) raw material for beer  production. Characterized as two-rowed and six rowed barley in  which only the middle spiklet of each three produces seed, the other  two being sterile or male",
       "description": "Hordeum distichon",
       "scientific_name": "Hordeum vulgare",
@@ -147,9 +147,9 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "sorghum": {
+    "CROP_SORGHUM": {
       "es_code": "7",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "cultivated for its edible grain, Sweet sorghums are sorghum cultivars that are primarily grown for  foliage; they are shorter than those grown for grain.",
       "description": "Sorghum is one of the major crops produced in Ethiopia, and it is the\nfourth important crop in terms of area coverage and volume of\nproduction. It is adapted to a wide range of environment, and hence\ncan be produced in the high lands, medium altitude and low land areas.\nIt is widely produced more than any other crops, in the areas where\nthere is moisture stress.",
       "scientific_name": "Sorghum bicolor",
@@ -158,9 +158,9 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 4
     },
-    "finger_millet": {
+    "CROP_FINGER_MILLET": {
       "es_code": "10",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "Liquor",
       "description": "Eleusine coracana",
       "scientific_name": "Eleusine coracana",
@@ -170,7 +170,7 @@
     },
     "CROP_PEARL_MILLET": {
       "es_code": "15",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "production systems characterized by  drought, low soil fertility, and high temperature",
       "description": "Pennisetum glaucum (L.)R. Br.",
       "scientific_name": "Pennisetum glaucum (L.) R.Br.",
@@ -180,7 +180,7 @@
     },
     "CROP_FOXTAIL_MILLET": {
       "es_code": "16",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "It performs well in  soils with high salinity or low pH. Because of its tolerance to difficult  growing conditions, it can be grown in areas where other cereal crops,  such as maize or wheat, would not survive.",
       "description": "Setaria italic",
       "scientific_name": "Setaria italica",
@@ -188,9 +188,9 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "maize": {
+    "CROP_MAIZE": {
       "es_code": "1",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "Hybrid and Composite type which are used as staple food and others",
       "description": "It was introduced to Ethiopia in 16th or 17th century.  It is grown in most parts of the\nworld over a wide range of environmental conditions, ranging between\n500 latitudes north and south of equator. It also grows from sea level to\nover 3000 meters above sea level.\nIn Ethiopia, maize grows from moisture stress areas to high rainfall\nareas and from lowlands to the highlands. It is largely produced in\nWestern, Central, Southern and Eastern parts of the country",
       "scientific_name": "Zea mays L.",
@@ -200,9 +200,9 @@
       "preferred_ecological_zone": "AEZ_WEYNA_DEGA",
       "num_field_inspection_needed": 2
     },
-    "rice": {
+    "CROP_RICE": {
       "es_code": "9",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "Paddy Agriculture",
       "description": "Oryza sativa L. or Oryza glaberrima",
       "scientific_name": "Oryza sativa L. or Oryza glaberrima",
@@ -210,9 +210,9 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "faba_bean": {
+    "CROP_FABA_BEAN": {
       "es_code": "19",
-      "category": "cereals",
+      "category": "CROPCAT_CEREAL",
       "known_for": "It is widely used for food and has high protein content. Due to its  nitrogen fixing capacity it is used in crop rotation.",
       "description": "Vicia faba",
       "scientific_name": "Vicia faba",
@@ -220,9 +220,9 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 2
     },
-    "chickpea": {
+    "CROP_CHICKPEA": {
       "es_code": "22",
-      "category": "pulses",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "Two types of chickpea produced globally, namely desi and  kabuli chickpeas. Kabuli chickpeas have a larger cream-colored seed  with a thin seed coat whereas the desi type has a smaller",
       "description": "Cicer arietinum",
       "scientific_name": "Cicer arietinum",
@@ -230,9 +230,9 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 2
     },
-    "lentil": {
+    "CROP_LENTIL": {
       "es_code": "24",
-      "category": "pulses",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "Largely produced in the highland & semi-highland regions of the  country mainly on clay soil.",
       "description": "Lens culinaris.",
       "scientific_name": "Lens culinaris",
@@ -240,9 +240,9 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 2
     },
-    "field_pea": {
+    "CROP_FIELD_PEA": {
       "es_code": "20",
-      "category": "pulses",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "It is widely used for food because of its highest protein contents",
       "description": "Pisum sativum",
       "scientific_name": "Pisum sativum",
@@ -252,7 +252,7 @@
     },
     "CROP_DEKOKO": {
       "es_code": "21",
-      "category": "pulses",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "Dekoko is a pulse crop cultivated and developed in Ethiopia",
       "description": "Pisum sativum var. abyssinicum",
       "scientific_name": "Pisum sativum var. abyssinicum",
@@ -262,7 +262,7 @@
     },
     "CROP_COWPEA": {
       "es_code": "23",
-      "category": "pulses",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "Can be  grown in relatively infertile sandy soils with a minimum annual rainfall  of 200mm. It is a fast growing, drought resistant crop.",
       "description": "Vigna ungulculata",
       "scientific_name": "Vigna unguiculata",
@@ -270,9 +270,9 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 2
     },
-    "haricot_bean": {
+    "CROP_HARICOT_BEAN": {
       "es_code": "25",
-      "category": "pulses",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "Haricot bean also known as common bean is an herbaceous annual  plant domesticated independently in ancient Mesoamerica and the  Andes, and now grown worldwide for its edible bean, popular both dry  and as a green bean",
       "description": "Phaseolus vulgare",
       "scientific_name": "Phaseolus vulgaris",
@@ -282,7 +282,7 @@
     },
     "CROP_GRASS_PEA": {
       "es_code": "27",
-      "category": "pulses",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "It is the cheapest source of protein in the diets of most  people",
       "description": "Lathyrus sativus L.",
       "scientific_name": "Lathyrus sativus L.",
@@ -292,7 +292,7 @@
     },
     "CROP_MUNG_BEAN": {
       "es_code": "28",
-      "category": "pulses",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "Mung bean is an ancient and well-known crop in Asia. It is often  included in rice or wheat-based cropping systems in the tropics and  subtropics",
       "description": "Vigna radiata L",
       "scientific_name": "Vigna radiata L.",
@@ -302,7 +302,7 @@
     },
     "CROP_ADZUKI_BEAN": {
       "es_code": "114",
-      "category": "pulses",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "It is an annual bushy widely grown in  Japan and China for its seeds which are used as food and to produce a  flour",
       "description": "Adzuki bean (Vigna angularis)",
       "scientific_name": "Vigna angularis",
@@ -312,7 +312,7 @@
     },
     "CROP_LIMA_BEAN": {
       "es_code": "115",
-      "category": "pulses",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "The crop has deep rooted, drought tolerant and  wide environmental adaptation character. It has numerous uses like  animal feed, soil improvement, human food (immature and dry seeds)  and medicine.",
       "description": "Lima bean /butter bean (Phaseolus lunatus)",
       "scientific_name": "Phaseolus lunatus",
@@ -320,9 +320,9 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 2
     },
-    "nug": {
+    "CROP_NOUG": {
       "es_code": "30",
-      "category": "pulses",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "Noug is an oil-seed crop, indigenous to Ethiopia and holds significant  promise for improving rural livelihoods in Sub-Saharan Africa. The  species is used in intercropping systems, grows on poor but also  extremely wet soils, and contributes to soil conservation",
       "description": "Guizotia abyssinica L.",
       "isolation_distance": 600,
@@ -332,7 +332,7 @@
     },
     "CROP_LINSEED": {
       "es_code": "31",
-      "category": "oil_seeds",
+      "category": "CROPCAT_OILSEED",
       "known_for": "It is the second most important oil crop after Noug.",
       "description": "Linum usitatissimum L.",
       "scientific_name": "Linum usitatissimum L.",
@@ -342,7 +342,7 @@
     },
     "CROP_RAPESEED": {
       "es_code": "32",
-      "category": "oil_seeds",
+      "category": "CROPCAT_OILSEED",
       "known_for": "Ground seeds are used to grease a bread-baking clay pan,  cure certain ailments or stomach upsets and prepare beverages; the  leaves of young plants are good source of vegetable relish. The oil,  very often adulterated with the premium oil from noug is the  commercial product",
       "description": "Brassica spp.",
       "scientific_name": "Brassica napus",
@@ -352,7 +352,7 @@
     },
     "CROP_ETHIOPIAN_MUSTARD": {
       "es_code": "132",
-      "category": "oil_seeds",
+      "category": "CROPCAT_OILSEED",
       "known_for": "Ground seeds are used to grease a bread-baking clay pan,  cure certain ailments or stomach upsets and prepare beverages; the  leaves of young plants are good source of vegetable relish.",
       "description": "Ethiopian mustard \n(Brassica carinata Braun) known us 'Gomenzer' in Amharic, and the \nexotic rapeseed (Brassica napus). It is widely cultivated in the \nhighland and semi-highland parts of the country with altitudes ranging \nfrom 1800-2600 m.a.s.l.; and it prefers low temperature with average \nrainfall of 650 mm.",
       "scientific_name": "Brassica carinata",
@@ -361,9 +361,9 @@
       "preferred_ecological_zone": "AEZ_DEGA",
       "num_field_inspection_needed": 2
     },
-    "sunflower": {
+    "CROP_SUNFLOWER": {
       "es_code": "35",
-      "category": "oil_seeds",
+      "category": "CROPCAT_OILSEED",
       "known_for": "Sunflower oil, extracted from the seeds, is used for cooking, as carrier  oil and to produce margarine and bio-diesel, as it is cheaper than olive  oil.",
       "description": "Helianthus annuus",
       "scientific_name": "Helianthus annuus",
@@ -373,7 +373,7 @@
     },
     "CROP_SAFFLOWER": {
       "es_code": "36",
-      "category": "oil_seeds",
+      "category": "CROPCAT_OILSEED",
       "known_for": "This herb is  highly branched with many long sharp spines on the leaves. Plants are  generally 30 to150 cm tall with globular flower heads (capitula) and  commonly, brilliant yellow, orange or red flowers. It is widely grown  for its red or orange flower heads and seeds that yield valuable oil.",
       "description": "Carthamus tinctorius L.",
       "scientific_name": "Carthamus tinctorius L.",
@@ -381,9 +381,9 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 2
     },
-    "soybean": {
+    "CROP_SOYBEAN": {
       "es_code": "26",
-      "category": "pulses",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "Is classed as an oilseed and  pulse. Fat-free (defatted) soybean meal is a primary, low-cost, source  of protein for animal feeds and most prepackaged meals; soy vegetable  oil is another valuable product of processing the soybean crop",
       "description": "Glycine max",
       "scientific_name": "Glycine max",
@@ -391,9 +391,9 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 2
     },
-    "sesame": {
+    "CROP_SESAME": {
       "es_code": "33",
-      "category": "oil_seeds",
+      "category": "CROPCAT_OILSEED",
       "known_for": "Sesame is used for food. The dried seeds are eaten in soups and, mixed  with sugar, are a popular sweet in Africa and Asia. It is used as a salad  and cooking oil. The oil is also used in the manufacture of margarine  and compound cooking fats",
       "description": "Sesamum indicum.",
       "scientific_name": "Sesamum indicum",
@@ -404,7 +404,7 @@
     },
     "CROP_GROUNDNUT": {
       "es_code": "34",
-      "category": "oil_seeds",
+      "category": "CROPCAT_OILSEED",
       "known_for": "It is a major  cash crop and widely grown in all the tropical and sub tropical regions  of the world for direct use as food, oil, and high protein meal.",
       "description": "Arachis hypogaea",
       "scientific_name": "Arachis hypogaea",
@@ -422,7 +422,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "banana": {
+    "CROP_BANANA": {
       "es_code": "80",
       "category": "fruits",
       "known_for": "There are two types of banana, namely dessert and cooking types.  Banana flowers in about 9-12 months and the fruits mature in about 3-4  months. Hence the crop would be ready for harvest in 12 - 16 months  after planting depending on the variety. The yield is roughly 30 - 40  tons/ha.",
@@ -432,7 +432,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "mango": {
+    "CROP_MANGO": {
       "es_code": "81",
       "category": "fruits",
       "known_for": "Mango is a fruit of frost free tropical  and warmer sub-tropical climates. Nowadays it is produced more than  any other fruit crop around the world.",
@@ -442,7 +442,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "pineapple": {
+    "CROP_PINEAPPLE": {
       "es_code": "82",
       "category": "fruits",
       "known_for": "Pineapple is an herbaceous short-lived perennial plant which  grows to 1.0 to 1.5 meters tall. The plant only produces one fruit and  then dies. Commercially suckers that appear around the base are  cultivated",
@@ -452,7 +452,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "avocado": {
+    "CROP_AVOCADO": {
       "es_code": "84",
       "category": "fruits",
       "known_for": "Avocados are loaded with nutrients such as dietary fiber, vitamin B6,  vitamin C, vitamin E, potassium, magnesium, and folate. They're also  cholesterol and sodium free. Avocados contain 60% more potassium  per ounce than bananas. This fruit is an excellent source of  monounsaturated fat.",
@@ -463,7 +463,7 @@
       "preferred_ecological_zone": "AEZ_WEYNA_DEGA",
       "num_field_inspection_needed": 0
     },
-    "papaya": {
+    "CROP_PAPAYA": {
       "category": "fruits",
       "scientific_name": "Carica papaya L.",
       "certification_status": "CERTIFIED"
@@ -478,7 +478,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "garlic": {
+    "CROP_GARLIC": {
       "es_code": "47",
       "category": "vegetables",
       "known_for": "Garlic is used as a seasoning in many foods worldwide, without garlic  many of our popular dishes would lack the flavor and character that  make them favorites. Garlic's volatile oil has many sulfur containing  compounds that are responsible for the strong odor, its distinctive  flavor and pungency as well as for its healthful benefits.  Medicinal activity seems to be highest in fresh garlic or garlic oil with  high allicin content.",
@@ -488,7 +488,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "shallot": {
+    "CROP_SHALLOT": {
       "es_code": "49",
       "category": "vegetables",
       "known_for": "widely cultivated as a source of income by  peasant farmers in many parts of the Ethiopia. They have a wide range  of climatic and soil adaptation and are cultivated both under rain-fed  and irrigated conditions. They are grown primarily for the bulb,  although the green tops may also be consumed.",
@@ -498,7 +498,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "carrot": {
+    "CROP_CARROT": {
       "es_code": "52",
       "category": "vegetables",
       "known_for": "Carrot is particularly rich in carotene (pro-vitamin A). It is consumed  either fresh, as a salad crop, or cooked.",
@@ -538,7 +538,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 2
     },
-    "pepper": {
+    "CROP_PEPPER": {
       "es_code": "50",
       "category": "vegetables",
       "known_for": "It is one of the most important  vegetable crops for fresh consumption (as chilies), for processing and  as a spice (for making stew). It is also a very important crop for spice  extraction since it has a lot of Oleoresin for dying of food items",
@@ -548,7 +548,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "tomato": {
+    "CROP_TOMATO": {
       "es_code": "46",
       "category": "vegetables",
       "known_for": "It is an important cash-generating crop to small scale farmers and provides employment in the production and  processing industries. It is also important source of vitamin A and C as  well as minerals",
@@ -558,7 +558,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 2
     },
-    "onion": {
+    "CROP_ONION": {
       "es_code": "48",
       "category": "vegetables",
       "known_for": "It is considerably important in the  daily Ethiopian diet. All the plant parts are edible, but the bulbs and the  lower stems sections are the most popular as seasonings or as  vegetables in stews.",
@@ -568,7 +568,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "cabbage": {
+    "CROP_CABBAGE": {
       "es_code": "51",
       "category": "vegetables",
       "known_for": "Cabbage is alkaline in reaction, high in cellulose or roughage, and has  very low calorie content and is very effective in helping overcome  constipation, and sauerkraut, or sauerkraut juice, is particularly good  for a sluggish intestinal tract, and for more serious cases of  constipation",
@@ -658,7 +658,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "potato": {
+    "CROP_POTATO": {
       "es_code": "40",
       "category": "vegetables",
       "known_for": "It was  introduced to Ethiopia in 1858 and since then it has become an  important crop in many parts of the country. In volume of  production it ranks fourth in the world after maize, rice, and wheat.  Among root crops, potato ranks first in volume produced and  consumed, followed by cassava, sweet potato, and yam.",
@@ -668,7 +668,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "sweet_potato": {
+    "CROP_SWEET_POTATO": {
       "es_code": "41",
       "category": "vegetables",
       "known_for": "Its large, starchy, sweet tasting tuberous roots are an  important root vegetable. The young leaves and shoots are sometimes  eaten as greens. It is one of the major root crops of Ethiopia, which is  cultivated around home for several years and is used for food and feed.",
@@ -678,7 +678,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "taro": {
+    "CROP_TARO": {
       "es_code": "42",
       "category": "vegetables",
       "known_for": "It is a root crop of secondary importance grown in many parts of the  wet tropics, and does best on a moist or even slightly swampy soil. It is  known as taro in the Pacific Islands, eddo or dasheen in the West  Indies, as old cocoyam in West Africa and „Godere‟ in Ethiopia.",
@@ -688,7 +688,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "cassava": {
+    "CROP_CASSAVA": {
       "es_code": "43",
       "category": "vegetables",
       "known_for": "The  carbohydrate rich but low in protein storage roots represent an  important energy source and are a staple food stuff for more than 500  million people throughout tropical Africa, Latin America and parts of  Asia. Cassava can grow under poor soil conditions and can withstand  drought. It is therefore usually considered as an important famine  reserve crop in countries with unreliable rainfall.",
@@ -698,7 +698,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "enset": {
+    "CROP_ENSET": {
       "es_code": "44",
       "category": "vegetables",
       "known_for": "It is Ethiopia's most important root  crop, a traditional staple crop in the densely populated south and  southwestern parts of Ethiopia. Enset provides more amount of food  stuff per unit area than most cereals.",
@@ -708,7 +708,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "yam": {
+    "CROP_YAM": {
       "es_code": "45",
       "category": "vegetables",
       "known_for": "This  thick, tropical-vine tuber is popular in Africa, the West Indies, and  parts of Asia, South and Central America. By virtue of its excellent  palatability, it is a high value crop. Yams are cultivated throughout the  tropics, and in parts of the sub-tropics and temperate zones. In West  Africa and New Guinea, the yam is a primary agricultural commodity.",
@@ -718,7 +718,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "coffee": {
+    "CROP_COFFEE": {
       "es_code": "112",
       "category": "vegetables",
       "known_for": "Coffee is the most important agricultural commodity and beverage  enjoyed throughout the world. Coffee grows at various altitudes,  ranging from 550 to 2750 meters above sea level.",
@@ -958,7 +958,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "black_pepper": {
+    "CROP_BLACK_PEPPER": {
       "es_code": "58",
       "category": "vegetables",
       "known_for": "Spice",
@@ -968,7 +968,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "ginger": {
+    "CROP_GINGER": {
       "es_code": "59",
       "category": "vegetables",
       "known_for": "Spice",
@@ -978,7 +978,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "turmeric": {
+    "CROP_TURMERIC": {
       "es_code": "60",
       "category": "vegetables",
       "known_for": "Spice",
@@ -988,7 +988,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "cardamom": {
+    "CROP_CARDAMOM": {
       "es_code": "61",
       "category": "vegetables",
       "known_for": "Spice",
@@ -1018,7 +1018,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "fenugreek": {
+    "CROP_FENUGREEK": {
       "es_code": "29",
       "category": "vegetables",
       "known_for": "Fenugreek is a plant in the family of Fabaceae. It is used both as an  herb (the leaves) and as a spice (the seed).",
@@ -1038,7 +1038,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "korerima": {
+    "CROP_KORARIMA": {
       "es_code": "124",
       "category": "vegetables",
       "known_for": "Spice",

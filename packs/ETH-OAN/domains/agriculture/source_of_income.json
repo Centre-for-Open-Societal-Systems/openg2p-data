@@ -5,30 +5,30 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "crop",
-      "value_code": "crop",
-      "value_display": "Crop Production",
+      "value_id": "SOI_CROP_PRODUCTION",
+      "value_code": "SOI_CROP_PRODUCTION",
+      "value_display": "Crop production",
       "sort_order": 1,
       "display_i18n": {}
     },
     {
-      "value_id": "livestock",
-      "value_code": "livestock",
-      "value_display": "Livestock Production",
+      "value_id": "SOI_LIVESTOCK_PRODUCTION",
+      "value_code": "SOI_LIVESTOCK_PRODUCTION",
+      "value_display": "Livestock production",
       "sort_order": 2,
       "display_i18n": {}
     },
     {
-      "value_id": "gov_ngo",
-      "value_code": "gov_ngo",
-      "value_display": "Government/ NGO support",
+      "value_id": "SOI_GOVERNMENT_NGO_SUPPORT",
+      "value_code": "SOI_GOVERNMENT_NGO_SUPPORT",
+      "value_display": "Government or non-governmental organisation support",
       "sort_order": 3,
       "display_i18n": {}
     },
     {
-      "value_id": "other",
-      "value_code": "other",
-      "value_display": "Others",
+      "value_id": "SOI_OTHERS",
+      "value_code": "SOI_OTHERS",
+      "value_display": "Other",
       "sort_order": 4,
       "display_i18n": {}
     },
