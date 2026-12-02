@@ -496,7 +496,8 @@ def check_samples(pack_dir, r, geo_ids):
         if head.get("household_id") != h.get("household_id"):
             r.error(f"household {h.get('household_id')} is headed by someone in "
                     f"another household")
-        if head.get("relationship_to_head") != "SELF":
+        # SELF, or "Head" in a Gen1-aligned pack (ETH-OAN: eth_oan_additions/recodes/)
+        if head.get("relationship_to_head") not in ("SELF", "Head"):
             r.error(f"the head of {h.get('household_id')} is recorded as "
                     f"{head.get('relationship_to_head')}, not SELF")
         # headship_type must agree with the head's gender, or every gender
@@ -608,6 +609,9 @@ EAR_TAG = re.compile(r"^ET[0-9]{10}$")
 LIVESTOCK_SPECIES_OF_TYPE = {
     "LSTK_CATTLE": "CATTLE", "LSTK_GOAT": "GOATS", "LSTK_SHEEP": "SHEEP", "LSTK_CHICKEN": "POULTRY",
     "LSTK_DONKEY": "EQUINES", "LSTK_HORSE": "EQUINES", "LSTK_MULE": "EQUINES", "LSTK_CAMEL": "CAMELS",
+    # Gen1-aligned codes (ETH-OAN recodes LSTK_CATTLE -> cattle, ...: eth_oan_additions/recodes/)
+    "cattle": "CATTLE", "goat": "GOATS", "sheep": "SHEEP", "chicken": "POULTRY",
+    "donkey": "EQUINES", "horse": "EQUINES", "mule": "EQUINES", "camel": "CAMELS",
 }
 
 # Options the registries' forms fix themselves (static select widgets).

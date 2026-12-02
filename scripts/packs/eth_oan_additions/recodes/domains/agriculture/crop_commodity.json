@@ -1,0 +1,175 @@
+{
+  "values": {
+    "CROP_TEFF": {
+      "value_id": "teff",
+      "value_code": "teff"
+    },
+    "CROP_MALT_BARLEY": {
+      "value_id": "malt_barley",
+      "value_code": "malt_barley",
+      "value_display": "Malt Barley"
+    },
+    "CROP_SORGHUM": {
+      "value_id": "sorghum",
+      "value_code": "sorghum"
+    },
+    "CROP_FINGER_MILLET": {
+      "value_id": "finger_millet",
+      "value_code": "finger_millet",
+      "value_display": "Finger Millet"
+    },
+    "CROP_MAIZE": {
+      "value_id": "maize",
+      "value_code": "maize",
+      "value_display": "Maize (Corn)"
+    },
+    "CROP_RICE": {
+      "value_id": "rice",
+      "value_code": "rice"
+    },
+    "CROP_FABA_BEAN": {
+      "value_id": "faba_bean",
+      "value_code": "faba_bean",
+      "value_display": "Faba Bean"
+    },
+    "CROP_CHICKPEA": {
+      "value_id": "chickpea",
+      "value_code": "chickpea"
+    },
+    "CROP_LENTIL": {
+      "value_id": "lentil",
+      "value_code": "lentil"
+    },
+    "CROP_FIELD_PEA": {
+      "value_id": "field_pea",
+      "value_code": "field_pea",
+      "value_display": "Field Pea"
+    },
+    "CROP_HARICOT_BEAN": {
+      "value_id": "haricot_bean",
+      "value_code": "haricot_bean",
+      "value_display": "Haricot Bean"
+    },
+    "CROP_NOUG": {
+      "value_id": "nug",
+      "value_code": "nug",
+      "value_display": "Nug",
+      "sort_order": 128
+    },
+    "CROP_SUNFLOWER": {
+      "value_id": "sunflower",
+      "value_code": "sunflower"
+    },
+    "CROP_SOYBEAN": {
+      "value_id": "soybean",
+      "value_code": "soybean"
+    },
+    "CROP_SESAME": {
+      "value_id": "sesame",
+      "value_code": "sesame"
+    },
+    "CROP_BANANA": {
+      "value_id": "banana",
+      "value_code": "banana"
+    },
+    "CROP_MANGO": {
+      "value_id": "mango",
+      "value_code": "mango"
+    },
+    "CROP_PINEAPPLE": {
+      "value_id": "pineapple",
+      "value_code": "pineapple"
+    },
+    "CROP_AVOCADO": {
+      "value_id": "avocado",
+      "value_code": "avocado"
+    },
+    "CROP_PAPAYA": {
+      "value_id": "papaya",
+      "value_code": "papaya"
+    },
+    "CROP_GARLIC": {
+      "value_id": "garlic",
+      "value_code": "garlic"
+    },
+    "CROP_SHALLOT": {
+      "value_id": "shallot",
+      "value_code": "shallot"
+    },
+    "CROP_CARROT": {
+      "value_id": "carrot",
+      "value_code": "carrot"
+    },
+    "CROP_PEPPER": {
+      "value_id": "pepper",
+      "value_code": "pepper"
+    },
+    "CROP_TOMATO": {
+      "value_id": "tomato",
+      "value_code": "tomato"
+    },
+    "CROP_ONION": {
+      "value_id": "onion",
+      "value_code": "onion"
+    },
+    "CROP_CABBAGE": {
+      "value_id": "cabbage",
+      "value_code": "cabbage"
+    },
+    "CROP_POTATO": {
+      "value_id": "potato",
+      "value_code": "potato"
+    },
+    "CROP_SWEET_POTATO": {
+      "value_id": "sweet_potato",
+      "value_code": "sweet_potato",
+      "value_display": "Sweet Potato"
+    },
+    "CROP_TARO": {
+      "value_id": "taro",
+      "value_code": "taro"
+    },
+    "CROP_CASSAVA": {
+      "value_id": "cassava",
+      "value_code": "cassava"
+    },
+    "CROP_ENSET": {
+      "value_id": "enset",
+      "value_code": "enset"
+    },
+    "CROP_YAM": {
+      "value_id": "yam",
+      "value_code": "yam"
+    },
+    "CROP_COFFEE": {
+      "value_id": "coffee",
+      "value_code": "coffee"
+    },
+    "CROP_BLACK_PEPPER": {
+      "value_id": "black_pepper",
+      "value_code": "black_pepper",
+      "value_display": "Black Pepper"
+    },
+    "CROP_GINGER": {
+      "value_id": "ginger",
+      "value_code": "ginger"
+    },
+    "CROP_TURMERIC": {
+      "value_id": "turmeric",
+      "value_code": "turmeric"
+    },
+    "CROP_CARDAMOM": {
+      "value_id": "cardamom",
+      "value_code": "cardamom"
+    },
+    "CROP_FENUGREEK": {
+      "value_id": "fenugreek",
+      "value_code": "fenugreek"
+    },
+    "CROP_KORARIMA": {
+      "value_id": "korerima",
+      "value_code": "korerima",
+      "value_display": "Korerima"
+    }
+  }
+}

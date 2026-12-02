@@ -6,67 +6,121 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "CROPCAT_CEREAL",
-      "value_code": "CROPCAT_CEREAL",
+      "value_id": "cereals",
+      "value_code": "cereals",
       "value_display": "Cereals",
       "sort_order": 1,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "description": "Cereal Crops"
+      }
     },
     {
-      "value_id": "CROPCAT_FOOD_LEGUME",
-      "value_code": "CROPCAT_FOOD_LEGUME",
-      "value_display": "Food legumes",
+      "value_id": "pulses",
+      "value_code": "pulses",
+      "value_display": "Pulses",
       "sort_order": 2,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "description": "Pulse Crops"
+      }
     },
     {
-      "value_id": "CROPCAT_OILSEED",
-      "value_code": "CROPCAT_OILSEED",
-      "value_display": "Oilseeds",
+      "value_id": "oil_seeds",
+      "value_code": "oil_seeds",
+      "value_display": "Oil Seeds",
       "sort_order": 3,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "description": "Oil Crops"
+      }
     },
     {
       "value_id": "CROPCAT_FRUIT_VEGETABLE",
       "value_code": "CROPCAT_FRUIT_VEGETABLE",
       "value_display": "Fruits and vegetables",
       "sort_order": 4,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "description": "Fruit, Vegetable, Root & Tuber Crops (MOA Category IDs 5-6)"
+      }
     },
     {
       "value_id": "CROPCAT_ROOT_TUBER",
       "value_code": "CROPCAT_ROOT_TUBER",
       "value_display": "Roots and tubers",
       "sort_order": 5,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "description": "Tubers, Roots & Vegetable Crops (MOA Crop Category ID 5)"
+      }
     },
     {
       "value_id": "CROPCAT_STIMULANT",
       "value_code": "CROPCAT_STIMULANT",
       "value_display": "Stimulant crops",
       "sort_order": 6,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {}
     },
     {
       "value_id": "CROPCAT_INDUSTRIAL",
       "value_code": "CROPCAT_INDUSTRIAL",
       "value_display": "Industrial crops",
       "sort_order": 7,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {}
     },
     {
       "value_id": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
       "value_code": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
       "value_display": "Spices, condiments, medicinal and aromatic plants",
       "sort_order": 8,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {}
     },
     {
       "value_id": "CROPCAT_OTHER",
       "value_code": "CROPCAT_OTHER",
       "value_display": "Other",
       "sort_order": 9,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "description": "Other Crops (MOA Crop Category ID 10)"
+      }
+    },
+    {
+      "value_id": "vegetables",
+      "value_code": "vegetables",
+      "value_display": "Vegetables",
+      "sort_order": 10,
+      "attributes": {}
+    },
+    {
+      "value_id": "fruits",
+      "value_code": "fruits",
+      "value_display": "Fruits",
+      "sort_order": 11,
+      "attributes": {}
+    },
+    {
+      "value_id": "CROPCAT_FORAGE_PASTURE",
+      "value_code": "CROPCAT_FORAGE_PASTURE",
+      "value_display": "Forage and Pasture Crops",
+      "sort_order": 15,
+      "attributes": {
+        "description": "Forage grasses, legumes, and pasture crops (MOA Crop Category ID 7)"
+      }
     }
-  ]
+  ],
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "description": {
+        "type": "string",
+        "title": "Description"
+      }
+    },
+    "additionalProperties": false
+  }
 }

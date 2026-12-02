@@ -2,17 +2,57 @@
   "attribute_schema": {
     "type": "object",
     "properties": {
+      "source": {
+        "type": "string",
+        "title": "Source"
+      },
       "species": {
         "type": "string",
-        "x-list-ref": "LIVESTOCK_SPECIES",
-        "title": "Species"
+        "title": "Species",
+        "x-list-ref": "LIVESTOCK_SPECIES"
+      },
+      "breed_code": {
+        "type": "string",
+        "title": "Breed Code"
+      },
+      "breed_type": {
+        "type": "string",
+        "title": "Breed Type"
+      },
+      "abbreviation": {
+        "type": "string",
+        "title": "Abbreviation"
+      },
+      "in_etlits_registry": {
+        "type": "boolean",
+        "title": "In ET-LITS Registry"
+      },
+      "certification_status": {
+        "enum": [
+          "CERTIFIED",
+          "UNCERTIFIED",
+          "PROVISIONAL"
+        ],
+        "type": "string",
+        "title": "Certification Status",
+        "default": "UNCERTIFIED"
+      },
+      "in_national_standard": {
+        "type": "boolean",
+        "title": "In National Standard"
       }
     },
     "additionalProperties": false
   },
   "values": {
-    "BREED_IMPROVED": {},
-    "BREED_LOCAL": {},
-    "BREED_HYBRID": {}
+    "BREED_IMPROVED": {
+      "certification_status": "CERTIFIED"
+    },
+    "BREED_LOCAL": {
+      "certification_status": "CERTIFIED"
+    },
+    "BREED_HYBRID": {
+      "certification_status": "CERTIFIED"
+    }
   }
 }

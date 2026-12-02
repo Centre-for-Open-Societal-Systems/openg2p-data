@@ -1,0 +1,12 @@
+{
+  "values": {
+    "OWNER": {
+      "value_id": "owner",
+      "value_code": "owner"
+    },
+    "TENANT": {
+      "value_id": "tenant",
+      "value_code": "tenant"
+    }
+  }
+}

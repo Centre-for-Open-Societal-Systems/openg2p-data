@@ -5,9 +5,9 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "FAYDA_FAN",
-      "value_code": "FAYDA_FAN",
-      "value_display": "Fayda FAN ID",
+      "value_id": "FAN",
+      "value_code": "FAN",
+      "value_display": "FAN",
       "sort_order": 1,
       "display_i18n": {}
     },
@@ -17,6 +17,42 @@
       "value_display": "Farmer ID",
       "sort_order": 2,
       "display_i18n": {}
+    },
+    {
+      "value_id": "UID",
+      "value_code": "UID",
+      "value_display": "UID",
+      "sort_order": 3
+    },
+    {
+      "value_id": "RID",
+      "value_code": "RID",
+      "value_display": "RID",
+      "sort_order": 4
+    },
+    {
+      "value_id": "Farmer ODK ACK ID",
+      "value_code": "Farmer ODK ACK ID",
+      "value_display": "Farmer ODK ACK ID",
+      "sort_order": 5
+    },
+    {
+      "value_id": "Member ODK ACK ID",
+      "value_code": "Member ODK ACK ID",
+      "value_display": "Member ODK ACK ID",
+      "sort_order": 6
+    },
+    {
+      "value_id": "Mavuno Farmer ID",
+      "value_code": "Mavuno Farmer ID",
+      "value_display": "Mavuno Farmer ID",
+      "sort_order": 7
+    },
+    {
+      "value_id": "PSUT",
+      "value_code": "PSUT",
+      "value_display": "PSUT",
+      "sort_order": 8
     }
   ]
 }

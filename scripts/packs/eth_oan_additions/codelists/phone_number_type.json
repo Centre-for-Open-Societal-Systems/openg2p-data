@@ -6,22 +6,22 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "PHONE_PRIMARY",
-      "value_code": "PRIMARY",
+      "value_id": "primary",
+      "value_code": "primary",
       "value_display": "Primary",
       "sort_order": 1,
       "display_i18n": {}
     },
     {
-      "value_id": "PHONE_SECONDARY",
-      "value_code": "SECONDARY",
+      "value_id": "secondary",
+      "value_code": "secondary",
       "value_display": "Secondary",
       "sort_order": 2,
       "display_i18n": {}
     },
     {
-      "value_id": "PHONE_OTHER",
-      "value_code": "OTHER",
+      "value_id": "other",
+      "value_code": "other",
       "value_display": "Other",
       "sort_order": 3,
       "display_i18n": {}

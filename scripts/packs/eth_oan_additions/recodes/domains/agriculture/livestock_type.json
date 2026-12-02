@@ -1,0 +1,36 @@
+{
+  "values": {
+    "LSTK_CATTLE": {
+      "value_id": "cattle",
+      "value_code": "cattle"
+    },
+    "LSTK_CAMEL": {
+      "value_id": "camel",
+      "value_code": "camel"
+    },
+    "LSTK_SHEEP": {
+      "value_id": "sheep",
+      "value_code": "sheep"
+    },
+    "LSTK_GOAT": {
+      "value_id": "goat",
+      "value_code": "goat"
+    },
+    "LSTK_CHICKEN": {
+      "value_id": "chicken",
+      "value_code": "chicken"
+    },
+    "LSTK_DONKEY": {
+      "value_id": "donkey",
+      "value_code": "donkey"
+    },
+    "LSTK_HORSE": {
+      "value_id": "horse",
+      "value_code": "horse"
+    },
+    "LSTK_MULE": {
+      "value_id": "mule",
+      "value_code": "mule"
+    }
+  }
+}
