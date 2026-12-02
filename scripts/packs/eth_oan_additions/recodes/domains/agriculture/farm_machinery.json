@@ -1,0 +1,23 @@
+{
+  "values": {
+    "MACH_TRACTOR": {
+      "value_id": "tractor",
+      "value_code": "tractor"
+    },
+    "MACH_ROW_PLANTER": {
+      "value_id": "planter",
+      "value_code": "planter",
+      "value_display": "Planter"
+    },
+    "MACH_THRESHER": {
+      "value_id": "multi_crop_trasher",
+      "value_code": "multi_crop_trasher",
+      "value_display": "Multi-Crop Trasher"
+    },
+    "MACH_COMBINE": {
+      "value_id": "combine_harvester",
+      "value_code": "combine_harvester",
+      "value_display": "Combine Harvester"
+    }
+  }
+}

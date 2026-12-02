@@ -1954,6 +1954,9 @@
       "value_code": "nug",
       "value_display": "Nug",
       "sort_order": 128,
+      "display_i18n": {
+        "am": "ኑግ"
+      },
       "attributes": {
         "es_code": "30",
         "category": "pulses",
@@ -1963,9 +1966,6 @@
         "certification_status": "CERTIFIED",
         "num_field_inspection_needed": 2,
         "scientific_name": "Guizotia abyssinica L."
-      },
-      "display_i18n": {
-        "am": "ኑግ"
       }
     },
     {
@@ -1996,7 +1996,7 @@
     {
       "value_id": "malt",
       "value_code": "malt",
-      "value_display": "Malt Barley",
+      "value_display": "Malt Barley (primary commodity)",
       "sort_order": 131,
       "attributes": {
         "es_code": "5",

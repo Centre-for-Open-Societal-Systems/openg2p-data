@@ -1,0 +1,34 @@
+{
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "description": {
+        "type": "string",
+        "title": "Description"
+      },
+      "demand_trend": {
+        "type": "string",
+        "title": "National Seed Demand Trend"
+      },
+      "demand_summary": {
+        "type": "string",
+        "title": "National Seed Demand Summary"
+      }
+    },
+    "additionalProperties": false
+  },
+  "values": {
+    "SEED_IMPROVED": {
+      "description": "Certified / Improved quality seed tracked by Ethio-Seed",
+      "demand_trend": "2017 (Basic: 180,148 Qtl, Breeder: 50 Qtl, Certified (C1): 3,552,308 Qtl); 2018 (Basic: 4 Qtl, Certified (C1): 3,114,536 Qtl)",
+      "demand_summary": "Budget Year 2017: 429 entries, 3,732,506 Qtl total demanded (avg 8,700.48 Qtl/entry), 3,493,601.03 ha est. land (avg 13,334.36 ha)"
+    },
+    "SEED_LOCAL": {
+      "description": "Farm-saved or local open-pollinated seed"
+    },
+    "SEED_HYBRID": {
+      "description": "Hybrid improved seed class",
+      "demand_summary": "Budget Year 2017: 429 entries, 3,732,506 Qtl total demanded (avg 8,700.48 Qtl/entry), 3,493,601.03 ha est. land (avg 13,334.36 ha)"
+    }
+  }
+}

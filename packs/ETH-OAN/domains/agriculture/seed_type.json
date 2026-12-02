@@ -3,24 +3,6 @@
   "attribute_code": "SEED_TYPE",
   "attribute_display": "Seed type",
   "is_hierarchical": false,
-  "attribute_schema": {
-    "type": "object",
-    "properties": {
-      "description": {
-        "type": "string",
-        "title": "Description"
-      },
-      "demand_trend": {
-        "type": "string",
-        "title": "National Seed Demand Trend"
-      },
-      "demand_summary": {
-        "type": "string",
-        "title": "National Seed Demand Summary"
-      }
-    },
-    "additionalProperties": false
-  },
   "values": [
     {
       "value_id": "SEED_IMPROVED",
@@ -55,5 +37,23 @@
         "demand_summary": "Budget Year 2017: 429 entries, 3,732,506 Qtl total demanded (avg 8,700.48 Qtl/entry), 3,493,601.03 ha est. land (avg 13,334.36 ha)"
       }
     }
-  ]
+  ],
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "description": {
+        "type": "string",
+        "title": "Description"
+      },
+      "demand_trend": {
+        "type": "string",
+        "title": "National Seed Demand Trend"
+      },
+      "demand_summary": {
+        "type": "string",
+        "title": "National Seed Demand Summary"
+      }
+    },
+    "additionalProperties": false
+  }
 }

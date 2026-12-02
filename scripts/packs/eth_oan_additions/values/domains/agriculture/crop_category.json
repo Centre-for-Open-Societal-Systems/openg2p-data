@@ -1,0 +1,27 @@
+{
+  "values": [
+    {
+      "value_id": "vegetables",
+      "value_code": "vegetables",
+      "value_display": "Vegetables",
+      "sort_order": 10,
+      "attributes": {}
+    },
+    {
+      "value_id": "fruits",
+      "value_code": "fruits",
+      "value_display": "Fruits",
+      "sort_order": 11,
+      "attributes": {}
+    },
+    {
+      "value_id": "CROPCAT_FORAGE_PASTURE",
+      "value_code": "CROPCAT_FORAGE_PASTURE",
+      "value_display": "Forage and Pasture Crops",
+      "sort_order": 15,
+      "attributes": {
+        "description": "Forage grasses, legumes, and pasture crops (MOA Crop Category ID 7)"
+      }
+    }
+  ]
+}

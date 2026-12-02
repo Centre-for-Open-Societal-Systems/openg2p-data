@@ -4,16 +4,6 @@
   "attribute_display": "Crop category",
   "description": "Crop groups of the Ethiopian Ministry of Agriculture's crop variety list, plus Other. Source: Ethiopian Ministry of Agriculture crop variety portal (Crop Technologies), http://196.191.93.34/moa-portal/cropopen/varieites/, read 2026-10-16.",
   "is_hierarchical": false,
-  "attribute_schema": {
-    "type": "object",
-    "properties": {
-      "description": {
-        "type": "string",
-        "title": "Description"
-      }
-    },
-    "additionalProperties": false
-  },
   "values": [
     {
       "value_id": "cereals",
@@ -122,5 +112,15 @@
         "description": "Forage grasses, legumes, and pasture crops (MOA Crop Category ID 7)"
       }
     }
-  ]
+  ],
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "description": {
+        "type": "string",
+        "title": "Description"
+      }
+    },
+    "additionalProperties": false
+  }
 }

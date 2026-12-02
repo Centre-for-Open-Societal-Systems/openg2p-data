@@ -1,5 +1,4 @@
 {
-  "description": "Donkey, horse, mule, pig and beehive, which the livestock registry's species dropdown and ODK form offered before the list moved to Master Data, and which the base list lacks.",
   "values": [
     {
       "value_id": "DONKEY",
@@ -52,8 +51,13 @@
       "sort_order": 12,
       "display_i18n": {},
       "attributes": {
+        "subfamily": "Apinae",
+        "description": "Managed honey bee colony unit registered in ET-LITS. Bees are listed as a domestic animal species in the National Livestock Data Standard but are not tracked on the LIS population dashboard.",
+        "scientific_name": "Anthophila",
+        "is_flock_species": true,
         "requires_ear_tag": false,
-        "is_flock_species": true
+        "in_lis_population": false,
+        "in_etlits_registry": true
       }
     }
   ]

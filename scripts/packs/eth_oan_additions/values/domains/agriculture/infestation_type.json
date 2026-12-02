@@ -1,5 +1,4 @@
 {
-  "description": "Infestation types the Crop Sown form adds: nutrient deficiency and climatic shock.",
   "values": [
     {
       "value_id": "INFT_NUTRIENT_DEFICIENCY",

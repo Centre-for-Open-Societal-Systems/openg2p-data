@@ -722,7 +722,7 @@
     {
       "value_id": "ሰገን",
       "value_code": "ሰገን",
-      "value_display": "Segen",
+      "value_display": "Segen (Gen1 119)",
       "sort_order": 119,
       "display_i18n": {
         "am": "ሰገን"
@@ -731,7 +731,7 @@
     {
       "value_id": "መሰረት",
       "value_code": "መሰረት",
-      "value_display": "Meseret",
+      "value_display": "Meseret (Gen1 120)",
       "sort_order": 120,
       "display_i18n": {
         "am": "መሰረት"
@@ -749,7 +749,7 @@
     {
       "value_id": "ምዕባለ",
       "value_code": "ምዕባለ",
-      "value_display": "Mibale",
+      "value_display": "Mibale (Gen1 122)",
       "sort_order": 122,
       "display_i18n": {
         "am": "ምዕባለ"
@@ -758,7 +758,7 @@
     {
       "value_id": "ዓወት",
       "value_code": "ዓወት",
-      "value_display": "Awet",
+      "value_display": "Awet (Gen1 123)",
       "sort_order": 123,
       "display_i18n": {
         "am": "ዓወት"
@@ -767,7 +767,7 @@
     {
       "value_id": "ሓድነት",
       "value_code": "ሓድነት",
-      "value_display": "Hadnet",
+      "value_display": "Hadnet (Gen1 124)",
       "sort_order": 124,
       "display_i18n": {
         "am": "ሓድነት"
@@ -776,7 +776,7 @@
     {
       "value_id": "ማዕበል",
       "value_code": "ማዕበል",
-      "value_display": "Maibel",
+      "value_display": "Maibel (Gen1 125)",
       "sort_order": 125,
       "display_i18n": {
         "am": "ማዕበል"
@@ -803,7 +803,7 @@
     {
       "value_id": "ሸዊት",
       "value_code": "ሸዊት",
-      "value_display": "Shewit",
+      "value_display": "Shewit (Gen1 128)",
       "sort_order": 128,
       "display_i18n": {
         "am": "ሸዊት"
@@ -830,7 +830,7 @@
     {
       "value_id": "ራህዋ",
       "value_code": "ራህዋ",
-      "value_display": "Rahwa",
+      "value_display": "Rahwa (Gen1 131)",
       "sort_order": 131,
       "display_i18n": {
         "am": "ራህዋ"

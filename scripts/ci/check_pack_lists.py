@@ -24,7 +24,8 @@ introduces; the rest are listed, so they stay visible until someone fixes them.
 It also checks that packs/ETH-OAN matches scripts/packs/eth_oan_additions: an
 addition that is not in the built pack (for attributes/, a list whose schema or
 value attributes differ from the overlay, for displays/, a value whose shown name
-differs) means build_eth_oan_pack.py was not run,
+differs, for recodes/, a value not under its new code, for removals/, a value
+still there) means build_eth_oan_pack.py was not run,
 and a pack edited by hand loses that edit at the next rebuild. Those findings
 always fail.
 
@@ -143,6 +144,26 @@ def additions_errors(root):
                 if (by_code.get(code) or {}).get("attributes") != attributes:
                     errors.append((rel, (f"{rel}: attributes of {code} differ from {target} or the value is "
                                          f"missing (run build_eth_oan_pack.py)")))
+        elif sub.startswith("recodes/"):
+            target = f"{BUILT}/{sub[len('recodes/'):]}"
+            if not os.path.exists(os.path.join(root, target)):
+                errors.append((rel, f"{rel}: recodes values in {target}, which does not exist"))
+                continue
+            built = {v["value_id"]: v for v in read_json(root, target)["values"]}
+            for old, new in (read_json(root, rel).get("values") or {}).items():
+                have = built.get(new["value_id"]) or {}
+                if any(have.get(k) != val for k, val in new.items()) or (old != new["value_id"] and old in built):
+                    errors.append((rel, (f"{rel}: {old} -> {new['value_id']} is not what {target} holds "
+                                         f"(run build_eth_oan_pack.py)")))
+        elif sub.startswith("removals/"):
+            target = f"{BUILT}/{sub[len('removals/'):]}"
+            if not os.path.exists(os.path.join(root, target)):
+                errors.append((rel, f"{rel}: removes values from {target}, which does not exist"))
+                continue
+            built = {v["value_id"] for v in read_json(root, target)["values"]}
+            for value_id in (read_json(root, rel).get("values") or {}):
+                if value_id in built:
+                    errors.append((rel, f"{rel}: {value_id} is still in {target} (run build_eth_oan_pack.py)"))
         elif sub.startswith("displays/"):
             target = f"{BUILT}/{sub[len('displays/'):]}"
             if not os.path.exists(os.path.join(root, target)):

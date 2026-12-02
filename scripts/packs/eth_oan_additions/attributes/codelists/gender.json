@@ -1,0 +1,21 @@
+{
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "value": {
+        "type": "string",
+        "title": "Value",
+        "description": "From Gen1"
+      }
+    },
+    "additionalProperties": false
+  },
+  "values": {
+    "Female": {
+      "value": "female"
+    },
+    "Male": {
+      "value": "male"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "description": {
+        "type": "string",
+        "title": "Description"
+      }
+    },
+    "additionalProperties": false
+  },
+  "values": {
+    "AEZ_BEREHA": {
+      "description": "Hot arid lowland zone (< 500 m)"
+    },
+    "AEZ_KOLLA": {
+      "description": "Lowland zone, typically below 1,500 m"
+    },
+    "AEZ_WEYNA_DEGA": {
+      "description": "Mid-altitude zone, typically 1,500-2,300 m"
+    },
+    "AEZ_DEGA": {
+      "description": "Highland zone, typically above 2,300 m"
+    },
+    "AEZ_WURCH": {
+      "description": "Cold alpine highland zone (> 3,200 m)"
+    }
+  }
+}
