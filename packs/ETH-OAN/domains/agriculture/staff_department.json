@@ -1,0 +1,520 @@
+{
+  "attribute_id": "STAFF_DEPARTMENT",
+  "attribute_code": "STAFF_DEPARTMENT",
+  "attribute_display": "Department (unit) of a staff member",
+  "description": "Unit a person in the Staff register of the Development Agent registry works in: the units of the Federal Ministry of Agriculture and its accountable institutions, the regional and city agriculture bureaus, and the units below a bureau down to the kebele. Source: Ministry of Agriculture, Ethiopia - Units and Designations by level (OpenAgriNet project team, Draft 1, 2 Dec 2026), drawn from published sources and under review by the Agricultural Transformation Institute; names may change after that review.",
+  "is_hierarchical": false,
+  "values": [
+    {
+      "value_id": "MINISTRY_OF_AGRICULTURE",
+      "value_code": "MINISTRY_OF_AGRICULTURE",
+      "value_display": "Ministry of Agriculture",
+      "sort_order": 1,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "AGRICULTURE_AND_HORTICULTURE_DEVELOPMENT_SECTOR_STATE_MINISTER_OFFICE",
+      "value_code": "AGRICULTURE_AND_HORTICULTURE_DEVELOPMENT_SECTOR_STATE_MINISTER_OFFICE",
+      "value_display": "Agriculture and Horticulture Development Sector State Minister Office",
+      "sort_order": 2,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "CROP_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "CROP_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Crop Development Lead Executive Office",
+      "sort_order": 3,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "PLANT_PROTECTION_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "PLANT_PROTECTION_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Plant Protection Lead Executive Office",
+      "sort_order": 4,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "HORTICULTURE_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "HORTICULTURE_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Horticulture Development Lead Executive Office",
+      "sort_order": 5,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "COTTON_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "COTTON_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Cotton Development Lead Executive Office",
+      "sort_order": 6,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "AGRICULTURE_AND_HORTICULTURE_EXTENSION_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "AGRICULTURE_AND_HORTICULTURE_EXTENSION_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Agriculture and Horticulture Extension Lead Executive Office",
+      "sort_order": 7,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "LIVESTOCK_AND_FISHERIES_RESOURCE_DEVELOPMENT_SECTOR_STATE_MINISTER_OFFICE",
+      "value_code": "LIVESTOCK_AND_FISHERIES_RESOURCE_DEVELOPMENT_SECTOR_STATE_MINISTER_OFFICE",
+      "value_display": "Livestock and Fisheries Resource Development Sector State Minister Office",
+      "sort_order": 8,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FEED_RESOURCE_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "FEED_RESOURCE_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Feed Resource Development Lead Executive Office",
+      "sort_order": 9,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ANIMAL_HEALTH_AND_VETERINARY_PUBLIC_HEALTH_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "ANIMAL_HEALTH_AND_VETERINARY_PUBLIC_HEALTH_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Animal Health and Veterinary Public Health Lead Executive Office",
+      "sort_order": 10,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "LIVESTOCK_AND_FISHERIES_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "LIVESTOCK_AND_FISHERIES_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Livestock and Fisheries Development Lead Executive Office",
+      "sort_order": 11,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "LIVESTOCK_AND_FISHERIES_EXTENSION_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "LIVESTOCK_AND_FISHERIES_EXTENSION_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Livestock and Fisheries Extension Lead Executive Office",
+      "sort_order": 12,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "NATURAL_RESOURCE_DEVELOPMENT_SECTOR_STATE_MINISTER_OFFICE",
+      "value_code": "NATURAL_RESOURCE_DEVELOPMENT_SECTOR_STATE_MINISTER_OFFICE",
+      "value_display": "Natural Resource Development Sector State Minister Office",
+      "sort_order": 13,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "RURAL_LAND_ADMINISTRATION_AND_USE_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "RURAL_LAND_ADMINISTRATION_AND_USE_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Rural Land Administration and Use Lead Executive Office",
+      "sort_order": 14,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "NATURAL_RESOURCE_DEVELOPMENT_PROTECTION_AND_UTILIZATION_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "NATURAL_RESOURCE_DEVELOPMENT_PROTECTION_AND_UTILIZATION_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Natural Resource Development, Protection and Utilization Lead Executive Office",
+      "sort_order": 15,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "SMALL_HOLDERS_IRRIGATION_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "SMALL_HOLDERS_IRRIGATION_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Small Holders Irrigation Development Lead Executive Office",
+      "sort_order": 16,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "SOIL_RESOURCE_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "SOIL_RESOURCE_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Soil Resource Development Lead Executive Office",
+      "sort_order": 17,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "AGRICULTURAL_INVESTMENT_AND_INPUT_SUPPLY_SECTOR_STATE_MINISTER_OFFICE",
+      "value_code": "AGRICULTURAL_INVESTMENT_AND_INPUT_SUPPLY_SECTOR_STATE_MINISTER_OFFICE",
+      "value_display": "Agricultural Investment and Input Supply Sector State Minister Office",
+      "sort_order": 18,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "AGRICULTURAL_INPUT_SUPPLY_AND_DISTRIBUTION_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "AGRICULTURAL_INPUT_SUPPLY_AND_DISTRIBUTION_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Agricultural Input Supply and Distribution Lead Executive Office",
+      "sort_order": 19,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "AGRICULTURAL_MECHANIZATION_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "AGRICULTURAL_MECHANIZATION_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Agricultural Mechanization Lead Executive Office",
+      "sort_order": 20,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "AGRICULTURAL_INVESTMENT_PRODUCT_MARKETING_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "AGRICULTURAL_INVESTMENT_PRODUCT_MARKETING_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Agricultural Investment Product Marketing Lead Executive Office",
+      "sort_order": 21,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "URBAN_AGRICULTURE_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_code": "URBAN_AGRICULTURE_DEVELOPMENT_LEAD_EXECUTIVE_OFFICE",
+      "value_display": "Urban Agriculture Development Lead Executive Office",
+      "sort_order": 22,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "LEAD_EXECUTIVE_FOR_POLICY_AND_STRATEGY_STUDY_AND_RESEARCH",
+      "value_code": "LEAD_EXECUTIVE_FOR_POLICY_AND_STRATEGY_STUDY_AND_RESEARCH",
+      "value_display": "Lead Executive for Policy and Strategy Study and Research",
+      "sort_order": 23,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FOOD_SECURITY_COORDINATION_OFFICE",
+      "value_code": "FOOD_SECURITY_COORDINATION_OFFICE",
+      "value_display": "Food Security Coordination Office",
+      "sort_order": 24,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FOOD_AND_NUTRITION_OFFICE",
+      "value_code": "FOOD_AND_NUTRITION_OFFICE",
+      "value_display": "Food and Nutrition Office",
+      "sort_order": 25,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "CHIEF_EXECUTIVE_OFFICE",
+      "value_code": "CHIEF_EXECUTIVE_OFFICE",
+      "value_display": "Chief Executive Office",
+      "sort_order": 26,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "INFORMATION_AND_COMMUNICATION_TECHNOLOGY_EXECUTIVE_OFFICE",
+      "value_code": "INFORMATION_AND_COMMUNICATION_TECHNOLOGY_EXECUTIVE_OFFICE",
+      "value_display": "Information and Communication Technology Executive Office",
+      "sort_order": 27,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "PROCUREMENT_EXECUTIVE_OFFICE",
+      "value_code": "PROCUREMENT_EXECUTIVE_OFFICE",
+      "value_display": "Procurement Executive Office",
+      "sort_order": 28,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FINANCE_EXECUTIVE_OFFICE",
+      "value_code": "FINANCE_EXECUTIVE_OFFICE",
+      "value_display": "Finance Executive Office",
+      "sort_order": 29,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "COMPETENCY_AND_HUMAN_RESOURCE_ADMINISTRATION_EXECUTIVE_OFFICE",
+      "value_code": "COMPETENCY_AND_HUMAN_RESOURCE_ADMINISTRATION_EXECUTIVE_OFFICE",
+      "value_display": "Competency and Human Resource Administration Executive Office",
+      "sort_order": 30,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "STRATEGIC_AFFAIRS_EXECUTIVE_OFFICE",
+      "value_code": "STRATEGIC_AFFAIRS_EXECUTIVE_OFFICE",
+      "value_display": "Strategic Affairs Executive Office",
+      "sort_order": 31,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ORGANIZATIONAL_CHANGE_EXECUTIVE_OFFICE",
+      "value_code": "ORGANIZATIONAL_CHANGE_EXECUTIVE_OFFICE",
+      "value_display": "Organizational Change Executive Office",
+      "sort_order": 32,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "WOMEN_CHILDREN_AND_YOUTH_INCLUSION_EXECUTIVE_OFFICE",
+      "value_code": "WOMEN_CHILDREN_AND_YOUTH_INCLUSION_EXECUTIVE_OFFICE",
+      "value_display": "Women, Children and Youth Inclusion Executive Office",
+      "sort_order": 33,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "BASIC_SERVICE_EXECUTIVE_OFFICE",
+      "value_code": "BASIC_SERVICE_EXECUTIVE_OFFICE",
+      "value_display": "Basic Service Executive Office",
+      "sort_order": 34,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "HEAD_OF_MINISTRY_OFFICE",
+      "value_code": "HEAD_OF_MINISTRY_OFFICE",
+      "value_display": "Head of Ministry Office",
+      "sort_order": 35,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "PUBLIC_RELATION_AND_COMMUNICATION_EXECUTIVE_OFFICE",
+      "value_code": "PUBLIC_RELATION_AND_COMMUNICATION_EXECUTIVE_OFFICE",
+      "value_display": "Public Relation and Communication Executive Office",
+      "sort_order": 36,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "LEGAL_SERVICE_EXECUTIVE_OFFICE",
+      "value_code": "LEGAL_SERVICE_EXECUTIVE_OFFICE",
+      "value_display": "Legal Service Executive Office",
+      "sort_order": 37,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "AUDIT_EXECUTIVE_OFFICE",
+      "value_code": "AUDIT_EXECUTIVE_OFFICE",
+      "value_display": "Audit Executive Office",
+      "sort_order": 38,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ETHICS_AND_ANTI_CORRUPTION_EXECUTIVE_OFFICE",
+      "value_code": "ETHICS_AND_ANTI_CORRUPTION_EXECUTIVE_OFFICE",
+      "value_display": "Ethics and Anti-Corruption Executive Office",
+      "sort_order": 39,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ETHIOPIAN_AGRICULTURAL_TRANSFORMATION_INSTITUTE_ATI",
+      "value_code": "ETHIOPIAN_AGRICULTURAL_TRANSFORMATION_INSTITUTE_ATI",
+      "value_display": "Ethiopian Agricultural Transformation Institute (ATI)",
+      "sort_order": 40,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ETHIOPIAN_INSTITUTE_OF_AGRICULTURAL_RESEARCH_EIAR",
+      "value_code": "ETHIOPIAN_INSTITUTE_OF_AGRICULTURAL_RESEARCH_EIAR",
+      "value_display": "Ethiopian Institute of Agricultural Research (EIAR)",
+      "sort_order": 41,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ETHIOPIAN_AGRICULTURAL_AUTHORITY_EAA",
+      "value_code": "ETHIOPIAN_AGRICULTURAL_AUTHORITY_EAA",
+      "value_display": "Ethiopian Agricultural Authority (EAA)",
+      "sort_order": 42,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ETHIOPIAN_COOPERATIVE_COMMISSION",
+      "value_code": "ETHIOPIAN_COOPERATIVE_COMMISSION",
+      "value_display": "Ethiopian Cooperative Commission",
+      "sort_order": 43,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ETHIOPIAN_COFFEE_AND_TEA_AUTHORITY",
+      "value_code": "ETHIOPIAN_COFFEE_AND_TEA_AUTHORITY",
+      "value_display": "Ethiopian Coffee and Tea Authority",
+      "sort_order": 44,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ANIMAL_HEALTH_INSTITUTE_AHI",
+      "value_code": "ANIMAL_HEALTH_INSTITUTE_AHI",
+      "value_display": "Animal Health Institute (AHI)",
+      "sort_order": 45,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "LIVESTOCK_DEVELOPMENT_INSTITUTE_LDI",
+      "value_code": "LIVESTOCK_DEVELOPMENT_INSTITUTE_LDI",
+      "value_display": "Livestock Development Institute (LDI)",
+      "sort_order": 46,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ETHIOPIAN_FORESTRY_DEVELOPMENT_EFD",
+      "value_code": "ETHIOPIAN_FORESTRY_DEVELOPMENT_EFD",
+      "value_display": "Ethiopian Forestry Development (EFD)",
+      "sort_order": 47,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ETHIOPIAN_BIODIVERSITY_INSTITUTE_EBI",
+      "value_code": "ETHIOPIAN_BIODIVERSITY_INSTITUTE_EBI",
+      "value_display": "Ethiopian Biodiversity Institute (EBI)",
+      "sort_order": 48,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "OROMIA_BUREAU_OF_AGRICULTURE",
+      "value_code": "OROMIA_BUREAU_OF_AGRICULTURE",
+      "value_display": "Oromia Bureau of Agriculture",
+      "sort_order": 49,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "AMHARA_BUREAU_OF_AGRICULTURE",
+      "value_code": "AMHARA_BUREAU_OF_AGRICULTURE",
+      "value_display": "Amhara Bureau of Agriculture",
+      "sort_order": 50,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "AMHARA_LIVESTOCK_AND_FISHERIES_RESOURCES_DEVELOPMENT_BUREAU",
+      "value_code": "AMHARA_LIVESTOCK_AND_FISHERIES_RESOURCES_DEVELOPMENT_BUREAU",
+      "value_display": "Amhara Livestock and Fisheries Resources Development Bureau",
+      "sort_order": 51,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "TIGRAY_BUREAU_OF_AGRICULTURE_AND_RURAL_DEVELOPMENT",
+      "value_code": "TIGRAY_BUREAU_OF_AGRICULTURE_AND_RURAL_DEVELOPMENT",
+      "value_display": "Tigray Bureau of Agriculture and Rural Development",
+      "sort_order": 52,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "AFAR_AGRICULTURE_AND_NATURAL_RESOURCE_DEVELOPMENT_BUREAU",
+      "value_code": "AFAR_AGRICULTURE_AND_NATURAL_RESOURCE_DEVELOPMENT_BUREAU",
+      "value_display": "Afar Agriculture and Natural Resource Development Bureau",
+      "sort_order": 53,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "AFAR_BUREAU_OF_LIVESTOCK_AND_FISHERY_RESOURCE_DEVELOPMENT",
+      "value_code": "AFAR_BUREAU_OF_LIVESTOCK_AND_FISHERY_RESOURCE_DEVELOPMENT",
+      "value_display": "Afar Bureau of Livestock and Fishery Resource Development",
+      "sort_order": 54,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "SIDAMA_AGRICULTURE_BUREAU",
+      "value_code": "SIDAMA_AGRICULTURE_BUREAU",
+      "value_display": "Sidama Agriculture Bureau",
+      "sort_order": 55,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "SIDAMA_LIVESTOCK_RESOURCE_DEVELOPMENT_BUREAU",
+      "value_code": "SIDAMA_LIVESTOCK_RESOURCE_DEVELOPMENT_BUREAU",
+      "value_display": "Sidama Livestock Resource Development Bureau",
+      "sort_order": 56,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "SOUTH_ETHIOPIA_REGION_BUREAU_OF_AGRICULTURE",
+      "value_code": "SOUTH_ETHIOPIA_REGION_BUREAU_OF_AGRICULTURE",
+      "value_display": "South Ethiopia Region Bureau of Agriculture",
+      "sort_order": 57,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "CENTRAL_ETHIOPIA_REGION_BUREAU_OF_AGRICULTURE",
+      "value_code": "CENTRAL_ETHIOPIA_REGION_BUREAU_OF_AGRICULTURE",
+      "value_display": "Central Ethiopia Region Bureau of Agriculture",
+      "sort_order": 58,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "SOUTH_WEST_ETHIOPIA_PEOPLES_REGION_BUREAU_OF_AGRICULTURE",
+      "value_code": "SOUTH_WEST_ETHIOPIA_PEOPLES_REGION_BUREAU_OF_AGRICULTURE",
+      "value_display": "South West Ethiopia Peoples Region Bureau of Agriculture",
+      "sort_order": 59,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "SOMALI_REGIONAL_STATE_BUREAU_OF_AGRICULTURE",
+      "value_code": "SOMALI_REGIONAL_STATE_BUREAU_OF_AGRICULTURE",
+      "value_display": "Somali Regional State Bureau of Agriculture",
+      "sort_order": 60,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "BENISHANGUL_GUMUZ_REGIONAL_STATE_AGRICULTURE_BUREAU",
+      "value_code": "BENISHANGUL_GUMUZ_REGIONAL_STATE_AGRICULTURE_BUREAU",
+      "value_display": "Benishangul Gumuz Regional State Agriculture Bureau",
+      "sort_order": 61,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "GAMBELLA_REGION_AGRICULTURE_AND_NATURAL_RESOURCES_BUREAU",
+      "value_code": "GAMBELLA_REGION_AGRICULTURE_AND_NATURAL_RESOURCES_BUREAU",
+      "value_display": "Gambella Region Agriculture and Natural Resources Bureau",
+      "sort_order": 62,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "HARARI_REGION_AGRICULTURAL_BUREAU_LIVESTOCK_AND_FISHERY_OFFICE",
+      "value_code": "HARARI_REGION_AGRICULTURAL_BUREAU_LIVESTOCK_AND_FISHERY_OFFICE",
+      "value_display": "Harari Region Agricultural Bureau, Livestock and Fishery Office",
+      "sort_order": 63,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "DIRE_DAWA_AGRICULTURE_WATER_MINES_AND_ENERGY_BUREAU",
+      "value_code": "DIRE_DAWA_AGRICULTURE_WATER_MINES_AND_ENERGY_BUREAU",
+      "value_display": "Dire Dawa Agriculture, Water, Mines and Energy Bureau",
+      "sort_order": 64,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ADDIS_ABABA_FARMERS_AND_URBAN_AGRICULTURE_DEVELOPMENT_COMMISSION",
+      "value_code": "ADDIS_ABABA_FARMERS_AND_URBAN_AGRICULTURE_DEVELOPMENT_COMMISSION",
+      "value_display": "Addis Ababa Farmers and Urban Agriculture Development Commission",
+      "sort_order": 65,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "BUREAU_SECTOR_WING_CROPS_LIVESTOCK_NATURAL_RESOURCES",
+      "value_code": "BUREAU_SECTOR_WING_CROPS_LIVESTOCK_NATURAL_RESOURCES",
+      "value_display": "Bureau Sector Wing (Crops, Livestock, Natural Resources)",
+      "sort_order": 66,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "DIRECTORATE",
+      "value_code": "DIRECTORATE",
+      "value_display": "Directorate",
+      "sort_order": 67,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ZONE_AGRICULTURE_OFFICE",
+      "value_code": "ZONE_AGRICULTURE_OFFICE",
+      "value_display": "Zone Agriculture Office",
+      "sort_order": 68,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "WOREDA_AGRICULTURE_OFFICE",
+      "value_code": "WOREDA_AGRICULTURE_OFFICE",
+      "value_display": "Woreda Agriculture Office",
+      "sort_order": 69,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "WOREDA_EXTENSION_TEAM",
+      "value_code": "WOREDA_EXTENSION_TEAM",
+      "value_display": "Woreda Extension Team",
+      "sort_order": 70,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "WOREDA_SUPERVISION",
+      "value_code": "WOREDA_SUPERVISION",
+      "value_display": "Woreda Supervision",
+      "sort_order": 71,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "WOREDA_TECHNICAL_TEAM",
+      "value_code": "WOREDA_TECHNICAL_TEAM",
+      "value_display": "Woreda Technical Team",
+      "sort_order": 72,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FARMER_TRAINING_CENTRE",
+      "value_code": "FARMER_TRAINING_CENTRE",
+      "value_display": "Farmer Training Centre",
+      "sort_order": 73,
+      "display_i18n": {}
+    }
+  ]
+}
