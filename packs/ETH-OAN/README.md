@@ -30,9 +30,21 @@ python3 validate_pack.py ../../packs/ETH-OAN && python3 ../ci/check_pack_lists.p
 
 What `eth_oan_additions/` holds: whole lists `ETH` does not have; `values/` (values added to an
 `ETH` list); `attributes/` (fields and their values on an `ETH` list, e.g. the Ethio-Seed / MoA
-fields); `displays/` (shown names); `recodes/` (`ETH` values given another code; every reference
-follows) and `removals/` (`ETH` values this pack does not offer), both unused: a Gen1 value that
-`ETH` already has keeps `ETH`'s code, and `sources/gen1_alignment/crosswalk.csv` pairs the two. This JSON is the only source: no SQL seeds reference data.
+fields); `displays/` (shown names); `recodes/` (`ETH` values given the Gen1 code; every
+reference follows) and `removals/` (`ETH` values this pack does not offer; unused).
+This JSON is the only source: no SQL seeds reference data.
+
+Gen1 rule (the OpenAgriNet farmer registry's code lists), list by list:
+- a Gen1 value whose name is exactly a Gen2 value's name (letter case aside) gives that value
+  its Gen1 code: Cereals `CROPCAT_CEREAL` is `cereals`, Mango `CROP_MANGO` is `mango`. In an
+  `ETH` list that is a `recodes/` entry; in a list of our own the file itself carries the code.
+- a Gen1 value with no exact name in Gen2 is added with its Gen1 code and name (Pulses
+  `pulses` next to Food legumes).
+- no Gen2 value is removed.
+
+`sources/gen1_alignment/crosswalk.csv` records, per Gen1 value, the Gen2 code before and after.
+Gen1 has two codes for Malt Barley (`malt_barley`, `malt`); the value takes `malt_barley`.
+Geography is not part of this rule yet (a separate change).
 
 `manifest.json` records the source file's SHA-256, so you can tell whether a rebuild used the
 same input.

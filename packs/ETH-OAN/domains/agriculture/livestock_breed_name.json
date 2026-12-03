@@ -51,7 +51,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.01",
         "breed_type": "Indigenous",
         "abbreviation": "ABE",
@@ -67,7 +67,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.02",
         "breed_type": "Indigenous",
         "abbreviation": "ABI",
@@ -83,7 +83,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.03",
         "breed_type": "Indigenous",
         "abbreviation": "ADW",
@@ -99,7 +99,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.04",
         "breed_type": "Indigenous",
         "abbreviation": "AFA",
@@ -115,7 +115,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.05",
         "breed_type": "Indigenous",
         "abbreviation": "AMB",
@@ -131,7 +131,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.06",
         "breed_type": "Indigenous",
         "abbreviation": "ARA",
@@ -147,7 +147,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.07",
         "breed_type": "Indigenous",
         "abbreviation": "ARS",
@@ -163,7 +163,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.08",
         "breed_type": "Indigenous",
         "abbreviation": "BAL",
@@ -179,7 +179,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.09",
         "breed_type": "Indigenous",
         "abbreviation": "BEGc",
@@ -195,7 +195,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.10",
         "breed_type": "Indigenous",
         "abbreviation": "BOR",
@@ -211,7 +211,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.11",
         "breed_type": "Indigenous",
         "abbreviation": "FOG",
@@ -227,7 +227,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.12",
         "breed_type": "Indigenous",
         "abbreviation": "GOF",
@@ -243,7 +243,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.13",
         "breed_type": "Indigenous",
         "abbreviation": "GUR",
@@ -259,7 +259,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.14",
         "breed_type": "Indigenous",
         "abbreviation": "HAM",
@@ -275,7 +275,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.15",
         "breed_type": "Indigenous",
         "abbreviation": "HAR",
@@ -291,7 +291,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.16",
         "breed_type": "Indigenous",
         "abbreviation": "HORc",
@@ -307,7 +307,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.17",
         "breed_type": "Indigenous",
         "abbreviation": "JEM",
@@ -323,7 +323,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.18",
         "breed_type": "Indigenous",
         "abbreviation": "JID",
@@ -339,7 +339,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.19",
         "breed_type": "Indigenous",
         "abbreviation": "JIJ",
@@ -355,7 +355,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.20",
         "breed_type": "Indigenous",
         "abbreviation": "MED",
@@ -371,7 +371,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.21",
         "breed_type": "Indigenous",
         "abbreviation": "MUR",
@@ -387,7 +387,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.22",
         "breed_type": "Indigenous",
         "abbreviation": "OGA",
@@ -403,7 +403,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.23",
         "breed_type": "Indigenous",
         "abbreviation": "RAY-A",
@@ -419,7 +419,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.24",
         "breed_type": "Indigenous",
         "abbreviation": "SHE",
@@ -435,7 +435,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.01.25",
         "breed_type": "Indigenous",
         "abbreviation": "SMA",
@@ -451,7 +451,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.02.01",
         "breed_type": "Exotic",
         "abbreviation": "HOL",
@@ -467,7 +467,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.02.02",
         "breed_type": "Exotic",
         "abbreviation": "JER",
@@ -483,7 +483,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.02.03",
         "breed_type": "Exotic",
         "abbreviation": "SIM",
@@ -499,7 +499,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.02.04",
         "breed_type": "Exotic",
         "abbreviation": "AYR",
@@ -515,7 +515,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.03.02.01-01.16",
         "breed_type": "Cross",
         "abbreviation": "HOL-HOR",
@@ -531,7 +531,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.03.02.02-01.07",
         "breed_type": "Cross",
         "abbreviation": "JER-ARS",
@@ -547,7 +547,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.03.02.02-01.16",
         "breed_type": "Cross",
         "abbreviation": "JER-HOR",
@@ -563,7 +563,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.03.02.03-01.10",
         "breed_type": "Cross",
         "abbreviation": "SIM-BOR",
@@ -579,7 +579,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_code": "1.03.02.03-01.16",
         "breed_type": "Cross",
         "abbreviation": "SIM-HOR",
@@ -595,7 +595,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.01",
         "breed_type": "Indigenous",
         "abbreviation": "ABEg",
@@ -611,7 +611,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.02",
         "breed_type": "Indigenous",
         "abbreviation": "AFAg",
@@ -627,7 +627,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.03",
         "breed_type": "Indigenous",
         "abbreviation": "AGE",
@@ -643,7 +643,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.04",
         "breed_type": "Indigenous",
         "abbreviation": "ARA",
@@ -659,7 +659,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.05",
         "breed_type": "Indigenous",
         "abbreviation": "ARS-BAL",
@@ -675,7 +675,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.06",
         "breed_type": "Indigenous",
         "abbreviation": "BEGg",
@@ -691,7 +691,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.07",
         "breed_type": "Indigenous",
         "abbreviation": "CEN-HIG",
@@ -707,7 +707,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.08",
         "breed_type": "Indigenous",
         "abbreviation": "FEL",
@@ -723,7 +723,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.09",
         "breed_type": "Indigenous",
         "abbreviation": "GUM",
@@ -739,7 +739,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.10",
         "breed_type": "Indigenous",
         "abbreviation": "HAR-HIG",
@@ -755,7 +755,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.11",
         "breed_type": "Indigenous",
         "abbreviation": "KEF",
@@ -771,7 +771,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.12",
         "breed_type": "Indigenous",
         "abbreviation": "ILLg",
@@ -787,7 +787,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.13",
         "breed_type": "Indigenous",
         "abbreviation": "LON-EAR-SOM",
@@ -803,7 +803,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.14",
         "breed_type": "Indigenous",
         "abbreviation": "MAE",
@@ -819,7 +819,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.15",
         "breed_type": "Indigenous",
         "abbreviation": "SHO-EAR-SOM",
@@ -835,7 +835,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.16",
         "breed_type": "Indigenous",
         "in_etlits_registry": false,
@@ -850,7 +850,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.17",
         "breed_type": "Indigenous",
         "abbreviation": "WES-LOW",
@@ -866,7 +866,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.18",
         "breed_type": "Indigenous",
         "abbreviation": "WID",
@@ -882,7 +882,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.01.19",
         "breed_type": "Indigenous",
         "in_etlits_registry": false,
@@ -897,7 +897,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.02.01",
         "breed_type": "Exotic",
         "abbreviation": "ANG-N",
@@ -913,7 +913,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.02.02",
         "breed_type": "Exotic",
         "abbreviation": "TOG",
@@ -929,7 +929,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.03.02.01-01.10",
         "breed_type": "Cross",
         "abbreviation": "ANG-N-HAR-HIG",
@@ -945,7 +945,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.03.02.01-01.13",
         "breed_type": "Cross",
         "abbreviation": "ANG-N-LON-EAR-SOM",
@@ -961,7 +961,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_code": "2.03.02.02-01.10",
         "breed_type": "Cross",
         "abbreviation": "TOG-HAR-HIG",
@@ -977,7 +977,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.01",
         "breed_type": "Indigenous",
         "abbreviation": "ABEs",
@@ -993,7 +993,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.02",
         "breed_type": "Indigenous",
         "abbreviation": "AFAs",
@@ -1009,7 +1009,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.03",
         "breed_type": "Indigenous",
         "abbreviation": "ARSs",
@@ -1025,7 +1025,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.04",
         "breed_type": "Indigenous",
         "abbreviation": "BEGs",
@@ -1041,7 +1041,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.05",
         "breed_type": "Indigenous",
         "abbreviation": "BEG-DEG",
@@ -1057,7 +1057,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.06",
         "breed_type": "Indigenous",
         "abbreviation": "BLA-HEA-SOM",
@@ -1073,7 +1073,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.07",
         "breed_type": "Indigenous",
         "abbreviation": "BON",
@@ -1089,7 +1089,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.08",
         "breed_type": "Indigenous",
         "abbreviation": "DAN",
@@ -1105,7 +1105,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.09",
         "breed_type": "Indigenous",
         "abbreviation": "FAR",
@@ -1121,7 +1121,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.10",
         "breed_type": "Indigenous",
         "abbreviation": "HORs",
@@ -1137,7 +1137,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.11",
         "breed_type": "Indigenous",
         "abbreviation": "ILLs",
@@ -1153,7 +1153,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.12",
         "breed_type": "Indigenous",
         "abbreviation": "MEN",
@@ -1169,7 +1169,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.01.13",
         "breed_type": "Indigenous",
         "abbreviation": "TUK",
@@ -1185,7 +1185,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.02.01",
         "breed_type": "Exotic",
         "abbreviation": "AWA",
@@ -1201,7 +1201,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.02.02",
         "breed_type": "Exotic",
         "abbreviation": "BLE-DU-MAI",
@@ -1217,7 +1217,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.02.03",
         "breed_type": "Exotic",
         "abbreviation": "COR",
@@ -1233,7 +1233,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.02.04",
         "breed_type": "Exotic",
         "abbreviation": "DOR",
@@ -1249,7 +1249,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.02.05",
         "breed_type": "Exotic",
         "abbreviation": "HAMs",
@@ -1265,7 +1265,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.02.06",
         "breed_type": "Exotic",
         "abbreviation": "MER",
@@ -1281,7 +1281,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.02.07",
         "breed_type": "Exotic",
         "abbreviation": "ROM",
@@ -1297,7 +1297,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.03.02.01-01.12",
         "breed_type": "Cross",
         "abbreviation": "AWA-MEN",
@@ -1313,7 +1313,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.03.02.02-01.12",
         "breed_type": "Cross",
         "abbreviation": "BLE-DU-MAI-MEN",
@@ -1329,7 +1329,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.03.02.04-01.12",
         "breed_type": "Cross",
         "abbreviation": "DOR-MEN",
@@ -1345,7 +1345,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.03.02.05-01.12",
         "breed_type": "Cross",
         "abbreviation": "HAM-MEN",
@@ -1361,7 +1361,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_SHEEP",
+        "species": "sheep",
         "breed_code": "3.03.02.07-01.12",
         "breed_type": "Cross",
         "abbreviation": "ROM-MEN",
@@ -1377,7 +1377,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CAMEL",
+        "species": "camel",
         "breed_code": "4.01.01",
         "breed_type": "Indigenous",
         "abbreviation": "AMI",
@@ -1393,7 +1393,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CAMEL",
+        "species": "camel",
         "breed_code": "4.01.02",
         "breed_type": "Indigenous",
         "abbreviation": "GEL",
@@ -1409,7 +1409,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CAMEL",
+        "species": "camel",
         "breed_code": "4.01.03",
         "breed_type": "Indigenous",
         "abbreviation": "HOO",
@@ -1425,7 +1425,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CAMEL",
+        "species": "camel",
         "breed_code": "4.01.04",
         "breed_type": "Indigenous",
         "abbreviation": "JIJc",
@@ -1441,7 +1441,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CAMEL",
+        "species": "camel",
         "breed_code": "4.01.05",
         "breed_type": "Indigenous",
         "abbreviation": "LIB",
@@ -1457,7 +1457,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CAMEL",
+        "species": "camel",
         "breed_code": "4.01.06",
         "breed_type": "Indigenous",
         "abbreviation": "MIL",
@@ -1473,7 +1473,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "National Livestock Data Standard (MOA, 2024)",
-        "species": "LSTK_CAMEL",
+        "species": "camel",
         "breed_code": "4.01.07",
         "breed_type": "Indigenous",
         "abbreviation": "SHI",
@@ -1489,7 +1489,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "ET-LITS registry",
-        "species": "LSTK_GOAT",
+        "species": "goat",
         "breed_type": "Exotic",
         "in_etlits_registry": true,
         "in_national_standard": false
@@ -1503,7 +1503,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "ET-LITS registry",
-        "species": "LSTK_CATTLE",
+        "species": "cattle",
         "breed_type": "Exotic",
         "in_etlits_registry": true,
         "in_national_standard": false
@@ -1517,7 +1517,7 @@
       "display_i18n": {},
       "attributes": {
         "source": "ET-LITS registry",
-        "species": "LSTK_CAMEL",
+        "species": "camel",
         "breed_type": "Indigenous",
         "in_etlits_registry": true,
         "in_national_standard": false

@@ -10,7 +10,7 @@
     "additionalProperties": false
   },
   "values": {
-    "CROPCAT_CEREAL": {
+    "cereals": {
       "description": "Cereal Crops"
     },
     "CROPCAT_FOOD_LEGUME": {

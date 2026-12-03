@@ -462,6 +462,18 @@
       "value_display": "Birds Eye Spot",
       "sort_order": 76,
       "display_i18n": {}
+    },
+    {
+      "value_id": "mlnd",
+      "value_code": "mlnd",
+      "value_display": "MLND",
+      "sort_order": 77
+    },
+    {
+      "value_id": "septoria_leaf_spot",
+      "value_code": "septoria_leaf_spot",
+      "value_display": "Septoria Leaf Spot",
+      "sort_order": 78
     }
   ]
 }

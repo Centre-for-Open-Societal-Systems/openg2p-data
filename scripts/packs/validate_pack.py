@@ -501,7 +501,9 @@ def check_samples(pack_dir, r, geo_ids):
                     f"{head.get('relationship_to_head')}, not SELF")
         # headship_type must agree with the head's gender, or every gender
         # breakdown of headship disagrees with the underlying people
-        want = {"MALE": "MALE_HEADED", "FEMALE": "FEMALE_HEADED"}.get(head.get("gender"))
+        # ETH-OAN keeps Gen1's gender codes (Male, Female); the other packs use MALE, FEMALE.
+        want = {"MALE": "MALE_HEADED", "FEMALE": "FEMALE_HEADED",
+                "Male": "MALE_HEADED", "Female": "FEMALE_HEADED"}.get(head.get("gender"))
         if want and h.get("headship_type") not in (want, "CHILD_HEADED",
                                                    "ELDERLY_HEADED", "DISABLED_HEADED"):
             r.error(f"household {h.get('household_id')} is {h.get('headship_type')} "
@@ -604,8 +606,11 @@ PERSON_NAME = re.compile(r"^[A-Za-z]+(?:[ '][A-Za-z]+)*$")
 EAR_TAG = re.compile(r"^ET[0-9]{10}$")
 
 # farms.json names a species by its LIVESTOCK_TYPE code; the registries use
-# LIVESTOCK_SPECIES. This is the one place the two are joined.
+# LIVESTOCK_SPECIES. This is the one place the two are joined. ETH-OAN keeps
+# Gen1's codes (cattle); the ETH pack's are LSTK_CATTLE.
 LIVESTOCK_SPECIES_OF_TYPE = {
+    "cattle": "CATTLE", "goat": "GOATS", "sheep": "SHEEP", "chicken": "POULTRY",
+    "donkey": "EQUINES", "horse": "EQUINES", "mule": "EQUINES", "camel": "CAMELS",
     "LSTK_CATTLE": "CATTLE", "LSTK_GOAT": "GOATS", "LSTK_SHEEP": "SHEEP", "LSTK_CHICKEN": "POULTRY",
     "LSTK_DONKEY": "EQUINES", "LSTK_HORSE": "EQUINES", "LSTK_MULE": "EQUINES", "LSTK_CAMEL": "CAMELS",
 }

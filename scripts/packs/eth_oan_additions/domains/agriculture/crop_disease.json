@@ -12,22 +12,22 @@
       "display_i18n": {}
     },
     {
-      "value_id": "CROP_DISEASE_POWDERY_MILDEW",
-      "value_code": "POWDERY_MILDEW",
+      "value_id": "powdery_mildew",
+      "value_code": "powdery_mildew",
       "value_display": "Powdery mildew",
       "sort_order": 2,
       "display_i18n": {}
     },
     {
-      "value_id": "CROP_DISEASE_DOWNY_MILDEW",
-      "value_code": "DOWNY_MILDEW",
+      "value_id": "downy_mildew",
+      "value_code": "downy_mildew",
       "value_display": "Downy mildew",
       "sort_order": 3,
       "display_i18n": {}
     },
     {
-      "value_id": "CROP_DISEASE_RUST",
-      "value_code": "RUST",
+      "value_id": "rust",
+      "value_code": "rust",
       "value_display": "Rust",
       "sort_order": 4,
       "display_i18n": {}
@@ -40,8 +40,8 @@
       "display_i18n": {}
     },
     {
-      "value_id": "CROP_DISEASE_WILT",
-      "value_code": "WILT",
+      "value_id": "wilt",
+      "value_code": "wilt",
       "value_display": "Wilt",
       "sort_order": 6,
       "display_i18n": {}
@@ -61,15 +61,15 @@
       "display_i18n": {}
     },
     {
-      "value_id": "CROP_DISEASE_ANTHRACNOSE",
-      "value_code": "ANTHRACNOSE",
+      "value_id": "anthracnose",
+      "value_code": "anthracnose",
       "value_display": "Anthracnose",
       "sort_order": 9,
       "display_i18n": {}
     },
     {
-      "value_id": "CROP_DISEASE_ROOT_ROT",
-      "value_code": "ROOT_ROT",
+      "value_id": "root_rot",
+      "value_code": "root_rot",
       "value_display": "Root rot",
       "sort_order": 10,
       "display_i18n": {}

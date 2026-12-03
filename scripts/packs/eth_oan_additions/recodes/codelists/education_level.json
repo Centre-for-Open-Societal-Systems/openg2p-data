@@ -1,0 +1,12 @@
+{
+  "values": {
+    "CAN_READ_AND_WRITE": {
+      "value_id": "read_write",
+      "value_code": "read_write"
+    },
+    "ILLITERATE": {
+      "value_id": "illiterate",
+      "value_code": "illiterate"
+    }
+  }
+}

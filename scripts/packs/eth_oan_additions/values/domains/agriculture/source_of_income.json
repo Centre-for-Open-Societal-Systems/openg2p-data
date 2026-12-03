@@ -5,6 +5,18 @@
       "value_code": "shop",
       "value_display": "own small shop",
       "sort_order": 5
+    },
+    {
+      "value_id": "gov_ngo",
+      "value_code": "gov_ngo",
+      "value_display": "Government/ NGO support",
+      "sort_order": 6
+    },
+    {
+      "value_id": "other",
+      "value_code": "other",
+      "value_display": "Others",
+      "sort_order": 7
     }
   ]
 }

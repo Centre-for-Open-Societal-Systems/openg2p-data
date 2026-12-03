@@ -1,0 +1,16 @@
+{
+  "values": {
+    "WS_RAINFED": {
+      "value_id": "rainfall",
+      "value_code": "rainfall"
+    },
+    "WS_SURFACE_WATER": {
+      "value_id": "surface_water",
+      "value_code": "surface_water"
+    },
+    "WS_WATER_HARVESTING": {
+      "value_id": "water_harvesting",
+      "value_code": "water_harvesting"
+    }
+  }
+}

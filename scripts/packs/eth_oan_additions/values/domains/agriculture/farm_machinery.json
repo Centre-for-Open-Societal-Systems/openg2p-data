@@ -29,6 +29,18 @@
       "value_code": "rice_polisher",
       "value_display": "Rice polisher",
       "sort_order": 11
+    },
+    {
+      "value_id": "multi_crop_trasher",
+      "value_code": "multi_crop_trasher",
+      "value_display": "Multi-Crop Trasher",
+      "sort_order": 12
+    },
+    {
+      "value_id": "planter",
+      "value_code": "planter",
+      "value_display": "Planter",
+      "sort_order": 13
     }
   ]
 }

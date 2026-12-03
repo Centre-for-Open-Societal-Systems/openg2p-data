@@ -88,7 +88,7 @@
       "sort_order": 1,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "release_year": 2006,
         "breeding_code": "DZ-Cr-387 (RIL-355)",
         "official_name": "Quncho",
@@ -105,7 +105,7 @@
       "sort_order": 2,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/524/",
         "release_date": "2012-05-01",
@@ -167,7 +167,7 @@
       "sort_order": 5,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/580/",
         "release_date": "2011-01-01",
@@ -187,7 +187,7 @@
       "sort_order": 6,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/321/",
         "release_date": "2013-01-01",
@@ -223,7 +223,7 @@
       "sort_order": 8,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/781/",
         "release_date": "2009-01-01",
@@ -243,7 +243,7 @@
       "sort_order": 100,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/2/",
         "release_date": "2020-01-01",
@@ -263,7 +263,7 @@
       "sort_order": 101,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/3/",
         "release_date": "2020-01-01",
@@ -285,7 +285,7 @@
         "am": "ቢሾፍቱ"
       },
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/4/",
         "release_date": "2020-01-01",
@@ -346,7 +346,7 @@
       "sort_order": 105,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/9/",
         "release_date": "2020-01-01",
@@ -365,7 +365,7 @@
       "sort_order": 106,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/10/",
         "release_date": "2021-01-01",
@@ -384,7 +384,7 @@
       "sort_order": 107,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/11/",
         "release_date": "2021-01-01",
@@ -405,7 +405,7 @@
         "am": "ቦኒ"
       },
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/12/",
         "release_date": "2021-01-01",
@@ -507,7 +507,7 @@
       "sort_order": 113,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/17/",
         "release_date": "2021-01-01",
@@ -526,7 +526,7 @@
       "sort_order": 114,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/18/",
         "release_date": "2021-01-01",
@@ -545,7 +545,7 @@
       "sort_order": 115,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/19/",
         "release_date": "2021-01-01",
@@ -600,7 +600,7 @@
       "sort_order": 118,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/23/",
         "release_date": "2021-01-01",
@@ -621,7 +621,7 @@
         "am": "ራስ"
       },
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/24/",
         "release_date": "2021-01-01",
@@ -642,7 +642,7 @@
         "am": "ሸዋ"
       },
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/25/",
         "release_date": "2021-01-01",
@@ -661,7 +661,7 @@
       "sort_order": 121,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/26/",
@@ -681,7 +681,7 @@
       "sort_order": 122,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/27/",
@@ -703,7 +703,7 @@
         "am": "ሀሴት"
       },
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/28/",
@@ -725,7 +725,7 @@
         "am": "ሜኤሶ"
       },
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/29/",
@@ -747,7 +747,7 @@
         "am": "እቴቱ"
       },
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/30/",
@@ -769,7 +769,7 @@
         "am": "ግራር"
       },
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/31/",
         "release_date": "2021-01-01",
@@ -788,7 +788,7 @@
       "sort_order": 127,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/32/",
         "release_date": "2021-01-01",
@@ -809,7 +809,7 @@
         "am": "ዴቢኔ"
       },
       "attributes": {
-        "crop": "CROP_LENTIL",
+        "crop": "lentil",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/33/",
         "release_date": "2021-01-01",
@@ -828,7 +828,7 @@
       "sort_order": 129,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_LENTIL",
+        "crop": "lentil",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/34/",
         "release_date": "2021-01-01",
@@ -847,7 +847,7 @@
       "sort_order": 130,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/40/",
         "release_date": "2021-01-01",
@@ -866,7 +866,7 @@
       "sort_order": 131,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/41/",
         "release_date": "2021-01-01",
@@ -905,7 +905,7 @@
       "sort_order": 133,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FENUGREEK",
+        "crop": "fenugreek",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/43/",
         "release_date": "2021-01-01",
@@ -924,7 +924,7 @@
       "sort_order": 134,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FENUGREEK",
+        "crop": "fenugreek",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/44/",
         "release_date": "2021-01-01",
@@ -943,7 +943,7 @@
       "sort_order": 135,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FENUGREEK",
+        "crop": "fenugreek",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/45/",
         "release_date": "2021-01-01",
@@ -981,7 +981,7 @@
       "sort_order": 137,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/819/",
         "release_date": "2010-01-01",
@@ -1000,7 +1000,7 @@
       "sort_order": 138,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CASSAVA",
+        "crop": "cassava",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/50/",
         "release_date": "2021-01-01",
@@ -1019,7 +1019,7 @@
       "sort_order": 139,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_YAM",
+        "crop": "yam",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/51/",
         "release_date": "2021-01-01",
@@ -1038,7 +1038,7 @@
       "sort_order": 140,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TOMATO",
+        "crop": "tomato",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/52/",
         "release_date": "2021-01-01",
@@ -1057,7 +1057,7 @@
       "sort_order": 141,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TOMATO",
+        "crop": "tomato",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/53/",
         "release_date": "2021-01-01",
@@ -1076,7 +1076,7 @@
       "sort_order": 142,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TOMATO",
+        "crop": "tomato",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/54/",
         "release_date": "2021-01-01",
@@ -1095,7 +1095,7 @@
       "sort_order": 143,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_GARLIC",
+        "crop": "garlic",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/55/",
         "release_date": "2021-01-01",
@@ -1114,7 +1114,7 @@
       "sort_order": 144,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_ONION",
+        "crop": "onion",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/56/",
         "release_date": "2021-01-01",
@@ -1133,7 +1133,7 @@
       "sort_order": 145,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_ONION",
+        "crop": "onion",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/57/",
         "release_date": "2021-01-01",
@@ -1152,7 +1152,7 @@
       "sort_order": 146,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_PEPPER",
+        "crop": "pepper",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/58/",
         "release_date": "2021-01-01",
@@ -1171,7 +1171,7 @@
       "sort_order": 147,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_PEPPER",
+        "crop": "pepper",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/59/",
         "release_date": "2021-01-01",
@@ -1190,7 +1190,7 @@
       "sort_order": 148,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_PEPPER",
+        "crop": "pepper",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/60/",
         "release_date": "2021-01-01",
@@ -1209,7 +1209,7 @@
       "sort_order": 149,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_PEPPER",
+        "crop": "pepper",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/62/",
         "release_date": "2021-01-01",
@@ -1228,7 +1228,7 @@
       "sort_order": 150,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_PEPPER",
+        "crop": "pepper",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/63/",
         "release_date": "2021-01-01",
@@ -1247,7 +1247,7 @@
       "sort_order": 151,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CABBAGE",
+        "crop": "cabbage",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/64/",
         "release_date": "2021-01-01",
@@ -1266,7 +1266,7 @@
       "sort_order": 152,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CABBAGE",
+        "crop": "cabbage",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/65/",
         "release_date": "2021-01-01",
@@ -1285,7 +1285,7 @@
       "sort_order": 153,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CABBAGE",
+        "crop": "cabbage",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/66/",
         "release_date": "2021-01-01",
@@ -1672,7 +1672,7 @@
       "sort_order": 173,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/88/",
         "release_date": "2021-01-01",
@@ -1691,7 +1691,7 @@
       "sort_order": 174,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/89/",
         "release_date": "2020-05-01",
@@ -1710,7 +1710,7 @@
       "sort_order": 175,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/90/",
         "release_date": "2021-01-01",
@@ -1748,7 +1748,7 @@
       "sort_order": 177,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/93/",
         "release_date": "2019-01-01",
@@ -1767,7 +1767,7 @@
       "sort_order": 178,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/94/",
         "release_date": "2019-01-01",
@@ -1786,7 +1786,7 @@
       "sort_order": 179,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/95/",
         "release_date": "2019-01-01",
@@ -1805,7 +1805,7 @@
       "sort_order": 180,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/96/",
         "release_date": "2019-01-01",
@@ -1887,7 +1887,7 @@
       "sort_order": 184,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/100/",
         "release_date": "2020-05-01",
@@ -1967,7 +1967,7 @@
       "sort_order": 188,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/105/",
         "release_date": "2019-01-01",
@@ -1986,7 +1986,7 @@
       "sort_order": 189,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/106/",
         "release_date": "2019-01-01",
@@ -2006,7 +2006,7 @@
       "sort_order": 190,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/108/",
         "release_date": "2019-01-01",
@@ -2026,7 +2026,7 @@
       "sort_order": 191,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/109/",
         "release_date": "2019-01-01",
@@ -2048,7 +2048,7 @@
         "am": "ጥላሁን"
       },
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/110/",
         "release_date": "2019-01-01",
@@ -2067,7 +2067,7 @@
       "sort_order": 193,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/111/",
         "release_date": "2020-05-01",
@@ -2087,7 +2087,7 @@
       "sort_order": 194,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "release_year": 2019,
         "official_name": "Kalu (SIMA)",
         "research_centre": "Sirinka ARC/ARARI",
@@ -2103,7 +2103,7 @@
       "sort_order": 195,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/113/",
         "release_date": "2020-05-01",
@@ -2122,7 +2122,7 @@
       "sort_order": 196,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/114/",
         "release_date": "2019-01-01",
@@ -2141,7 +2141,7 @@
       "sort_order": 197,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/116/",
         "release_date": "2019-01-01",
@@ -2160,7 +2160,7 @@
       "sort_order": 198,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/117/",
         "release_date": "2019-01-01",
@@ -2181,7 +2181,7 @@
         "am": "ጃቢ"
       },
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/118/",
         "release_date": "2019-01-01",
@@ -2200,7 +2200,7 @@
       "sort_order": 200,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/120/",
         "release_date": "2019-01-01",
@@ -2219,7 +2219,7 @@
       "sort_order": 201,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/121/",
         "release_date": "2019-01-01",
@@ -2240,7 +2240,7 @@
         "am": "ሞይቦን"
       },
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/124/",
         "release_date": "2019-01-01",
@@ -2261,7 +2261,7 @@
         "am": "ቶሻ"
       },
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/125/",
         "release_date": "2019-01-01",
@@ -2282,7 +2282,7 @@
         "am": "ጀልዱ"
       },
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/126/",
@@ -2302,7 +2302,7 @@
       "sort_order": 205,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "release_year": 2019,
         "official_name": "Mitik (ICCV-93954)",
         "research_centre": "Sirinka ARC (ARARI)",
@@ -2320,7 +2320,7 @@
         "am": "ሜልባ"
       },
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "release_year": 2019,
         "official_name": "Melba (ICCV-07108)",
         "research_centre": "Sinana ARC (ORARI)",
@@ -2336,7 +2336,7 @@
       "sort_order": 207,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/129/",
         "release_date": "2019-01-01",
@@ -2355,7 +2355,7 @@
       "sort_order": 208,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/130/",
         "release_date": "2019-01-01",
@@ -2374,7 +2374,7 @@
       "sort_order": 209,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_LENTIL",
+        "crop": "lentil",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/131/",
         "release_date": "2019-01-01",
@@ -2393,7 +2393,7 @@
       "sort_order": 210,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/135/",
         "release_date": "2020-05-01",
@@ -2412,7 +2412,7 @@
       "sort_order": 211,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/140/",
         "release_date": "2019-01-01",
@@ -2473,7 +2473,7 @@
       "sort_order": 214,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/143/",
@@ -2493,7 +2493,7 @@
       "sort_order": 215,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/144/",
         "release_date": "2020-05-01",
@@ -2512,7 +2512,7 @@
       "sort_order": 216,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/145/",
@@ -2532,7 +2532,7 @@
       "sort_order": 217,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/146/",
         "release_date": "2020-05-01",
@@ -2589,7 +2589,7 @@
       "sort_order": 220,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/149/",
         "release_date": "2020-05-01",
@@ -2666,7 +2666,7 @@
       "sort_order": 224,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/153/",
         "release_date": "2020-05-01",
@@ -2685,7 +2685,7 @@
       "sort_order": 225,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/154/",
         "release_date": "2020-05-01",
@@ -2704,7 +2704,7 @@
       "sort_order": 226,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/155/",
         "release_date": "2020-05-05",
@@ -2761,7 +2761,7 @@
       "sort_order": 229,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/160/",
         "release_date": "2020-05-01",
@@ -2780,7 +2780,7 @@
       "sort_order": 230,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/161/",
         "release_date": "2020-05-01",
@@ -2799,7 +2799,7 @@
       "sort_order": 231,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/165/",
         "release_date": "2020-05-01",
@@ -2818,7 +2818,7 @@
       "sort_order": 232,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/166/",
         "release_date": "2020-05-01",
@@ -2837,7 +2837,7 @@
       "sort_order": 233,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/167/",
         "release_date": "2020-05-01",
@@ -2856,7 +2856,7 @@
       "sort_order": 234,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/168/",
         "release_date": "2017-01-01",
@@ -2875,7 +2875,7 @@
       "sort_order": 235,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/169/",
         "release_date": "2017-01-01",
@@ -2894,7 +2894,7 @@
       "sort_order": 236,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/170/",
         "release_date": "2017-01-01",
@@ -2913,7 +2913,7 @@
       "sort_order": 237,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/171/",
         "release_date": "2017-01-01",
@@ -2932,7 +2932,7 @@
       "sort_order": 238,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/172/",
         "release_date": "2017-01-01",
@@ -3149,7 +3149,7 @@
       "sort_order": 249,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SUNFLOWER",
+        "crop": "sunflower",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/183/",
         "release_date": "2020-05-01",
@@ -3187,7 +3187,7 @@
       "sort_order": 251,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/185/",
         "release_date": "2018-05-01",
@@ -3206,7 +3206,7 @@
       "sort_order": 252,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/186/",
         "release_date": "2018-05-01",
@@ -3246,7 +3246,7 @@
       "sort_order": 254,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/188/",
         "release_date": "2017-01-01",
@@ -3265,7 +3265,7 @@
       "sort_order": 255,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/189/",
         "release_date": "2017-01-01",
@@ -3284,7 +3284,7 @@
       "sort_order": 256,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/190/",
         "release_date": "2017-01-01",
@@ -3303,7 +3303,7 @@
       "sort_order": 257,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/191/",
         "release_date": "2017-01-01",
@@ -3343,7 +3343,7 @@
       "sort_order": 259,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/193/",
         "release_date": "2017-01-01",
@@ -3363,7 +3363,7 @@
       "sort_order": 260,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/194/",
         "release_date": "2017-01-01",
@@ -3404,7 +3404,7 @@
       "sort_order": 262,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/196/",
         "release_date": "2017-01-01",
@@ -3424,7 +3424,7 @@
       "sort_order": 263,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/197/",
         "release_date": "2017-01-01",
@@ -3444,7 +3444,7 @@
       "sort_order": 264,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/199/",
         "release_date": "2017-01-01",
@@ -3483,7 +3483,7 @@
       "sort_order": 266,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/201/",
         "release_date": "2017-01-01",
@@ -3503,7 +3503,7 @@
       "sort_order": 267,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/202/",
         "release_date": "2017-01-01",
@@ -3544,7 +3544,7 @@
       "sort_order": 269,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/204/",
         "release_date": "2017-01-01",
@@ -3566,7 +3566,7 @@
         "am": "ቦንሳ"
       },
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "release_year": 2017,
         "official_name": "Bonsa (07MW6085)",
         "research_centre": "Melkassa ARC/EIAR",
@@ -3584,7 +3584,7 @@
         "am": "አርጊቲ"
       },
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "release_year": 2017,
         "official_name": "Argiti (2005M15064)",
         "research_centre": "Melkassa ARC/EIAR",
@@ -3600,7 +3600,7 @@
       "sort_order": 272,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/207/",
         "release_date": "2017-01-01",
@@ -3619,7 +3619,7 @@
       "sort_order": 273,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/208/",
         "release_date": "2017-01-01",
@@ -3692,7 +3692,7 @@
       "sort_order": 277,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/212/",
         "release_date": "2017-01-01",
@@ -3711,7 +3711,7 @@
       "sort_order": 278,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/213/",
         "release_date": "2017-01-01",
@@ -3752,7 +3752,7 @@
         "am": "አሎሼ"
       },
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/215/",
         "release_date": "2017-01-01",
@@ -3771,7 +3771,7 @@
       "sort_order": 281,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/216/",
@@ -3809,7 +3809,7 @@
       "sort_order": 283,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/218/",
@@ -3831,7 +3831,7 @@
         "am": "የዋግነሽ"
       },
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/219/",
@@ -3853,7 +3853,7 @@
         "am": "ሆርቱ"
       },
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/220/",
@@ -3875,7 +3875,7 @@
         "am": "ዌይብ"
       },
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/221/",
@@ -3911,7 +3911,7 @@
       "sort_order": 288,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FENUGREEK",
+        "crop": "fenugreek",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/230/",
         "release_date": "2017-01-01",
@@ -3930,7 +3930,7 @@
       "sort_order": 289,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/231/",
@@ -3950,7 +3950,7 @@
       "sort_order": 290,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/232/",
@@ -3970,7 +3970,7 @@
       "sort_order": 291,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/233/",
@@ -3990,7 +3990,7 @@
       "sort_order": 292,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/234/",
         "release_date": "2018-05-01",
@@ -4009,7 +4009,7 @@
       "sort_order": 293,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/235/",
         "release_date": "2018-05-01",
@@ -4028,7 +4028,7 @@
       "sort_order": 294,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/236/",
         "release_date": "2018-05-01",
@@ -4047,7 +4047,7 @@
       "sort_order": 295,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/237/",
         "release_date": "2018-05-01",
@@ -4066,7 +4066,7 @@
       "sort_order": 296,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/238/",
         "release_date": "2018-05-01",
@@ -4119,7 +4119,7 @@
       "sort_order": 299,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/241/",
         "release_date": "2015-01-01",
@@ -4138,7 +4138,7 @@
       "sort_order": 300,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/242/",
         "release_date": "2018-05-01",
@@ -4178,7 +4178,7 @@
       "sort_order": 302,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/244/",
         "official_name": "Raya 1",
@@ -4237,7 +4237,7 @@
       "sort_order": 305,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/247/",
         "release_date": "2018-05-01",
@@ -4339,7 +4339,7 @@
       "sort_order": 310,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/255/",
         "release_date": "2015-01-01",
@@ -4359,7 +4359,7 @@
       "sort_order": 311,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/256/",
         "release_date": "2015-01-01",
@@ -4379,7 +4379,7 @@
       "sort_order": 312,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/257/",
         "release_date": "2015-01-01",
@@ -4399,7 +4399,7 @@
       "sort_order": 313,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/258/",
         "release_date": "2015-01-01",
@@ -4419,7 +4419,7 @@
       "sort_order": 314,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/259/",
         "release_date": "2015-01-01",
@@ -4441,7 +4441,7 @@
         "am": "ማሪቱ"
       },
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/260/",
         "release_date": "2018-05-01",
@@ -4462,7 +4462,7 @@
         "am": "ዲባባ"
       },
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "release_year": 2015,
         "official_name": "Dibaba (ETS 639/SRN-39)",
         "research_centre": "MARC/EIAR",
@@ -4478,7 +4478,7 @@
       "sort_order": 317,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/262/",
         "release_date": "2015-01-01",
@@ -4514,7 +4514,7 @@
       "sort_order": 319,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/264/",
         "release_date": "2015-01-01",
@@ -4552,7 +4552,7 @@
       "sort_order": 321,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/266/",
         "release_date": "2015-01-01",
@@ -4571,7 +4571,7 @@
       "sort_order": 322,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/267/",
         "release_date": "2015-01-01",
@@ -4609,7 +4609,7 @@
       "sort_order": 324,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/269/",
         "release_date": "2015-01-01",
@@ -4649,7 +4649,7 @@
         "am": "አሸበቃ"
       },
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/272/",
         "official_name": "ASHEBEKA",
@@ -4666,7 +4666,7 @@
       "sort_order": 327,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/273/",
         "release_date": "2015-01-01",
@@ -4706,7 +4706,7 @@
         "am": "ቡርሣ"
       },
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/275/",
@@ -4745,7 +4745,7 @@
       "sort_order": 331,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/277/",
@@ -4784,7 +4784,7 @@
       "sort_order": 333,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_LENTIL",
+        "crop": "lentil",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/467/",
@@ -4839,7 +4839,7 @@
       "sort_order": 336,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/284/",
         "release_date": "2015-01-01",
@@ -4858,7 +4858,7 @@
       "sort_order": 337,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/285/",
         "release_date": "2015-01-01",
@@ -4877,7 +4877,7 @@
       "sort_order": 338,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/286/",
         "release_date": "2015-01-01",
@@ -4895,7 +4895,7 @@
       "sort_order": 339,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/287/",
         "release_date": "2016-05-01",
@@ -4993,7 +4993,7 @@
       "sort_order": 344,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/294/",
@@ -5013,7 +5013,7 @@
       "sort_order": 345,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SUNFLOWER",
+        "crop": "sunflower",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/295/",
         "release_date": "2015-01-01",
@@ -5032,7 +5032,7 @@
       "sort_order": 346,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SUNFLOWER",
+        "crop": "sunflower",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/296/",
         "release_date": "2015-01-01",
@@ -5069,7 +5069,7 @@
       "sort_order": 348,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/299/",
         "release_date": "2016-05-01",
@@ -5088,7 +5088,7 @@
       "sort_order": 349,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/300/",
         "release_date": "2016-05-01",
@@ -5107,7 +5107,7 @@
       "sort_order": 350,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/301/",
         "release_date": "2016-05-01",
@@ -5126,7 +5126,7 @@
       "sort_order": 351,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/302/",
         "release_date": "2016-05-01",
@@ -5146,7 +5146,7 @@
       "sort_order": 352,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/303/",
         "release_date": "2016-05-01",
@@ -5229,7 +5229,7 @@
       "sort_order": 356,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/307/",
         "release_date": "2016-05-01",
@@ -5345,7 +5345,7 @@
       "sort_order": 362,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/313/",
         "release_date": "2013-01-01",
@@ -5364,7 +5364,7 @@
       "sort_order": 363,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/314/",
         "release_date": "2013-01-01",
@@ -5383,7 +5383,7 @@
       "sort_order": 364,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/315/",
         "release_date": "2013-01-01",
@@ -5404,7 +5404,7 @@
         "am": "አደሌ"
       },
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "release_year": 2016,
         "official_name": "Adele (ACC#70583/Hararghecoll #4)",
         "research_centre": "MARC/EIAR",
@@ -5420,7 +5420,7 @@
       "sort_order": 366,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/317/",
         "release_date": "2013-01-01",
@@ -5439,7 +5439,7 @@
       "sort_order": 367,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/318/",
         "release_date": "2013-01-01",
@@ -5460,7 +5460,7 @@
         "am": "ጅሩ"
       },
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/319/",
         "release_date": "2016-05-01",
@@ -5479,7 +5479,7 @@
       "sort_order": 369,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/320/",
         "official_name": "VRH 654",
@@ -5496,7 +5496,7 @@
       "sort_order": 370,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/322/",
         "release_date": "2013-01-01",
@@ -5516,7 +5516,7 @@
       "sort_order": 371,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/323/",
         "release_date": "2013-01-01",
@@ -5536,7 +5536,7 @@
       "sort_order": 372,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/324/",
         "release_date": "2013-01-01",
@@ -5556,7 +5556,7 @@
       "sort_order": 373,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/327/",
         "release_date": "2013-01-01",
@@ -5578,7 +5578,7 @@
         "am": "መባ"
       },
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "release_year": 2016,
         "official_name": "Meba",
         "research_centre": "Melkassa ARC/EIAR",
@@ -5594,7 +5594,7 @@
       "sort_order": 375,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/329/",
         "release_date": "2013-01-01",
@@ -5614,7 +5614,7 @@
       "sort_order": 376,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/330/",
         "release_date": "2013-01-01",
@@ -5635,7 +5635,7 @@
         "am": "አክሱም"
       },
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "release_year": 2016,
         "official_name": "Axum",
         "research_centre": "Melkassa ARC/EIAR",
@@ -5651,7 +5651,7 @@
       "sort_order": 378,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/332/",
         "release_date": "2016-05-01",
@@ -5670,7 +5670,7 @@
       "sort_order": 379,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/333/",
         "release_date": "2016-05-01",
@@ -5689,7 +5689,7 @@
       "sort_order": 380,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/334/",
         "release_date": "2013-01-01",
@@ -5708,7 +5708,7 @@
       "sort_order": 381,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/335/",
         "release_date": "2013-01-01",
@@ -5727,7 +5727,7 @@
       "sort_order": 382,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/336/",
         "release_date": "2016-05-01",
@@ -5746,7 +5746,7 @@
       "sort_order": 383,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/337/",
         "release_date": "2013-01-01",
@@ -5765,7 +5765,7 @@
       "sort_order": 384,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/338/",
         "release_date": "2013-01-01",
@@ -5802,7 +5802,7 @@
       "sort_order": 386,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/340/",
         "release_date": "2013-01-01",
@@ -5821,7 +5821,7 @@
       "sort_order": 387,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/341/",
         "release_date": "2013-01-01",
@@ -5858,7 +5858,7 @@
       "sort_order": 389,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/343/",
         "release_date": "2013-01-01",
@@ -5877,7 +5877,7 @@
       "sort_order": 390,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/344/",
@@ -5949,7 +5949,7 @@
       "sort_order": 394,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/348/",
         "release_date": "2013-01-01",
@@ -5968,7 +5968,7 @@
       "sort_order": 395,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/349/",
         "official_name": "Teketay (ICCX-940002-F5-242P-1-1-1)",
@@ -5985,7 +5985,7 @@
       "sort_order": 396,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/350/",
         "release_date": "2016-05-01",
@@ -6004,7 +6004,7 @@
       "sort_order": 397,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_LENTIL",
+        "crop": "lentil",
         "release_year": 2013,
         "official_name": "Dembi",
         "research_centre": "Debere Ziet ARC/ EIAR",
@@ -6020,7 +6020,7 @@
       "sort_order": 398,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/352/",
         "release_date": "2016-05-01",
@@ -6039,7 +6039,7 @@
       "sort_order": 399,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/356/",
         "release_date": "2019-05-01",
@@ -6116,7 +6116,7 @@
       "sort_order": 403,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/360/",
@@ -6136,7 +6136,7 @@
       "sort_order": 404,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/361/",
@@ -6158,7 +6158,7 @@
         "am": "ኑማን"
       },
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/362/",
         "release_date": "2016-05-01",
@@ -6177,7 +6177,7 @@
       "sort_order": 406,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SUNFLOWER",
+        "crop": "sunflower",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/363/",
         "release_date": "2013-01-01",
@@ -6196,7 +6196,7 @@
       "sort_order": 407,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/364/",
         "release_date": "2016-05-01",
@@ -6215,7 +6215,7 @@
       "sort_order": 408,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/365/",
         "release_date": "2008-01-01",
@@ -6234,7 +6234,7 @@
       "sort_order": 409,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/366/",
         "release_date": "2008-01-01",
@@ -6254,7 +6254,7 @@
       "sort_order": 410,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/367/",
         "release_date": "2016-05-01",
@@ -6273,7 +6273,7 @@
       "sort_order": 411,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/368/",
         "release_date": "2008-01-01",
@@ -6293,7 +6293,7 @@
       "sort_order": 412,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/369/",
         "release_date": "2008-01-01",
@@ -6312,7 +6312,7 @@
       "sort_order": 413,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/370/",
         "release_date": "2016-05-01",
@@ -6331,7 +6331,7 @@
       "sort_order": 414,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/371/",
         "release_date": "2008-01-01",
@@ -6350,7 +6350,7 @@
       "sort_order": 415,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/372/",
@@ -6370,7 +6370,7 @@
       "sort_order": 416,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/373/",
         "release_date": "2016-05-01",
@@ -6408,7 +6408,7 @@
       "sort_order": 418,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FENUGREEK",
+        "crop": "fenugreek",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/375/",
         "release_date": "2016-05-01",
@@ -6427,7 +6427,7 @@
       "sort_order": 419,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FENUGREEK",
+        "crop": "fenugreek",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/376/",
         "release_date": "2016-05-01",
@@ -6446,7 +6446,7 @@
       "sort_order": 420,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FENUGREEK",
+        "crop": "fenugreek",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/377/",
         "release_date": "2016-05-01",
@@ -6465,7 +6465,7 @@
       "sort_order": 421,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/378/",
         "release_date": "2013-01-01",
@@ -6484,7 +6484,7 @@
       "sort_order": 422,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/379/",
         "release_date": "2008-01-01",
@@ -6543,7 +6543,7 @@
       "sort_order": 425,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/382/",
@@ -6563,7 +6563,7 @@
       "sort_order": 426,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/383/",
@@ -6583,7 +6583,7 @@
       "sort_order": 427,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/384/",
@@ -6603,7 +6603,7 @@
       "sort_order": 428,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/385/",
@@ -6623,7 +6623,7 @@
       "sort_order": 429,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/386/",
@@ -6717,7 +6717,7 @@
       "sort_order": 434,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/391/",
         "release_date": "2014-05-01",
@@ -6736,7 +6736,7 @@
       "sort_order": 435,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/392/",
         "release_date": "2014-05-01",
@@ -6836,7 +6836,7 @@
       "sort_order": 440,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/397/",
         "release_date": "2014-05-01",
@@ -6855,7 +6855,7 @@
       "sort_order": 441,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/398/",
         "release_date": "2014-05-01",
@@ -6874,7 +6874,7 @@
       "sort_order": 442,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/399/",
         "official_name": "SC 719",
@@ -6892,7 +6892,7 @@
       "sort_order": 443,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/404/",
         "release_date": "2014-05-01",
@@ -6913,7 +6913,7 @@
         "am": "ተሰማ"
       },
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/406/",
         "release_date": "2014-05-01",
@@ -6932,7 +6932,7 @@
       "sort_order": 445,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/407/",
         "release_date": "2014-05-01",
@@ -6953,7 +6953,7 @@
         "am": "ሜጫ"
       },
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/408/",
         "release_date": "2014-05-01",
@@ -6972,7 +6972,7 @@
       "sort_order": 447,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/410/",
         "release_date": "1978-01-01",
@@ -6991,7 +6991,7 @@
       "sort_order": 448,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/411/",
         "release_date": "2013-05-01",
@@ -7010,7 +7010,7 @@
       "sort_order": 449,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/412/",
         "release_date": "1978-01-01",
@@ -7029,7 +7029,7 @@
       "sort_order": 450,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/413/",
         "release_date": "1982-01-01",
@@ -7048,7 +7048,7 @@
       "sort_order": 451,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/414/",
         "release_date": "1982-01-01",
@@ -7067,7 +7067,7 @@
       "sort_order": 452,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/415/",
         "release_date": "1984-01-01",
@@ -7086,7 +7086,7 @@
       "sort_order": 453,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/416/",
         "release_date": "1993-01-01",
@@ -7105,7 +7105,7 @@
       "sort_order": 454,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/417/",
         "release_date": "1995-01-01",
@@ -7124,7 +7124,7 @@
       "sort_order": 455,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/419/",
         "release_date": "1995-01-01",
@@ -7143,7 +7143,7 @@
       "sort_order": 456,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/420/",
         "release_date": "1998-01-01",
@@ -7162,7 +7162,7 @@
       "sort_order": 457,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/421/",
         "release_date": "1999-01-01",
@@ -7181,7 +7181,7 @@
       "sort_order": 458,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/422/",
         "release_date": "2002-01-01",
@@ -7219,7 +7219,7 @@
       "sort_order": 460,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/427/",
         "release_date": "2014-05-01",
@@ -7297,7 +7297,7 @@
         "am": "አየሁ"
       },
       "attributes": {
-        "crop": "CROP_SUNFLOWER",
+        "crop": "sunflower",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/431/",
         "release_date": "2014-05-01",
@@ -7316,7 +7316,7 @@
       "sort_order": 465,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SUNFLOWER",
+        "crop": "sunflower",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/432/",
         "release_date": "2014-05-01",
@@ -7335,7 +7335,7 @@
       "sort_order": 466,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SUNFLOWER",
+        "crop": "sunflower",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/433/",
         "release_date": "2014-05-01",
@@ -7354,7 +7354,7 @@
       "sort_order": 467,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SUNFLOWER",
+        "crop": "sunflower",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/434/",
         "release_date": "2014-05-01",
@@ -7373,7 +7373,7 @@
       "sort_order": 468,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SUNFLOWER",
+        "crop": "sunflower",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/435/",
         "release_date": "2014-05-01",
@@ -7392,7 +7392,7 @@
       "sort_order": 469,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/436/",
         "release_date": "2002-01-01",
@@ -7411,7 +7411,7 @@
       "sort_order": 470,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/437/",
         "release_date": "2003-01-01",
@@ -7430,7 +7430,7 @@
       "sort_order": 471,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/438/",
         "release_date": "2004-01-01",
@@ -7449,7 +7449,7 @@
       "sort_order": 472,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/439/",
         "release_date": "2005-01-01",
@@ -7468,7 +7468,7 @@
       "sort_order": 473,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/440/",
         "release_date": "2005-01-01",
@@ -7487,7 +7487,7 @@
       "sort_order": 474,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/441/",
         "release_date": "2005-01-01",
@@ -7506,7 +7506,7 @@
       "sort_order": 475,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/442/",
         "release_date": "2005-01-01",
@@ -7525,7 +7525,7 @@
       "sort_order": 476,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/443/",
         "release_date": "2005-01-01",
@@ -7544,7 +7544,7 @@
       "sort_order": 477,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/444/",
         "release_date": "2005-01-01",
@@ -7563,7 +7563,7 @@
       "sort_order": 478,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/445/",
         "release_date": "2006-01-01",
@@ -7582,7 +7582,7 @@
       "sort_order": 479,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/446/",
         "release_date": "2006-01-01",
@@ -7601,7 +7601,7 @@
       "sort_order": 480,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/447/",
         "release_date": "2006-01-01",
@@ -7620,7 +7620,7 @@
       "sort_order": 481,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/448/",
         "release_date": "2007-01-01",
@@ -7639,7 +7639,7 @@
       "sort_order": 482,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/449/",
         "release_date": "2007-01-01",
@@ -7658,7 +7658,7 @@
       "sort_order": 483,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/450/",
         "release_date": "2008-01-01",
@@ -7677,7 +7677,7 @@
       "sort_order": 484,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/452/",
         "release_date": "2009-01-01",
@@ -7696,7 +7696,7 @@
       "sort_order": 485,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/453/",
         "release_date": "2009-01-01",
@@ -8801,7 +8801,7 @@
       "sort_order": 539,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/516/",
         "release_date": "1973-01-01",
@@ -8821,7 +8821,7 @@
       "sort_order": 540,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/517/",
         "release_date": "1973-01-01",
@@ -8841,7 +8841,7 @@
       "sort_order": 541,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/518/",
         "release_date": "1974-01-01",
@@ -8861,7 +8861,7 @@
       "sort_order": 542,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/519/",
         "release_date": "1988-01-01",
@@ -8881,7 +8881,7 @@
       "sort_order": 543,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/520/",
         "release_date": "1988-01-01",
@@ -8901,7 +8901,7 @@
       "sort_order": 544,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/521/",
         "release_date": "1993-01-01",
@@ -8921,7 +8921,7 @@
       "sort_order": 545,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/522/",
         "release_date": "1995-01-01",
@@ -8941,7 +8941,7 @@
       "sort_order": 546,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/523/",
         "release_date": "1995-01-01",
@@ -9124,7 +9124,7 @@
       "sort_order": 555,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/534/",
         "release_date": "2012-05-01",
@@ -9143,7 +9143,7 @@
       "sort_order": 556,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/535/",
         "release_date": "2012-05-01",
@@ -9163,7 +9163,7 @@
       "sort_order": 557,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/536/",
         "release_date": "2012-05-01",
@@ -9183,7 +9183,7 @@
       "sort_order": 558,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/537/",
         "official_name": "Webi (AMH760Q)",
@@ -9201,7 +9201,7 @@
       "sort_order": 559,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/538/",
         "release_date": "2012-05-01",
@@ -9221,7 +9221,7 @@
       "sort_order": 560,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/539/",
         "official_name": "SC-403",
@@ -9239,7 +9239,7 @@
       "sort_order": 561,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/540/",
         "official_name": "Hawassa-1 (ESE-237)",
@@ -9257,7 +9257,7 @@
       "sort_order": 562,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/541/",
         "release_date": "1995-01-01",
@@ -9277,7 +9277,7 @@
       "sort_order": 563,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/542/",
         "release_date": "1996-01-01",
@@ -9297,7 +9297,7 @@
       "sort_order": 564,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/543/",
         "release_date": "1996-01-01",
@@ -9317,7 +9317,7 @@
       "sort_order": 565,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/544/",
         "release_date": "1997-01-01",
@@ -9337,7 +9337,7 @@
       "sort_order": 566,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/545/",
         "release_date": "2001-01-01",
@@ -9357,7 +9357,7 @@
       "sort_order": 567,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/546/",
         "release_date": "2002-01-01",
@@ -9377,7 +9377,7 @@
       "sort_order": 568,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/547/",
         "release_date": "2002-01-01",
@@ -9397,7 +9397,7 @@
       "sort_order": 569,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/548/",
         "release_date": "2002-01-01",
@@ -9417,7 +9417,7 @@
       "sort_order": 570,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/549/",
         "release_date": "2002-01-01",
@@ -9437,7 +9437,7 @@
       "sort_order": 571,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/550/",
         "release_date": "2004-01-01",
@@ -9457,7 +9457,7 @@
       "sort_order": 572,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/551/",
         "release_date": "2004-01-01",
@@ -9477,7 +9477,7 @@
       "sort_order": 573,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/552/",
         "release_date": "2005-01-01",
@@ -9497,7 +9497,7 @@
       "sort_order": 574,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/553/",
         "release_date": "2005-01-01",
@@ -9517,7 +9517,7 @@
       "sort_order": 575,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/554/",
         "release_date": "2005-01-01",
@@ -9537,7 +9537,7 @@
       "sort_order": 576,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/555/",
         "release_date": "2012-05-01",
@@ -9556,7 +9556,7 @@
       "sort_order": 577,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/556/",
         "release_date": "2005-01-01",
@@ -9594,7 +9594,7 @@
       "sort_order": 579,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/701/",
         "release_date": "2021-05-01",
@@ -9720,7 +9720,7 @@
       "sort_order": 586,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/566/",
         "release_date": "2009-01-01",
@@ -9740,7 +9740,7 @@
       "sort_order": 587,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/567/",
         "release_date": "2009-01-01",
@@ -9760,7 +9760,7 @@
       "sort_order": 588,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/568/",
         "release_date": "2006-01-01",
@@ -9780,7 +9780,7 @@
       "sort_order": 589,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/569/",
         "release_date": "2005-01-01",
@@ -9800,7 +9800,7 @@
       "sort_order": 590,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/570/",
         "release_date": "2006-01-01",
@@ -9820,7 +9820,7 @@
       "sort_order": 591,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/571/",
         "release_date": "2006-01-01",
@@ -9840,7 +9840,7 @@
       "sort_order": 592,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/572/",
         "release_date": "2006-01-01",
@@ -9859,7 +9859,7 @@
       "sort_order": 593,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/573/",
         "release_date": "2012-05-01",
@@ -9878,7 +9878,7 @@
       "sort_order": 594,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/574/",
         "release_date": "2012-05-01",
@@ -9897,7 +9897,7 @@
       "sort_order": 595,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/575/",
@@ -9917,7 +9917,7 @@
       "sort_order": 596,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/576/",
@@ -9935,7 +9935,7 @@
       "sort_order": 597,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/577/",
@@ -9955,7 +9955,7 @@
       "sort_order": 598,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Imported",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/578/",
         "release_date": "2011-01-01",
@@ -9975,7 +9975,7 @@
       "sort_order": 599,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/579/",
         "release_date": "2011-01-01",
@@ -9995,7 +9995,7 @@
       "sort_order": 600,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/581/",
         "release_date": "2012-05-01",
@@ -10014,7 +10014,7 @@
       "sort_order": 601,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/582/",
         "release_date": "2008-01-01",
@@ -10034,7 +10034,7 @@
       "sort_order": 602,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/583/",
         "release_date": "2008-01-01",
@@ -10054,7 +10054,7 @@
       "sort_order": 603,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/584/",
         "release_date": "2008-01-01",
@@ -10093,7 +10093,7 @@
       "sort_order": 605,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/586/",
         "release_date": "2008-01-01",
@@ -10113,7 +10113,7 @@
       "sort_order": 606,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/587/",
         "release_date": "2012-01-01",
@@ -10152,7 +10152,7 @@
       "sort_order": 608,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/589/",
         "release_date": "1976-01-01",
@@ -10171,7 +10171,7 @@
       "sort_order": 609,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/590/",
         "release_date": "1979-01-01",
@@ -10190,7 +10190,7 @@
       "sort_order": 610,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/591/",
         "release_date": "1981-01-01",
@@ -10209,7 +10209,7 @@
       "sort_order": 611,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/592/",
         "release_date": "1986-01-01",
@@ -10228,7 +10228,7 @@
       "sort_order": 612,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/593/",
         "release_date": "1986-01-01",
@@ -10247,7 +10247,7 @@
       "sort_order": 613,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/594/",
         "release_date": "1989-01-01",
@@ -10266,7 +10266,7 @@
       "sort_order": 614,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/595/",
         "release_date": "1996-01-01",
@@ -10285,7 +10285,7 @@
       "sort_order": 615,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/596/",
         "release_date": "1996-01-01",
@@ -10304,7 +10304,7 @@
       "sort_order": 616,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "release_year": 1997,
         "official_name": "MEKO-1",
         "research_centre": "MARC/EIAR",
@@ -10320,7 +10320,7 @@
       "sort_order": 617,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/598/",
         "release_date": "2000-01-01",
@@ -10339,7 +10339,7 @@
       "sort_order": 618,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/599/",
         "release_date": "2000-01-01",
@@ -10358,7 +10358,7 @@
       "sort_order": 619,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/600/",
         "release_date": "2000-01-01",
@@ -10377,7 +10377,7 @@
       "sort_order": 620,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/601/",
         "release_date": "2000-01-01",
@@ -10396,7 +10396,7 @@
       "sort_order": 621,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/602/",
         "release_date": "2001-01-01",
@@ -10415,7 +10415,7 @@
       "sort_order": 622,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/603/",
         "release_date": "2002-01-01",
@@ -10434,7 +10434,7 @@
       "sort_order": 623,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/604/",
         "release_date": "2002-01-01",
@@ -10453,7 +10453,7 @@
       "sort_order": 624,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/605/",
         "release_date": "2002-01-01",
@@ -10472,7 +10472,7 @@
       "sort_order": 625,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/606/",
         "release_date": "2003-01-01",
@@ -10491,7 +10491,7 @@
       "sort_order": 626,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/607/",
         "release_date": "2005-01-01",
@@ -10510,7 +10510,7 @@
       "sort_order": 627,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/608/",
         "release_date": "2005-01-01",
@@ -10529,7 +10529,7 @@
       "sort_order": 628,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/609/",
         "release_date": "2006-01-01",
@@ -10548,7 +10548,7 @@
       "sort_order": 629,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/610/",
         "release_date": "2006-01-01",
@@ -10567,7 +10567,7 @@
       "sort_order": 630,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "release_year": 2007,
         "official_name": "Early maturing (GIRANA-1)",
         "research_centre": "SRARC/ARARI",
@@ -10583,7 +10583,7 @@
       "sort_order": 631,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/612/",
         "release_date": "2007-01-01",
@@ -10602,7 +10602,7 @@
       "sort_order": 632,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/613/",
         "release_date": "2007-01-01",
@@ -10621,7 +10621,7 @@
       "sort_order": 633,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/614/",
         "release_date": "2007-01-01",
@@ -10640,7 +10640,7 @@
       "sort_order": 634,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "release_year": 2007,
         "official_name": "Malting type (MACIA)",
         "research_centre": "MARC/EIAR",
@@ -10656,7 +10656,7 @@
       "sort_order": 635,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/616/",
         "release_date": "2007-01-01",
@@ -10675,7 +10675,7 @@
       "sort_order": 636,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/617/",
         "release_date": "2007-01-01",
@@ -10694,7 +10694,7 @@
       "sort_order": 637,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SORGHUM",
+        "crop": "sorghum",
         "release_year": 2007,
         "official_name": "Striga resistant (GEDO)",
         "research_centre": "SRARC/ARARI",
@@ -10800,7 +10800,7 @@
       "sort_order": 643,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/624/",
         "release_date": "1976-01-01",
@@ -10819,7 +10819,7 @@
       "sort_order": 644,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/625/",
         "release_date": "1979-01-01",
@@ -10838,7 +10838,7 @@
       "sort_order": 645,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/626/",
         "release_date": "1994-01-01",
@@ -10857,7 +10857,7 @@
       "sort_order": 646,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/627/",
         "release_date": "1977-01-01",
@@ -10876,7 +10876,7 @@
       "sort_order": 647,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/628/",
         "release_date": "1978-01-01",
@@ -10895,7 +10895,7 @@
       "sort_order": 648,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/629/",
         "release_date": "1979-01-01",
@@ -10914,7 +10914,7 @@
       "sort_order": 649,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/630/",
         "release_date": "1980-01-01",
@@ -10933,7 +10933,7 @@
       "sort_order": 650,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/631/",
         "release_date": "1994-01-01",
@@ -10952,7 +10952,7 @@
       "sort_order": 651,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/632/",
         "release_date": "1995-01-01",
@@ -10971,7 +10971,7 @@
       "sort_order": 652,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/271/",
         "release_date": "2018-05-01",
@@ -10990,7 +10990,7 @@
       "sort_order": 653,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/634/",
         "release_date": "1999-01-01",
@@ -11009,7 +11009,7 @@
       "sort_order": 654,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/635/",
@@ -11029,7 +11029,7 @@
       "sort_order": 655,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/636/",
@@ -11049,7 +11049,7 @@
       "sort_order": 656,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/637/",
@@ -11069,7 +11069,7 @@
       "sort_order": 657,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/638/",
@@ -11089,7 +11089,7 @@
       "sort_order": 658,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/639/",
@@ -11109,7 +11109,7 @@
       "sort_order": 659,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/640/",
@@ -11129,7 +11129,7 @@
       "sort_order": 660,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/641/",
@@ -11149,7 +11149,7 @@
       "sort_order": 661,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/642/",
@@ -11169,7 +11169,7 @@
       "sort_order": 662,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/643/",
@@ -11189,7 +11189,7 @@
       "sort_order": 663,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/644/",
@@ -11209,7 +11209,7 @@
       "sort_order": 664,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/645/",
@@ -11229,7 +11229,7 @@
       "sort_order": 665,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/646/",
@@ -11249,7 +11249,7 @@
       "sort_order": 666,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/647/",
@@ -11269,7 +11269,7 @@
       "sort_order": 667,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/648/",
@@ -11289,7 +11289,7 @@
       "sort_order": 668,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/649/",
@@ -11309,7 +11309,7 @@
       "sort_order": 669,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/650/",
@@ -11329,7 +11329,7 @@
       "sort_order": 670,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/651/",
@@ -11349,7 +11349,7 @@
       "sort_order": 671,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/652/",
@@ -11369,7 +11369,7 @@
       "sort_order": 672,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/653/",
         "release_date": "1999-01-01",
@@ -11388,7 +11388,7 @@
       "sort_order": 673,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/654/",
         "release_date": "1999-01-01",
@@ -11407,7 +11407,7 @@
       "sort_order": 674,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/655/",
         "release_date": "1974-01-01",
@@ -11426,7 +11426,7 @@
       "sort_order": 675,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/656/",
         "release_date": "1974-01-01",
@@ -11445,7 +11445,7 @@
       "sort_order": 676,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/657/",
         "release_date": "1985-01-01",
@@ -11464,7 +11464,7 @@
       "sort_order": 677,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/658/",
         "release_date": "1994-01-01",
@@ -11483,7 +11483,7 @@
       "sort_order": 678,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/659/",
         "release_date": "1995-01-01",
@@ -11502,7 +11502,7 @@
       "sort_order": 679,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_LENTIL",
+        "crop": "lentil",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/660/",
         "release_date": "1984-01-01",
@@ -11521,7 +11521,7 @@
       "sort_order": 680,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_LENTIL",
+        "crop": "lentil",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/661/",
         "release_date": "1984-01-01",
@@ -11540,7 +11540,7 @@
       "sort_order": 681,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_LENTIL",
+        "crop": "lentil",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/662/",
         "release_date": "1995-01-01",
@@ -11559,7 +11559,7 @@
       "sort_order": 682,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_LENTIL",
+        "crop": "lentil",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/663/",
         "release_date": "1995-01-01",
@@ -11578,7 +11578,7 @@
       "sort_order": 683,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_LENTIL",
+        "crop": "lentil",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/664/",
         "release_date": "1997-01-01",
@@ -11597,7 +11597,7 @@
       "sort_order": 684,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/669/",
         "release_date": "1981-01-01",
@@ -11616,7 +11616,7 @@
       "sort_order": 685,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/670/",
         "release_date": "1981-01-01",
@@ -11635,7 +11635,7 @@
       "sort_order": 686,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/671/",
         "release_date": "1981-01-01",
@@ -11825,7 +11825,7 @@
       "sort_order": 696,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/684/",
@@ -11845,7 +11845,7 @@
       "sort_order": 697,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/685/",
@@ -11865,7 +11865,7 @@
       "sort_order": 698,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/686/",
@@ -11885,7 +11885,7 @@
       "sort_order": 699,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/687/",
@@ -11905,7 +11905,7 @@
       "sort_order": 700,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/688/",
@@ -11925,7 +11925,7 @@
       "sort_order": 701,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/689/",
@@ -11945,7 +11945,7 @@
       "sort_order": 702,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/690/",
@@ -11965,7 +11965,7 @@
       "sort_order": 703,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/691/",
@@ -11985,7 +11985,7 @@
       "sort_order": 704,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/692/",
@@ -12005,7 +12005,7 @@
       "sort_order": 705,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/693/",
@@ -12757,7 +12757,7 @@
       "sort_order": 742,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/744/",
         "release_date": "1970-01-01",
@@ -12776,7 +12776,7 @@
       "sort_order": 743,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/745/",
         "release_date": "1970-01-01",
@@ -12924,7 +12924,7 @@
       "sort_order": 751,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/753/",
         "release_date": "2007-01-01",
@@ -12943,7 +12943,7 @@
       "sort_order": 752,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/754/",
         "release_date": "2007-01-01",
@@ -12962,7 +12962,7 @@
       "sort_order": 753,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/755/",
         "release_date": "2007-01-01",
@@ -12981,7 +12981,7 @@
       "sort_order": 754,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "release_year": 2010,
         "official_name": "Upland type (NERICA-14)",
         "research_centre": "GoPARC/SoRPARI",
@@ -12997,7 +12997,7 @@
       "sort_order": 755,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/757/",
         "release_date": "2010-01-01",
@@ -13248,7 +13248,7 @@
       "sort_order": 769,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/777/",
         "release_date": "2011-01-01",
@@ -13270,7 +13270,7 @@
         "am": "ደዘ-ክሮስ-551"
       },
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "release_year": 2022,
         "official_name": "DZ-Cr-551 (RIL173)",
         "research_centre": "Debreziet ARC/ARARI",
@@ -13286,7 +13286,7 @@
       "sort_order": 771,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/783/",
         "release_date": "2024-01-01",
@@ -13305,7 +13305,7 @@
       "sort_order": 772,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/784/",
         "release_date": "2024-01-01",
@@ -13326,7 +13326,7 @@
         "am": "በኩር"
       },
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/785/",
         "release_date": "2024-01-01",
@@ -13431,7 +13431,7 @@
       "sort_order": 778,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/790/",
         "release_date": "2024-01-01",
@@ -13470,7 +13470,7 @@
       "sort_order": 780,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/792/",
@@ -13506,7 +13506,7 @@
       "sort_order": 782,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_RICE",
+        "crop": "rice",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/809/",
         "release_date": "2006-01-01",
@@ -13525,7 +13525,7 @@
       "sort_order": 783,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/810/",
         "release_date": "2004-01-01",
@@ -13544,7 +13544,7 @@
       "sort_order": 784,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/811/",
         "release_date": "2007-01-01",
@@ -13563,7 +13563,7 @@
       "sort_order": 785,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/812/",
@@ -13583,7 +13583,7 @@
       "sort_order": 786,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BANANA",
+        "crop": "banana",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/813/",
         "release_date": "2019-01-01",
@@ -13602,7 +13602,7 @@
       "sort_order": 787,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BANANA",
+        "crop": "banana",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/814/",
         "release_date": "2019-01-01",
@@ -13621,7 +13621,7 @@
       "sort_order": 788,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/815/",
         "release_date": "2008-01-01",
@@ -13660,7 +13660,7 @@
       "sort_order": 790,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/817/",
         "release_date": "2010-01-11",
@@ -13678,7 +13678,7 @@
       "sort_order": 791,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/818/",
         "release_date": "2016-01-11",
@@ -13696,7 +13696,7 @@
       "sort_order": 792,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/819/",
         "release_date": "2010-01-01",
@@ -13714,7 +13714,7 @@
       "sort_order": 793,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/820/",
         "release_date": "2010-01-01",
@@ -13804,7 +13804,7 @@
       "sort_order": 798,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/825/",
         "release_date": "2010-01-11",
@@ -13840,7 +13840,7 @@
       "sort_order": 800,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/828/",
         "release_date": "2010-01-01",
@@ -13896,7 +13896,7 @@
       "sort_order": 803,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_LENTIL",
+        "crop": "lentil",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/834/",
         "release_date": "2010-01-01",
@@ -13914,7 +13914,7 @@
       "sort_order": 804,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/835/",
         "release_date": "2023-01-01",
@@ -13933,7 +13933,7 @@
       "sort_order": 805,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/836/",
         "release_date": "2023-01-01",
@@ -13953,7 +13953,7 @@
         "am": "አጣየ"
       },
       "attributes": {
-        "crop": "CROP_TEFF",
+        "crop": "teff",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/837/",
         "release_date": "2023-01-01",
@@ -14170,7 +14170,7 @@
       "sort_order": 817,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MAIZE",
+        "crop": "maize",
         "release_year": 2023,
         "official_name": "Loko (P3815W)",
         "certification_status": "CERTIFIED",
@@ -14186,7 +14186,7 @@
       "sort_order": 818,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/849/",
         "release_date": "2023-01-01",
@@ -14204,7 +14204,7 @@
       "sort_order": 819,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FINGER_MILLET",
+        "crop": "finger_millet",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/850/",
         "release_date": "2023-01-01",
@@ -14222,7 +14222,7 @@
       "sort_order": 820,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "release_year": 2007,
         "official_name": "Ethio-Yugoslavia",
         "research_centre": "BARC/OARI",
@@ -14320,7 +14320,7 @@
       "sort_order": 826,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "release_year": 2023,
         "official_name": "Cherinet (EH011089-3)",
         "certification_status": "CERTIFIED",
@@ -14335,7 +14335,7 @@
       "sort_order": 827,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/860/",
         "release_date": "2023-01-01",
@@ -14425,7 +14425,7 @@
       "sort_order": 832,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/865/",
         "release_date": "2023-01-01",
@@ -14443,7 +14443,7 @@
       "sort_order": 833,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/866/",
         "release_date": "2023-01-01",
@@ -14538,7 +14538,7 @@
       "sort_order": 838,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/872/",
         "release_date": "2001-01-01",
@@ -14557,7 +14557,7 @@
       "sort_order": 839,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/873/",
         "release_date": "2011-01-01",
@@ -14576,7 +14576,7 @@
       "sort_order": 840,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/874/",
         "release_date": "2006-01-01",
@@ -14595,7 +14595,7 @@
       "sort_order": 841,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_MALT_BARLEY",
+        "crop": "malt_barley",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/875/",
         "release_date": "2011-01-01",
@@ -14614,7 +14614,7 @@
       "sort_order": 842,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/878/",
         "release_date": "2006-01-01",
@@ -14633,7 +14633,7 @@
       "sort_order": 843,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/879/",
         "release_date": "2002-01-01",
@@ -14652,7 +14652,7 @@
       "sort_order": 844,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/880/",
         "release_date": "2002-01-01",
@@ -14671,7 +14671,7 @@
       "sort_order": 845,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FABA_BEAN",
+        "crop": "faba_bean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/881/",
         "release_date": "2009-01-01",
@@ -14690,7 +14690,7 @@
       "sort_order": 846,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/882/",
@@ -14709,7 +14709,7 @@
       "sort_order": 847,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_FIELD_PEA",
+        "crop": "field_pea",
         "source": "Domestic",
         "category": "Pulse Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/883/",
@@ -14729,7 +14729,7 @@
       "sort_order": 848,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "release_year": 2003,
         "official_name": "Belesa-95",
         "research_centre": "SARI/AARC",
@@ -14745,7 +14745,7 @@
       "sort_order": 849,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "release_year": 2011,
         "official_name": "Katta (PR-145-2)",
         "research_centre": "BARC",
@@ -14761,7 +14761,7 @@
       "sort_order": 850,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "release_year": 2011,
         "official_name": "Korme (AGS-129-2)",
         "research_centre": "B",
@@ -14777,7 +14777,7 @@
       "sort_order": 851,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "release_year": 2003,
         "official_name": "Cheri IPB-81-EP7",
         "certification_status": "CERTIFIED",
@@ -14830,7 +14830,7 @@
       "sort_order": 854,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/892/",
         "release_date": "2006-12-01",
@@ -14868,7 +14868,7 @@
       "sort_order": 856,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CHICKPEA",
+        "crop": "chickpea",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/894/",
         "release_date": "2005-12-01",
@@ -14886,7 +14886,7 @@
       "sort_order": 857,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_LENTIL",
+        "crop": "lentil",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/895/",
         "release_date": "2003-01-01",
@@ -14905,7 +14905,7 @@
       "sort_order": 858,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/898/",
         "release_date": "2007-01-01",
@@ -14971,7 +14971,7 @@
       "sort_order": 862,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SOYBEAN",
+        "crop": "soybean",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/904/",
         "release_date": "2023-01-01",
@@ -15007,7 +15007,7 @@
       "sort_order": 864,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/906/",
@@ -15026,7 +15026,7 @@
       "sort_order": 865,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SESAME",
+        "crop": "sesame",
         "source": "Domestic",
         "category": "Oil Crop",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/907/",
@@ -15063,7 +15063,7 @@
       "sort_order": 867,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_POTATO",
+        "crop": "potato",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/910/",
         "release_date": "2023-01-01",
@@ -15081,7 +15081,7 @@
       "sort_order": 868,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_POTATO",
+        "crop": "potato",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/911/",
         "release_date": "2023-01-01",
@@ -15099,7 +15099,7 @@
       "sort_order": 869,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_POTATO",
+        "crop": "potato",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/912/",
         "release_date": "2023-01-01",
@@ -15117,7 +15117,7 @@
       "sort_order": 870,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_POTATO",
+        "crop": "potato",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/913/",
         "release_date": "2023-01-01",
@@ -15135,7 +15135,7 @@
       "sort_order": 871,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_POTATO",
+        "crop": "potato",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/914/",
         "release_date": "2023-01-01",
@@ -15153,7 +15153,7 @@
       "sort_order": 872,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_SWEET_POTATO",
+        "crop": "sweet_potato",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/915/",
         "release_date": "2023-01-01",
@@ -15171,7 +15171,7 @@
       "sort_order": 873,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TARO",
+        "crop": "taro",
         "release_year": 2023,
         "official_name": "Mulu-04 (053)",
         "certification_status": "CERTIFIED",
@@ -15186,7 +15186,7 @@
       "sort_order": 874,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CASSAVA",
+        "crop": "cassava",
         "release_year": 2023,
         "official_name": "Hawassa 5 (1708)",
         "certification_status": "CERTIFIED",
@@ -15201,7 +15201,7 @@
       "sort_order": 875,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TOMATO",
+        "crop": "tomato",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/918/",
         "release_date": "2023-01-01",
@@ -15219,7 +15219,7 @@
       "sort_order": 876,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_TOMATO",
+        "crop": "tomato",
         "release_year": 2023,
         "official_name": "Jorgie-2 (Wonhong No.5)",
         "certification_status": "CERTIFIED",
@@ -15234,7 +15234,7 @@
       "sort_order": 877,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_CARROT",
+        "crop": "carrot",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/920/",
         "release_date": "2023-01-01",
@@ -15268,7 +15268,7 @@
       "sort_order": 879,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_AVOCADO",
+        "crop": "avocado",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/922/",
         "release_date": "2023-01-01",
@@ -15287,7 +15287,7 @@
       "sort_order": 880,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_AVOCADO",
+        "crop": "avocado",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/923/",
         "release_date": "2023-01-01",
