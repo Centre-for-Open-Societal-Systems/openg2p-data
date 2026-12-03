@@ -10,13 +10,13 @@
     "additionalProperties": false
   },
   "values": {
-    "cereals": {
+    "CROPCAT_CEREAL": {
       "description": "Cereal Crops"
     },
-    "pulses": {
+    "CROPCAT_FOOD_LEGUME": {
       "description": "Pulse Crops"
     },
-    "oil_seeds": {
+    "CROPCAT_OILSEED": {
       "description": "Oil Crops"
     },
     "CROPCAT_FRUIT_VEGETABLE": {

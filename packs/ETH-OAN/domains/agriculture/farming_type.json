@@ -5,23 +5,23 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "crop_farming",
-      "value_code": "crop_farming",
-      "value_display": "Crop Farming",
+      "value_id": "CROP",
+      "value_code": "CROP",
+      "value_display": "Crop",
       "sort_order": 1,
       "display_i18n": {}
     },
     {
-      "value_id": "livestock_farming",
-      "value_code": "livestock_farming",
-      "value_display": "Livestock Farming",
+      "value_id": "LIVESTOCK",
+      "value_code": "LIVESTOCK",
+      "value_display": "Livestock",
       "sort_order": 2,
       "display_i18n": {}
     },
     {
-      "value_id": "mixed_farming",
-      "value_code": "mixed_farming",
-      "value_display": "Mixed Farming",
+      "value_id": "MIXED",
+      "value_code": "MIXED",
+      "value_display": "Mixed",
       "sort_order": 3,
       "display_i18n": {}
     },

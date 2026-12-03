@@ -30,9 +30,9 @@ python3 validate_pack.py ../../packs/ETH-OAN && python3 ../ci/check_pack_lists.p
 
 What `eth_oan_additions/` holds: whole lists `ETH` does not have; `values/` (values added to an
 `ETH` list); `attributes/` (fields and their values on an `ETH` list, e.g. the Ethio-Seed / MoA
-fields); `displays/` (shown names); `recodes/` (`ETH` values given the code the Gen1 farmer
-registry stores, e.g. `CROP_TEFF` -> `teff`; every reference follows); `removals/` (`ETH` values
-this pack does not offer). This JSON is the only source: no SQL seeds reference data.
+fields); `displays/` (shown names); `recodes/` (`ETH` values given another code; every reference
+follows) and `removals/` (`ETH` values this pack does not offer), both unused: a Gen1 value that
+`ETH` already has keeps `ETH`'s code, and `sources/gen1_alignment/crosswalk.csv` pairs the two. This JSON is the only source: no SQL seeds reference data.
 
 `manifest.json` records the source file's SHA-256, so you can tell whether a rebuild used the
 same input.

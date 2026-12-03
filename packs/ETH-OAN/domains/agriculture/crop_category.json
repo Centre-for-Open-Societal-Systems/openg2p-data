@@ -6,8 +6,8 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "cereals",
-      "value_code": "cereals",
+      "value_id": "CROPCAT_CEREAL",
+      "value_code": "CROPCAT_CEREAL",
       "value_display": "Cereals",
       "sort_order": 1,
       "display_i18n": {},
@@ -16,9 +16,9 @@
       }
     },
     {
-      "value_id": "pulses",
-      "value_code": "pulses",
-      "value_display": "Pulses",
+      "value_id": "CROPCAT_FOOD_LEGUME",
+      "value_code": "CROPCAT_FOOD_LEGUME",
+      "value_display": "Food legumes",
       "sort_order": 2,
       "display_i18n": {},
       "attributes": {
@@ -26,9 +26,9 @@
       }
     },
     {
-      "value_id": "oil_seeds",
-      "value_code": "oil_seeds",
-      "value_display": "Oil Seeds",
+      "value_id": "CROPCAT_OILSEED",
+      "value_code": "CROPCAT_OILSEED",
+      "value_display": "Oilseeds",
       "sort_order": 3,
       "display_i18n": {},
       "attributes": {

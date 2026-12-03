@@ -1,9 +1,9 @@
 {
   "values": [
     {
-      "value_id": "hybrid",
-      "value_code": "hybrid",
-      "value_display": "Hybrid",
+      "value_id": "family_gift",
+      "value_code": "family_gift",
+      "value_display": "Family gift",
       "sort_order": 4
     }
   ]

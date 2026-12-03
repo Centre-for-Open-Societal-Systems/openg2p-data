@@ -31,6 +31,20 @@
       "value_display": "Drip",
       "sort_order": 4,
       "display_i18n": {}
+    },
+    {
+      "value_id": "pump",
+      "value_code": "pump",
+      "value_display": "Pump",
+      "sort_order": 5,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "canal",
+      "value_code": "canal",
+      "value_display": "Canal",
+      "sort_order": 6,
+      "display_i18n": {}
     }
   ]
 }
