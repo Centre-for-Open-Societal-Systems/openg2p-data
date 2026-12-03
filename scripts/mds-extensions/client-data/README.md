@@ -27,6 +27,6 @@ docker run --rm -v "$PWD":/w -w /w python:3.12-slim sh -c \
 # out/client_data_drafts.sql, out/load_report.csv, out/kebele_woreda_mapping_report.csv
 ```
 
-Run the generated SQL after `01`–`03` of `scripts/mds-extensions/`, dry run first (replace the
+Run the generated SQL on a Master Data database seeded from the ETH-OAN pack, dry run first (replace the
 final `COMMIT;` with `ROLLBACK;`). Approve in this order: Crop category, Agro-ecological zone,
 Crop, Seed variety, Livestock species, then Livestock breed and Vaccine type; Geography any time.

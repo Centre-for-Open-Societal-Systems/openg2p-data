@@ -87,6 +87,12 @@
       "value_display": "Rejected",
       "sort_order": 7,
       "display_i18n": {}
+    },
+    {
+      "value_id": "published",
+      "value_code": "published",
+      "value_display": "Published",
+      "sort_order": 8
     }
   ]
 }

@@ -6,21 +6,64 @@
   "is_hierarchical": false,
   "attribute_schema": {
     "type": "object",
+    "required": [
+      "category"
+    ],
     "properties": {
+      "es_code": {
+        "type": "string",
+        "title": "Ethio-Seed ID",
+        "description": "Ethio-Seed crop code"
+      },
       "category": {
         "type": "string",
-        "x-list-ref": "CROP_CATEGORY",
         "title": "Category",
+        "x-list-ref": "CROP_CATEGORY",
         "description": "The crop's group (MoA crop category)"
+      },
+      "known_for": {
+        "type": "string",
+        "title": "Known For"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description"
       },
       "scientific_name": {
         "type": "string",
         "title": "Scientific name"
+      },
+      "seed_demand_trend": {
+        "type": "string",
+        "title": "Ethio-Seed Demand Trend (Qtl)",
+        "description": "Seed demand by budget year and seed class"
+      },
+      "isolation_distance": {
+        "type": "integer",
+        "title": "Isolation Distance (m)",
+        "minimum": 0
+      },
+      "certification_status": {
+        "enum": [
+          "CERTIFIED",
+          "UNCERTIFIED",
+          "PROVISIONAL"
+        ],
+        "type": "string",
+        "title": "Certification Status",
+        "default": "UNCERTIFIED"
+      },
+      "preferred_ecological_zone": {
+        "type": "string",
+        "title": "Preferred Ecological Zone",
+        "x-list-ref": "AGRO_ECOLOGICAL_ZONE"
+      },
+      "num_field_inspection_needed": {
+        "type": "integer",
+        "title": "Field Inspections Needed",
+        "minimum": 0
       }
     },
-    "required": [
-      "category"
-    ],
     "additionalProperties": false
   },
   "values": [
@@ -33,8 +76,15 @@
         "am": "ጤፍ"
       },
       "attributes": {
+        "es_code": "6",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Eragrostis tef"
+        "known_for": "Tef is a gluten-free an important cereal crop in Ethiopia.",
+        "description": "Tef is a gluten-free an important cereal crop in Ethiopia. It is the most adapted crop in the diverse\nagro-ecologies of the country.",
+        "scientific_name": "Eragrostis tef",
+        "seed_demand_trend": "2017 (Certified (C1): 118,478 Qtl); 2018 (Certified (C1): 73,964 Qtl)",
+        "isolation_distance": 5,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -46,8 +96,14 @@
         "am": "ኪዩና"
       },
       "attributes": {
+        "es_code": "17",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Chenopodium quinoa Willd."
+        "known_for": "Gibito",
+        "description": "Chenopodium quinoa Willd",
+        "scientific_name": "Chenopodium quinoa Willd.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -59,8 +115,16 @@
         "am": "የዳቦ ስንዴ"
       },
       "attributes": {
+        "es_code": "2",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Triticum aestivum"
+        "known_for": "Specially for bread preparation ,  It is the major cereal crop",
+        "description": "Bread Wheat is one of the major cereal crops in the Ethiopian highlands, which range\nbetween 6 and 16°N, 35 and 42°E, and from 1500 to 2800 m. \nAltitude plays an important role in the distribution of wheat production\nthrough its influence on rainfall, temperature, and diseases. In Arsi,\nBale and Shewa regions, the soil, moisture and disease conditions\nwithin the range of 1900-2300m altitude zone are favorable for the\nproduction of early and intermediate maturing varieties of bread wheat.",
+        "scientific_name": "Triticum aestivum",
+        "seed_demand_trend": "2017 (Basic: 2,607 Qtl, Certified (C1): 1,118,480 Qtl); 2018 (Basic: 4 Qtl, Certified (C1): 1,224,744 Qtl)",
+        "isolation_distance": 3,
+        "certification_status": "CERTIFIED",
+        "preferred_ecological_zone": "AEZ_WEYNA_DEGA",
+        "num_field_inspection_needed": 5
       }
     },
     {
@@ -72,8 +136,15 @@
         "am": "የመኮሮኒ ስንዴ"
       },
       "attributes": {
+        "es_code": "3",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Triticum turgidum var. durum"
+        "known_for": "To make spaghetti, macaroni and other  pastas.",
+        "description": "Triticum turgidum var.durum . \nDurum or macaroni wheat is indigenous to Ethiopia and it has been\nunder cultivation since ancient times. Ethiopia is considered to be the\ncenter of genetic diversity of this crop. It is a tetraploid wheat species\nand traditionally grown on heavy black clay soils (Vertisols) of the\ncentral and northern highlands of Ethiopia between 1800-2800 meters\nabove sea level.",
+        "scientific_name": "Triticum turgidum var. durum",
+        "isolation_distance": 3,
+        "certification_status": "CERTIFIED",
+        "preferred_ecological_zone": "AEZ_WEYNA_DEGA",
+        "num_field_inspection_needed": 5
       }
     },
     {
@@ -83,8 +154,14 @@
       "sort_order": 5,
       "display_i18n": {},
       "attributes": {
+        "es_code": "12",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "× Triticosecale"
+        "known_for": "Tolerant of soil acidity",
+        "description": "X-Triticosecale",
+        "scientific_name": "× Triticosecale",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -96,8 +173,14 @@
         "am": "አጃ"
       },
       "attributes": {
+        "es_code": "13",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Triticum dicoccum"
+        "known_for": "Maternal care",
+        "description": "Triticum dicoccum",
+        "scientific_name": "Triticum dicoccum",
+        "isolation_distance": 3,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -107,8 +190,15 @@
       "sort_order": 7,
       "display_i18n": {},
       "attributes": {
+        "es_code": "14",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Fagopyrum esculentum Moench"
+        "known_for": "Is a recent introduction  where its cultivation and use is new to Ethiopia",
+        "description": "Buck wheat (Fagopyrum esculentum Monench) is a recent introduction\nwhere its cultivation and use is new to Ethiopia. It is relatively low\nyielder compared to other grain crops, however, its unique characters\nsuch as its ability to perform better relatively on poor soils and its quick\nmaturity, suiting areas with very short rains and as a catch crop where\nother crops failed or planting is delayed, makes it important.",
+        "scientific_name": "Fagopyrum esculentum Moench",
+        "isolation_distance": 3,
+        "certification_status": "CERTIFIED",
+        "preferred_ecological_zone": "AEZ_KOLLA",
+        "num_field_inspection_needed": 3
       }
     },
     {
@@ -121,7 +211,12 @@
       },
       "attributes": {
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Hordeum vulgare"
+        "scientific_name": "Hordeum vulgare",
+        "es_code": "4",
+        "known_for": "The crop is now grown worldwide with  greater concentration in temperate areas and high altitudes of the  tropics and subtropics",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -131,8 +226,14 @@
       "sort_order": 9,
       "display_i18n": {},
       "attributes": {
+        "es_code": "5",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Hordeum vulgare"
+        "known_for": "The major (90%) raw material for beer  production. Characterized as two-rowed and six rowed barley in  which only the middle spiklet of each three produces seed, the other  two being sterile or male",
+        "description": "Hordeum distichon",
+        "scientific_name": "Hordeum vulgare",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -144,8 +245,15 @@
         "am": "ማሽላ"
       },
       "attributes": {
+        "es_code": "7",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Sorghum bicolor"
+        "known_for": "cultivated for its edible grain, Sweet sorghums are sorghum cultivars that are primarily grown for  foliage; they are shorter than those grown for grain.",
+        "description": "Sorghum is one of the major crops produced in Ethiopia, and it is the\nfourth important crop in terms of area coverage and volume of\nproduction. It is adapted to a wide range of environment, and hence\ncan be produced in the high lands, medium altitude and low land areas.\nIt is widely produced more than any other crops, in the areas where\nthere is moisture stress.",
+        "scientific_name": "Sorghum bicolor",
+        "seed_demand_trend": "2017 (Basic: 12,756 Qtl, Certified (C1): 87,927 Qtl); 2018 (Basic: 0 Qtl, Certified (C1): 29,369 Qtl)",
+        "isolation_distance": 200,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 4
       }
     },
     {
@@ -157,8 +265,14 @@
         "am": "ዳጉሳ"
       },
       "attributes": {
+        "es_code": "10",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Eleusine coracana"
+        "known_for": "Liquor",
+        "description": "Eleusine coracana",
+        "scientific_name": "Eleusine coracana",
+        "isolation_distance": 3,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -168,8 +282,14 @@
       "sort_order": 12,
       "display_i18n": {},
       "attributes": {
+        "es_code": "15",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Pennisetum glaucum (L.) R.Br."
+        "known_for": "production systems characterized by  drought, low soil fertility, and high temperature",
+        "description": "Pennisetum glaucum (L.)R. Br.",
+        "scientific_name": "Pennisetum glaucum (L.) R.Br.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -179,8 +299,14 @@
       "sort_order": 13,
       "display_i18n": {},
       "attributes": {
+        "es_code": "16",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Setaria italica"
+        "known_for": "It performs well in  soils with high salinity or low pH. Because of its tolerance to difficult  growing conditions, it can be grown in areas where other cereal crops,  such as maize or wheat, would not survive.",
+        "description": "Setaria italic",
+        "scientific_name": "Setaria italica",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -192,8 +318,16 @@
         "am": "በቆሎ"
       },
       "attributes": {
+        "es_code": "1",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Zea mays L."
+        "known_for": "Hybrid and Composite type which are used as staple food and others",
+        "description": "It was introduced to Ethiopia in 16th or 17th century.  It is grown in most parts of the\nworld over a wide range of environmental conditions, ranging between\n500 latitudes north and south of equator. It also grows from sea level to\nover 3000 meters above sea level.\nIn Ethiopia, maize grows from moisture stress areas to high rainfall\nareas and from lowlands to the highlands. It is largely produced in\nWestern, Central, Southern and Eastern parts of the country",
+        "scientific_name": "Zea mays L.",
+        "seed_demand_trend": "2017 (Basic: 104,691 Qtl, Certified (C1): 1,340,557 Qtl); 2018 (Basic: 0 Qtl, Certified (C1): 1,190,811 Qtl)",
+        "isolation_distance": 300,
+        "certification_status": "CERTIFIED",
+        "preferred_ecological_zone": "AEZ_WEYNA_DEGA",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -205,8 +339,14 @@
         "am": "ሩዝ"
       },
       "attributes": {
+        "es_code": "9",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Oryza sativa L. or Oryza glaberrima"
+        "known_for": "Paddy Agriculture",
+        "description": "Oryza sativa L. or Oryza glaberrima",
+        "scientific_name": "Oryza sativa L. or Oryza glaberrima",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -216,8 +356,14 @@
       "sort_order": 16,
       "display_i18n": {},
       "attributes": {
+        "es_code": "19",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Vicia faba"
+        "known_for": "It is widely used for food and has high protein content. Due to its  nitrogen fixing capacity it is used in crop rotation.",
+        "description": "Vicia faba",
+        "scientific_name": "Vicia faba",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -229,8 +375,14 @@
         "am": "ሽምብራ"
       },
       "attributes": {
+        "es_code": "22",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Cicer arietinum"
+        "known_for": "Two types of chickpea produced globally, namely desi and  kabuli chickpeas. Kabuli chickpeas have a larger cream-colored seed  with a thin seed coat whereas the desi type has a smaller",
+        "description": "Cicer arietinum",
+        "scientific_name": "Cicer arietinum",
+        "isolation_distance": 3,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -242,8 +394,14 @@
         "am": "ምስር"
       },
       "attributes": {
+        "es_code": "24",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Lens culinaris"
+        "known_for": "Largely produced in the highland & semi-highland regions of the  country mainly on clay soil.",
+        "description": "Lens culinaris.",
+        "scientific_name": "Lens culinaris",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -253,8 +411,14 @@
       "sort_order": 19,
       "display_i18n": {},
       "attributes": {
+        "es_code": "20",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Pisum sativum"
+        "known_for": "It is widely used for food because of its highest protein contents",
+        "description": "Pisum sativum",
+        "scientific_name": "Pisum sativum",
+        "isolation_distance": 3,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -266,8 +430,14 @@
         "am": "ደቀቆ"
       },
       "attributes": {
+        "es_code": "21",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Pisum sativum var. abyssinicum"
+        "known_for": "Dekoko is a pulse crop cultivated and developed in Ethiopia",
+        "description": "Pisum sativum var. abyssinicum",
+        "scientific_name": "Pisum sativum var. abyssinicum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -277,8 +447,14 @@
       "sort_order": 21,
       "display_i18n": {},
       "attributes": {
+        "es_code": "23",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Vigna unguiculata"
+        "known_for": "Can be  grown in relatively infertile sandy soils with a minimum annual rainfall  of 200mm. It is a fast growing, drought resistant crop.",
+        "description": "Vigna ungulculata",
+        "scientific_name": "Vigna unguiculata",
+        "isolation_distance": 3,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -288,8 +464,14 @@
       "sort_order": 22,
       "display_i18n": {},
       "attributes": {
+        "es_code": "25",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Phaseolus vulgaris"
+        "known_for": "Haricot bean also known as common bean is an herbaceous annual  plant domesticated independently in ancient Mesoamerica and the  Andes, and now grown worldwide for its edible bean, popular both dry  and as a green bean",
+        "description": "Phaseolus vulgare",
+        "scientific_name": "Phaseolus vulgaris",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -299,8 +481,14 @@
       "sort_order": 23,
       "display_i18n": {},
       "attributes": {
+        "es_code": "27",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Lathyrus sativus L."
+        "known_for": "It is the cheapest source of protein in the diets of most  people",
+        "description": "Lathyrus sativus L.",
+        "scientific_name": "Lathyrus sativus L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -312,8 +500,14 @@
         "am": "ማሾ"
       },
       "attributes": {
+        "es_code": "28",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Vigna radiata L."
+        "known_for": "Mung bean is an ancient and well-known crop in Asia. It is often  included in rice or wheat-based cropping systems in the tropics and  subtropics",
+        "description": "Vigna radiata L",
+        "scientific_name": "Vigna radiata L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -323,8 +517,14 @@
       "sort_order": 25,
       "display_i18n": {},
       "attributes": {
+        "es_code": "114",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Vigna angularis"
+        "known_for": "It is an annual bushy widely grown in  Japan and China for its seeds which are used as food and to produce a  flour",
+        "description": "Adzuki bean (Vigna angularis)",
+        "scientific_name": "Vigna angularis",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -334,8 +534,14 @@
       "sort_order": 26,
       "display_i18n": {},
       "attributes": {
+        "es_code": "115",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Phaseolus lunatus"
+        "known_for": "The crop has deep rooted, drought tolerant and  wide environmental adaptation character. It has numerous uses like  animal feed, soil improvement, human food (immature and dry seeds)  and medicine.",
+        "description": "Lima bean /butter bean (Phaseolus lunatus)",
+        "scientific_name": "Phaseolus lunatus",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -358,7 +564,13 @@
         "am": "ኑግ"
       },
       "attributes": {
+        "es_code": "30",
         "category": "CROPCAT_OILSEED",
+        "known_for": "Noug is an oil-seed crop, indigenous to Ethiopia and holds significant  promise for improving rural livelihoods in Sub-Saharan Africa. The  species is used in intercropping systems, grows on poor but also  extremely wet soils, and contributes to soil conservation",
+        "description": "Guizotia abyssinica L.",
+        "isolation_distance": 600,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2,
         "scientific_name": "Guizotia abyssinica L."
       }
     },
@@ -371,8 +583,14 @@
         "am": "ተልባ"
       },
       "attributes": {
+        "es_code": "31",
         "category": "CROPCAT_OILSEED",
-        "scientific_name": "Linum usitatissimum L."
+        "known_for": "It is the second most important oil crop after Noug.",
+        "description": "Linum usitatissimum L.",
+        "scientific_name": "Linum usitatissimum L.",
+        "isolation_distance": 200,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -382,8 +600,14 @@
       "sort_order": 30,
       "display_i18n": {},
       "attributes": {
+        "es_code": "32",
         "category": "CROPCAT_OILSEED",
-        "scientific_name": "Brassica napus"
+        "known_for": "Ground seeds are used to grease a bread-baking clay pan,  cure certain ailments or stomach upsets and prepare beverages; the  leaves of young plants are good source of vegetable relish. The oil,  very often adulterated with the premium oil from noug is the  commercial product",
+        "description": "Brassica spp.",
+        "scientific_name": "Brassica napus",
+        "isolation_distance": 200,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -393,8 +617,15 @@
       "sort_order": 31,
       "display_i18n": {},
       "attributes": {
+        "es_code": "132",
         "category": "CROPCAT_OILSEED",
-        "scientific_name": "Brassica carinata"
+        "known_for": "Ground seeds are used to grease a bread-baking clay pan,  cure certain ailments or stomach upsets and prepare beverages; the  leaves of young plants are good source of vegetable relish.",
+        "description": "Ethiopian mustard \n(Brassica carinata Braun) known us 'Gomenzer' in Amharic, and the \nexotic rapeseed (Brassica napus). It is widely cultivated in the \nhighland and semi-highland parts of the country with altitudes ranging \nfrom 1800-2600 m.a.s.l.; and it prefers low temperature with average \nrainfall of 650 mm.",
+        "scientific_name": "Brassica carinata",
+        "isolation_distance": 200,
+        "certification_status": "CERTIFIED",
+        "preferred_ecological_zone": "AEZ_DEGA",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -406,8 +637,14 @@
         "am": "ሱፍ"
       },
       "attributes": {
+        "es_code": "35",
         "category": "CROPCAT_OILSEED",
-        "scientific_name": "Helianthus annuus"
+        "known_for": "Sunflower oil, extracted from the seeds, is used for cooking, as carrier  oil and to produce margarine and bio-diesel, as it is cheaper than olive  oil.",
+        "description": "Helianthus annuus",
+        "scientific_name": "Helianthus annuus",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -419,8 +656,14 @@
         "am": "ሱፍ"
       },
       "attributes": {
+        "es_code": "36",
         "category": "CROPCAT_OILSEED",
-        "scientific_name": "Carthamus tinctorius L."
+        "known_for": "This herb is  highly branched with many long sharp spines on the leaves. Plants are  generally 30 to150 cm tall with globular flower heads (capitula) and  commonly, brilliant yellow, orange or red flowers. It is widely grown  for its red or orange flower heads and seeds that yield valuable oil.",
+        "description": "Carthamus tinctorius L.",
+        "scientific_name": "Carthamus tinctorius L.",
+        "isolation_distance": 50,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -432,8 +675,14 @@
         "am": "አኩሪ አተር"
       },
       "attributes": {
+        "es_code": "26",
         "category": "CROPCAT_OILSEED",
-        "scientific_name": "Glycine max"
+        "known_for": "Is classed as an oilseed and  pulse. Fat-free (defatted) soybean meal is a primary, low-cost, source  of protein for animal feeds and most prepackaged meals; soy vegetable  oil is another valuable product of processing the soybean crop",
+        "description": "Glycine max",
+        "scientific_name": "Glycine max",
+        "isolation_distance": 3,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -445,8 +694,15 @@
         "am": "ሰሊጥ"
       },
       "attributes": {
+        "es_code": "33",
         "category": "CROPCAT_OILSEED",
-        "scientific_name": "Sesamum indicum"
+        "known_for": "Sesame is used for food. The dried seeds are eaten in soups and, mixed  with sugar, are a popular sweet in Africa and Asia. It is used as a salad  and cooking oil. The oil is also used in the manufacture of margarine  and compound cooking fats",
+        "description": "Sesamum indicum.",
+        "scientific_name": "Sesamum indicum",
+        "seed_demand_trend": "2017 (Basic: 2,163 Qtl, Certified (C1): 128,001 Qtl); 2018 (Basic: 0 Qtl, Certified (C1): 11,875 Qtl)",
+        "isolation_distance": 50,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -458,8 +714,14 @@
         "am": "ኦቾሎኒ"
       },
       "attributes": {
+        "es_code": "34",
         "category": "CROPCAT_OILSEED",
-        "scientific_name": "Arachis hypogaea"
+        "known_for": "It is a major  cash crop and widely grown in all the tropical and sub tropical regions  of the world for direct use as food, oil, and high protein meal.",
+        "description": "Arachis hypogaea",
+        "scientific_name": "Arachis hypogaea",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -471,8 +733,14 @@
         "am": "ወይን"
       },
       "attributes": {
+        "es_code": "83",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Vitis vinifera"
+        "known_for": "Grape vines (Vitis vinifera) belong to the genus Vitis. The Genus  includes several species which produce palatable fruits and by\u0002products, primarily wine. Grapes can be in the form of table grapes and  raisins or dried grapes which are equally important in the international  market.",
+        "description": "Vitis vinifera",
+        "scientific_name": "Vitis vinifera",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -497,8 +765,14 @@
         "am": "ሙዝ"
       },
       "attributes": {
+        "es_code": "80",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Musa paradisiaca var. sapientum"
+        "known_for": "There are two types of banana, namely dessert and cooking types.  Banana flowers in about 9-12 months and the fruits mature in about 3-4  months. Hence the crop would be ready for harvest in 12 - 16 months  after planting depending on the variety. The yield is roughly 30 - 40  tons/ha.",
+        "description": "Musa paradisiaca var. sapiertum",
+        "scientific_name": "Musa paradisiaca var. sapientum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -510,8 +784,14 @@
         "am": "ማንጎ"
       },
       "attributes": {
+        "es_code": "81",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Mangifera indica L."
+        "known_for": "Mango is a fruit of frost free tropical  and warmer sub-tropical climates. Nowadays it is produced more than  any other fruit crop around the world.",
+        "description": "Mangifera indica L.",
+        "scientific_name": "Mangifera indica L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -523,8 +803,14 @@
         "am": "አናናስ"
       },
       "attributes": {
+        "es_code": "82",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Ananas comosus"
+        "known_for": "Pineapple is an herbaceous short-lived perennial plant which  grows to 1.0 to 1.5 meters tall. The plant only produces one fruit and  then dies. Commercially suckers that appear around the base are  cultivated",
+        "description": "Ananas comosus",
+        "scientific_name": "Ananas comosus",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -536,8 +822,15 @@
         "am": "አቮካዶ"
       },
       "attributes": {
+        "es_code": "84",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Persea americana Mill."
+        "known_for": "Avocados are loaded with nutrients such as dietary fiber, vitamin B6,  vitamin C, vitamin E, potassium, magnesium, and folate. They're also  cholesterol and sodium free. Avocados contain 60% more potassium  per ounce than bananas. This fruit is an excellent source of  monounsaturated fat.",
+        "description": "Persea americana M.\n\nAvocados were first seen in the United States in the early 1800's.\nCalifornia is currently the largest producer of avocados stateside. There\nare more than 80 varieties, with the \"Hass\" variety dominating the crop\nshare. A single mature avocado tree can produce more than 400 pieces\nof fruit in a year.Avocados are loaded with nutrients such as dietary fiber, vitamin B6,\nvitamin C, vitamin E, potassium, magnesium, and folate. They're also\ncholesterol and sodium free.",
+        "scientific_name": "Persea americana Mill.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "preferred_ecological_zone": "AEZ_WEYNA_DEGA",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -574,7 +867,8 @@
       },
       "attributes": {
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Carica papaya L."
+        "scientific_name": "Carica papaya L.",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -584,8 +878,14 @@
       "sort_order": 46,
       "display_i18n": {},
       "attributes": {
+        "es_code": "85",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Phoenix dactylifera L."
+        "known_for": "Date Palm plays an  important nutritional, economical, religion, cultural and ecological role  in desert and semi desert agro-ecologies of Ethiopia. It is also  historically known that people inhibiting in deserts live on dates and  milk without suffering any nutritional problem.",
+        "description": "Phoenix dactylifera L",
+        "scientific_name": "Phoenix dactylifera L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -597,8 +897,14 @@
         "am": "ነጭ ሽንኩርት"
       },
       "attributes": {
+        "es_code": "47",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Allium sativum"
+        "known_for": "Garlic is used as a seasoning in many foods worldwide, without garlic  many of our popular dishes would lack the flavor and character that  make them favorites. Garlic's volatile oil has many sulfur containing  compounds that are responsible for the strong odor, its distinctive  flavor and pungency as well as for its healthful benefits.  Medicinal activity seems to be highest in fresh garlic or garlic oil with  high allicin content.",
+        "description": "Allium Sativum.",
+        "scientific_name": "Allium sativum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -610,8 +916,14 @@
         "am": "ሽንኩርት"
       },
       "attributes": {
+        "es_code": "49",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Allium cepa var. ascalonicum"
+        "known_for": "widely cultivated as a source of income by  peasant farmers in many parts of the Ethiopia. They have a wide range  of climatic and soil adaptation and are cultivated both under rain-fed  and irrigated conditions. They are grown primarily for the bulb,  although the green tops may also be consumed.",
+        "description": "Allium cepa var. asculonicum Barker; syn.   A. ascalonicum auct. non L.",
+        "scientific_name": "Allium cepa var. ascalonicum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -623,8 +935,14 @@
         "am": "ካሮት"
       },
       "attributes": {
+        "es_code": "52",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Daucus carota L."
+        "known_for": "Carrot is particularly rich in carotene (pro-vitamin A). It is consumed  either fresh, as a salad crop, or cooked.",
+        "description": "Daucus carota L.",
+        "scientific_name": "Daucus carota L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -634,8 +952,14 @@
       "sort_order": 50,
       "display_i18n": {},
       "attributes": {
+        "es_code": "116",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Lactuca sativa"
+        "known_for": "Salad",
+        "description": "Lactuca sativa",
+        "scientific_name": "Lactuca sativa",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -656,8 +980,14 @@
       "sort_order": 52,
       "display_i18n": {},
       "attributes": {
+        "es_code": "120",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Brassica oleracea"
+        "known_for": "Salad",
+        "description": "Brassica oleracea",
+        "scientific_name": "Brassica oleracea",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -667,8 +997,14 @@
       "sort_order": 53,
       "display_i18n": {},
       "attributes": {
+        "es_code": "122",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Pisum sativum var. saccharatum"
+        "known_for": "Salad",
+        "description": "Pisum sativum var. saccharatum",
+        "scientific_name": "Pisum sativum var. saccharatum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -680,8 +1016,14 @@
         "am": "ቃሪያ"
       },
       "attributes": {
+        "es_code": "50",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Capsicum frutescens"
+        "known_for": "It is one of the most important  vegetable crops for fresh consumption (as chilies), for processing and  as a spice (for making stew). It is also a very important crop for spice  extraction since it has a lot of Oleoresin for dying of food items",
+        "description": "Capsicum annum) and Chili  (Capsicum frutenscens",
+        "scientific_name": "Capsicum frutescens",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -693,8 +1035,14 @@
         "am": "ቲማቲም"
       },
       "attributes": {
+        "es_code": "46",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Lycopersicon esculentum Mill."
+        "known_for": "It is an important cash-generating crop to small scale farmers and provides employment in the production and  processing industries. It is also important source of vitamin A and C as  well as minerals",
+        "description": "Lycopersicum esculentum.Mill",
+        "scientific_name": "Lycopersicon esculentum Mill.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -706,8 +1054,14 @@
         "am": "ሽንኩርት"
       },
       "attributes": {
+        "es_code": "48",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Allium cepa L."
+        "known_for": "It is considerably important in the  daily Ethiopian diet. All the plant parts are edible, but the bulbs and the  lower stems sections are the most popular as seasonings or as  vegetables in stews.",
+        "description": "Allium cepa L.",
+        "scientific_name": "Allium cepa L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -717,8 +1071,14 @@
       "sort_order": 57,
       "display_i18n": {},
       "attributes": {
+        "es_code": "51",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Brassica oleracea"
+        "known_for": "Cabbage is alkaline in reaction, high in cellulose or roughage, and has  very low calorie content and is very effective in helping overcome  constipation, and sauerkraut, or sauerkraut juice, is particularly good  for a sluggish intestinal tract, and for more serious cases of  constipation",
+        "description": "Brassica oleracea",
+        "scientific_name": "Brassica oleracea",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -730,8 +1090,14 @@
         "am": "ሐባብ"
       },
       "attributes": {
+        "es_code": "117",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Citrullus lanatus"
+        "known_for": "Fruit",
+        "description": "Citrullus lanatus",
+        "scientific_name": "Citrullus lanatus",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -741,8 +1107,14 @@
       "sort_order": 59,
       "display_i18n": {},
       "attributes": {
+        "es_code": "118",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Cucumis melo"
+        "known_for": "Fruit",
+        "description": "Cucumis melo",
+        "scientific_name": "Cucumis melo",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -774,8 +1146,14 @@
       "sort_order": 62,
       "display_i18n": {},
       "attributes": {
+        "es_code": "119",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Brassica oleracea"
+        "known_for": "Salad",
+        "description": "Brassica oleracea",
+        "scientific_name": "Brassica oleracea",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -785,8 +1163,14 @@
       "sort_order": 63,
       "display_i18n": {},
       "attributes": {
+        "es_code": "121",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Pisum sativum var. macrocarpon"
+        "known_for": "Salad",
+        "description": "Pisum sativum var. macrocarpon",
+        "scientific_name": "Pisum sativum var. macrocarpon",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -796,8 +1180,14 @@
       "sort_order": 64,
       "display_i18n": {},
       "attributes": {
+        "es_code": "123",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Zea mays var. rugosa"
+        "known_for": "Snak",
+        "description": "Zea mays var. rugosa",
+        "scientific_name": "Zea mays var. rugosa",
+        "isolation_distance": 500,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -817,8 +1207,14 @@
       "sort_order": 66,
       "display_i18n": {},
       "attributes": {
+        "es_code": "53",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Abelmoschus esculentus (L.) Moench"
+        "known_for": "Okra is especially valued for its tender delicious fruits and is agood  source of iodine and calcium. Apart from its nutritive value, matured  fruits and stems containing crude fiber are used in paper industry. It can  be eaten grated raw or cooked. It possesses high nutritive value.",
+        "description": "Abelmoschus esculentus L. Monech",
+        "scientific_name": "Abelmoschus esculentus (L.) Moench",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -830,8 +1226,14 @@
         "am": "አንጮቴ"
       },
       "attributes": {
+        "es_code": "54",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Coccinia abyssinica"
+        "known_for": "It is a good source of vitamins, minerals protein and  calcium compared to other root crops. Therefore, it can be used as a  strategic crop to alleviate protein deficiency in areas of nutrition with  low protein source (Amsalu et al., 2008).The most widely used  vernacular name is Anchote, spelt 'Ancootee ' in Oromo. It is also  called: Ushushe (Wolaita), Shushe (Dawuro), and Ajjo (Kafigna)  (Amsalu et al., 2008).",
+        "description": "Coccinia abyssinica",
+        "scientific_name": "Coccinia abyssinica",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -885,8 +1287,14 @@
       "sort_order": 72,
       "display_i18n": {},
       "attributes": {
+        "es_code": "55",
         "category": "CROPCAT_FRUIT_VEGETABLE",
-        "scientific_name": "Cucurbita pepo"
+        "known_for": "The entire  vegetable, including its flesh, seeds and skin, is edible. In addition,  some varieties of the squashes produce edible flowers. Unlike winter  squash, summers squash is more fragile and cannot be stored for long  period of time.",
+        "description": "Cucurbita pepo",
+        "scientific_name": "Cucurbita pepo",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -898,8 +1306,14 @@
         "am": "ድንች"
       },
       "attributes": {
+        "es_code": "40",
         "category": "CROPCAT_ROOT_TUBER",
-        "scientific_name": "Solanum tuberosum"
+        "known_for": "It was  introduced to Ethiopia in 1858 and since then it has become an  important crop in many parts of the country. In volume of  production it ranks fourth in the world after maize, rice, and wheat.  Among root crops, potato ranks first in volume produced and  consumed, followed by cassava, sweet potato, and yam.",
+        "description": "Solanum tuberosum",
+        "scientific_name": "Solanum tuberosum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -911,8 +1325,14 @@
         "am": "ስኳር ድንች"
       },
       "attributes": {
+        "es_code": "41",
         "category": "CROPCAT_ROOT_TUBER",
-        "scientific_name": "Ipomoea batatas"
+        "known_for": "Its large, starchy, sweet tasting tuberous roots are an  important root vegetable. The young leaves and shoots are sometimes  eaten as greens. It is one of the major root crops of Ethiopia, which is  cultivated around home for several years and is used for food and feed.",
+        "description": "Ipomoea batatas",
+        "scientific_name": "Ipomoea batatas",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -933,8 +1353,14 @@
       "sort_order": 76,
       "display_i18n": {},
       "attributes": {
+        "es_code": "42",
         "category": "CROPCAT_ROOT_TUBER",
-        "scientific_name": "Colocasia esculenta"
+        "known_for": "It is a root crop of secondary importance grown in many parts of the  wet tropics, and does best on a moist or even slightly swampy soil. It is  known as taro in the Pacific Islands, eddo or dasheen in the West  Indies, as old cocoyam in West Africa and „Godere‟ in Ethiopia.",
+        "description": "Colocasia esculenta",
+        "scientific_name": "Colocasia esculenta",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -944,8 +1370,14 @@
       "sort_order": 77,
       "display_i18n": {},
       "attributes": {
+        "es_code": "43",
         "category": "CROPCAT_ROOT_TUBER",
-        "scientific_name": "Manihot esculenta"
+        "known_for": "The  carbohydrate rich but low in protein storage roots represent an  important energy source and are a staple food stuff for more than 500  million people throughout tropical Africa, Latin America and parts of  Asia. Cassava can grow under poor soil conditions and can withstand  drought. It is therefore usually considered as an important famine  reserve crop in countries with unreliable rainfall.",
+        "description": "Manihot esculenta",
+        "scientific_name": "Manihot esculenta",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -957,8 +1389,14 @@
         "am": "እንሰት"
       },
       "attributes": {
+        "es_code": "44",
         "category": "CROPCAT_ROOT_TUBER",
-        "scientific_name": "Ensete ventricosum (Welw.) Cheesman"
+        "known_for": "It is Ethiopia's most important root  crop, a traditional staple crop in the densely populated south and  southwestern parts of Ethiopia. Enset provides more amount of food  stuff per unit area than most cereals.",
+        "description": "Ensete ventricosum (Welw.) Cheesman",
+        "scientific_name": "Ensete ventricosum (Welw.) Cheesman",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -968,8 +1406,14 @@
       "sort_order": 79,
       "display_i18n": {},
       "attributes": {
+        "es_code": "45",
         "category": "CROPCAT_ROOT_TUBER",
-        "scientific_name": "Dioscorea spp"
+        "known_for": "This  thick, tropical-vine tuber is popular in Africa, the West Indies, and  parts of Asia, South and Central America. By virtue of its excellent  palatability, it is a high value crop. Yams are cultivated throughout the  tropics, and in parts of the sub-tropics and temperate zones. In West  Africa and New Guinea, the yam is a primary agricultural commodity.",
+        "description": "Dioscorea spp",
+        "scientific_name": "Dioscorea spp",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -981,8 +1425,14 @@
         "am": "ቡና"
       },
       "attributes": {
+        "es_code": "112",
         "category": "CROPCAT_STIMULANT",
-        "scientific_name": "Coffea arabica L."
+        "known_for": "Coffee is the most important agricultural commodity and beverage  enjoyed throughout the world. Coffee grows at various altitudes,  ranging from 550 to 2750 meters above sea level.",
+        "description": "Coffea arabica L.",
+        "scientific_name": "Coffea arabica L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -994,8 +1444,14 @@
         "am": "ጥጥ"
       },
       "attributes": {
+        "es_code": "109",
         "category": "CROPCAT_INDUSTRIAL",
-        "scientific_name": "Gossypium hirsutum"
+        "known_for": "It is used to manufacture a wide variety of of hand woven  dresses and industrial processed textile fabrics, in addition to edible oil  and protein rich-seedcake production for human and animal  consumption respectively.",
+        "description": "Gossypium hirsutum",
+        "scientific_name": "Gossypium hirsutum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1005,8 +1461,14 @@
       "sort_order": 82,
       "display_i18n": {},
       "attributes": {
+        "es_code": "110",
         "category": "CROPCAT_INDUSTRIAL",
-        "scientific_name": "Hibiscus spp."
+        "known_for": "Kenaf  is being developed as a non wood fiber crop. The bark, which contains  long soft bast fibers, makes up 30 to 40% of the dry weight of the stem,  is an ideal blend of long short fibers",
+        "description": "Hibiscus spp",
+        "scientific_name": "Hibiscus spp.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1016,8 +1478,14 @@
       "sort_order": 83,
       "display_i18n": {},
       "attributes": {
+        "es_code": "37",
         "category": "CROPCAT_INDUSTRIAL",
-        "scientific_name": "Vernonia galamensis"
+        "known_for": "Vernonia galamensis is a new potential industrial crop with very high  content of vernolic acid in the seed oil. The products that can be made  from vernonia include epoxies for manufacturing adhesives, varnishes  and paints, and industrial coatings.",
+        "description": "Vernonia galamensis",
+        "scientific_name": "Vernonia galamensis",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1029,8 +1497,14 @@
         "am": "ጉሎ"
       },
       "attributes": {
+        "es_code": "38",
         "category": "CROPCAT_INDUSTRIAL",
-        "scientific_name": "Ricinus communis L."
+        "known_for": "Castor seed is  the source of castor oil, which has a wide variety of uses. The seeds  contain between 40% and 60% oil that is rich in triglycerides, mainly  ricinolein. The seed contains ricin, a toxin, which is also present in  lower concentrations throughout the plant.",
+        "description": "Ricinus communis L",
+        "scientific_name": "Ricinus communis L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1040,8 +1514,14 @@
       "sort_order": 85,
       "display_i18n": {},
       "attributes": {
+        "es_code": "39",
         "category": "CROPCAT_INDUSTRIAL",
-        "scientific_name": "Camelina sativa"
+        "known_for": "The crop has multitude of uses  among which its edible oil being the major one. The seed oil of  Camelina contains an exceptional amount (up to 45 per cent) of omega\u00023 fatty acids, as well as a unique antioxidant complex making the oil  very stable and resistant to heat and rancidity. Unlike any other omega\u00023 oil, Camelina oil is perfectly suitable for use not only as a well  balanced omega-3 supplement, but also as a health promoting everyday  cooking oil.",
+        "description": "Camelina sativa",
+        "scientific_name": "Camelina sativa",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1053,8 +1533,14 @@
         "am": "ሸንኮራ"
       },
       "attributes": {
+        "es_code": "111",
         "category": "CROPCAT_INDUSTRIAL",
-        "scientific_name": "Saccharum officinarum"
+        "known_for": "Sugarcane is the main sugar producing crop in Ethiopia and sugar  industry plays a significant role in the socio economy of the country.",
+        "description": "Saccharum officinarum",
+        "scientific_name": "Saccharum officinarum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1066,8 +1552,14 @@
         "am": "ትምባሆ"
       },
       "attributes": {
+        "es_code": "113",
         "category": "CROPCAT_INDUSTRIAL",
-        "scientific_name": "Nicotiana tabacum"
+        "known_for": "Tobacco is a stimulant and  the dried leaves of the tobacco plant can be cured and used to produces  tobacco cigarettes, cigars and snuff or for pesticide production.",
+        "description": "Nicotiana tabacum",
+        "scientific_name": "Nicotiana tabacum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1077,8 +1569,14 @@
       "sort_order": 88,
       "display_i18n": {},
       "attributes": {
+        "es_code": "129",
         "category": "CROPCAT_INDUSTRIAL",
-        "scientific_name": "Theobroma cacao"
+        "known_for": "Butter",
+        "description": "Cacao (Theobroma cacao)",
+        "scientific_name": "Theobroma cacao",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -1090,8 +1588,14 @@
         "am": "አርተሚዚያ"
       },
       "attributes": {
+        "es_code": "62",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Artemisia annua"
+        "known_for": "Spice",
+        "description": "Artemisia annua",
+        "scientific_name": "Artemisia annua",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1103,8 +1607,14 @@
         "am": "ፓይረትረም"
       },
       "attributes": {
+        "es_code": "64",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Chrysanthemum cinerariaefolium"
+        "known_for": "Spice",
+        "description": "Chrysanthemum cinerariaefolium",
+        "scientific_name": "Chrysanthemum cinerariaefolium",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1114,8 +1624,14 @@
       "sort_order": 91,
       "display_i18n": {},
       "attributes": {
+        "es_code": "69",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Tagetes erecta L."
+        "known_for": "African marigold (Tagetes erecta L.) is a  widely cultivated as bedding plants, loose flower, perfume, natural  color, pigments, carotinoids, insect and nematodes repellents, nutrient  supplement for poultry feed.",
+        "description": "Tagetes erecta L.",
+        "scientific_name": "Tagetes erecta L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1127,8 +1643,14 @@
         "am": "ከሞሜላ"
       },
       "attributes": {
+        "es_code": "71",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Matricaria chamomilla L."
+        "known_for": "It is a well-known aromatic and medicinal  plant often referred to as the “star among medicinal species”.",
+        "description": "Matricaria chamomilla L.",
+        "scientific_name": "Matricaria chamomilla L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1140,8 +1662,14 @@
         "am": "ስቴቪያ"
       },
       "attributes": {
+        "es_code": "73",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Stevia rebaudiana Bertoni L."
+        "known_for": "It is being cultivated  in Japan, Taiwan, Philippines, Hawaii, Malaysia and overall South  America for food and pharmaceutical products. The property of the  species that called attention to the plant was the intense sweet tests of  the leaves and aqueous extracts.",
+        "description": "Stevia rebaudiana Bertoni L.",
+        "scientific_name": "Stevia rebaudiana Bertoni L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1153,8 +1681,14 @@
         "am": "ከርከዴ"
       },
       "attributes": {
+        "es_code": "74",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Hibiscus sabdariffa L."
+        "known_for": "Many parts of the plant are of value  with the leaves, seeds and calyces widely used as either food or drug.",
+        "description": "Hibiscus subdariffa L.",
+        "scientific_name": "Hibiscus sabdariffa L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1166,8 +1700,14 @@
         "am": "የናርዶስ ሳር"
       },
       "attributes": {
+        "es_code": "63",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Cymbopogon winterianus"
+        "known_for": "Spice",
+        "description": "Cymbopogon winteranius",
+        "scientific_name": "Cymbopogon winterianus",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1179,8 +1719,14 @@
         "am": "ሎሚ ሳር"
       },
       "attributes": {
+        "es_code": "66",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Cymbopogon citratus (DC) Stapf"
+        "known_for": "Can be used as carminative, insect repellant and widely  used as herbal tea. It has a remedial properties and is used to treat  bronchitis, sinusitis, cold, fever, malaria, hemorrhoids, toothache, baby  oil, massage oil, ointment for body, oil for rheumatism, oil for beauty  mask, herbal baths, sop and candle making industries and herbal  cooking‟s",
+        "description": "Cymbopogon citratus (DC) Stapf)",
+        "scientific_name": "Cymbopogon citratus (DC) Stapf",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1205,8 +1751,14 @@
         "am": "ናና"
       },
       "attributes": {
+        "es_code": "67",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Mentha spicata L."
+        "known_for": "Among mint species, spearmint (Mentha spicata L.) is considered industrial crop as it is a source of essential oils  enriched in certain monoterpenes like carvol, dihydrocarveole,  dihydrocarveylacetate, menthol, menthone, caryophyllene, terpineol  and cubebene which is widely used in food, flavor, cosmetic and  pharmaceutical industries.",
+        "description": "Mentha spicata L.",
+        "scientific_name": "Mentha spicata L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1231,8 +1783,14 @@
         "am": "ናና"
       },
       "attributes": {
+        "es_code": "68",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Mentha spicata 'Spanish pointed'"
+        "known_for": "A full-flavored mint use Spanish mint in tea,  soups, stirs fry, salads and more. It is used in teas, beverages, jellies,  syrups, ice creams, confections, chutneys.",
+        "description": "Mentha spicata 'Spanish Pointed'",
+        "scientific_name": "Mentha spicata 'Spanish pointed'",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1242,8 +1800,14 @@
       "sort_order": 101,
       "display_i18n": {},
       "attributes": {
+        "es_code": "70",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Pelargonium graveolens L. Herit"
+        "known_for": "The essential oil has wide-ranging uses in flavor and fragrance  industries, aromatherapy, cosmetic industries, food and pharmaceutical  industries.",
+        "description": "Pelargonium graveolens L. Herit",
+        "scientific_name": "Pelargonium graveolens L. Herit",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1255,8 +1819,14 @@
         "am": "ሎሚናት"
       },
       "attributes": {
+        "es_code": "72",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Aloysia triphylla L."
+        "known_for": "The leaves of lemon verbena are the most economical part of the plant  that can be used anywhere to add a lemony taste in salads, tea, milk, ice  creams and jellies.",
+        "description": "Aloysia triphylla L.",
+        "scientific_name": "Aloysia triphylla L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1266,8 +1836,14 @@
       "sort_order": 103,
       "display_i18n": {},
       "attributes": {
+        "es_code": "75",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Lavandula angustifolia L."
+        "known_for": "Lavender is a perennial, bushy shrub  growing 0,3 to 1,2 m high and the aromatic evergreen leaves are  completely opposite and up to 5 cm long. It produces essential oil and  the parts used for essential oil distillation are the flowers and leaves.",
+        "description": "Lavandula angustifolia L.",
+        "scientific_name": "Lavandula angustifolia L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1277,8 +1853,14 @@
       "sort_order": 104,
       "display_i18n": {},
       "attributes": {
+        "es_code": "76",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Origanum vulgare L."
+        "known_for": "The  use of oregano as medicinal plant is believed to be due to biological  properties of p-cymene and carvacrol. The fresh leaves and dried herb  of oregano as well as essential oil are used medicinally.",
+        "description": "Origanum vulgaris L.",
+        "scientific_name": "Origanum vulgare L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1288,8 +1870,14 @@
       "sort_order": 105,
       "display_i18n": {},
       "attributes": {
+        "es_code": "77",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Salvia officinalis L."
+        "known_for": "Essential oil of sage is applied in the treatment of a range of diseases  and has been shown to possess antimicrobial, viricidal, cytotoxic,  antimutagenic and antifungal activities.",
+        "description": "Salvia officinalis L.",
+        "scientific_name": "Salvia officinalis L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1338,8 +1926,14 @@
       "sort_order": 109,
       "display_i18n": {},
       "attributes": {
+        "es_code": "58",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Piper nigrum L."
+        "known_for": "Spice",
+        "description": "Piper nigrum L.",
+        "scientific_name": "Piper nigrum L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1351,8 +1945,14 @@
         "am": "ዝንጅብል"
       },
       "attributes": {
+        "es_code": "59",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Zingiber officinale Roscoe"
+        "known_for": "Spice",
+        "description": "Zingeber officinale Rosc",
+        "scientific_name": "Zingiber officinale Roscoe",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1364,8 +1964,14 @@
         "am": "እርድ"
       },
       "attributes": {
+        "es_code": "60",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Curcuma domestica"
+        "known_for": "Spice",
+        "description": "Curcuma domestica",
+        "scientific_name": "Curcuma domestica",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1375,8 +1981,14 @@
       "sort_order": 112,
       "display_i18n": {},
       "attributes": {
+        "es_code": "61",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Elettaria cardamomum"
+        "known_for": "Spice",
+        "description": "Elettaria cardamomum",
+        "scientific_name": "Elettaria cardamomum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1388,8 +2000,14 @@
         "am": "ቫኒላ"
       },
       "attributes": {
+        "es_code": "78",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Vanilla planifolia"
+        "known_for": "Popular flavoring substance called vanillin, which is mainly used in  flavoring of different food and beverages, and in cosmetics and  perfumery industry, condiments and oleoresin.",
+        "description": "Vanilla planifolia",
+        "scientific_name": "Vanilla planifolia",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1401,8 +2019,14 @@
         "am": "ድምብላል"
       },
       "attributes": {
+        "es_code": "57",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Coriandrum sativum L."
+        "known_for": "Spice",
+        "description": "Coriandrum sativum L.",
+        "scientific_name": "Coriandrum sativum L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1440,8 +2064,14 @@
         "am": "አብሽ"
       },
       "attributes": {
+        "es_code": "29",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Trigonella foenum-graecum"
+        "known_for": "Fenugreek is a plant in the family of Fabaceae. It is used both as an  herb (the leaves) and as a spice (the seed).",
+        "description": "Trigonella foenum-graecum",
+        "scientific_name": "Trigonella foenum-graecum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1451,8 +2081,14 @@
       "sort_order": 118,
       "display_i18n": {},
       "attributes": {
+        "es_code": "79",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Ocimum basilicum L."
+        "known_for": "Basil has been extensively utilized  in food as a flavoring agent, and in perfumery and medical industries",
+        "description": "Ocimum basilicum L.",
+        "scientific_name": "Ocimum basilicum L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1464,8 +2100,14 @@
         "am": "ኮረሪማ"
       },
       "attributes": {
+        "es_code": "124",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Aframomum corrorima (Braun) P.C.M. Jansen"
+        "known_for": "Spice",
+        "description": "Aframomum corrorima (Braun) P.C.M. Jansen",
+        "scientific_name": "Aframomum corrorima (Braun) P.C.M. Jansen",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -1477,8 +2119,14 @@
         "am": "ጽጌረዳ"
       },
       "attributes": {
+        "es_code": "125",
         "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
-        "scientific_name": "Rosa damascena Mill"
+        "known_for": "Perfume",
+        "description": "Rosa damascene Mill",
+        "scientific_name": "Rosa damascena Mill",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -1498,8 +2146,14 @@
       "sort_order": 122,
       "display_i18n": {},
       "attributes": {
+        "es_code": "97",
         "category": "CROPCAT_CEREAL",
-        "scientific_name": "Avena sativa L."
+        "known_for": "Forage",
+        "description": "Avena sativa",
+        "scientific_name": "Avena sativa L.",
+        "isolation_distance": 2,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -1509,8 +2163,14 @@
       "sort_order": 123,
       "display_i18n": {},
       "attributes": {
+        "es_code": "96",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Cajanus cajan (L.) Millsp."
+        "known_for": "Forage",
+        "description": "Cajanus cajan L.)",
+        "scientific_name": "Cajanus cajan (L.) Millsp.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1520,8 +2180,15 @@
       "sort_order": 124,
       "display_i18n": {},
       "attributes": {
+        "es_code": "102",
         "category": "CROPCAT_OTHER",
-        "scientific_name": "Medicago sativa L."
+        "known_for": "Forage",
+        "description": "Medicago sativa",
+        "scientific_name": "Medicago sativa L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "preferred_ecological_zone": "AEZ_WEYNA_DEGA",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -1531,8 +2198,442 @@
       "sort_order": 125,
       "display_i18n": {},
       "attributes": {
+        "es_code": "126",
         "category": "CROPCAT_OTHER",
-        "scientific_name": "Brachiaria brizantha"
+        "known_for": "Forage",
+        "description": "Brachiaria brizantha cv. Xaraes descriptors",
+        "scientific_name": "Brachiaria brizantha",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
+      }
+    },
+    {
+      "value_id": "wheat",
+      "value_code": "wheat",
+      "value_display": "Wheat",
+      "sort_order": 126,
+      "attributes": {
+        "category": "CROPCAT_CEREAL",
+        "certification_status": "CERTIFIED"
+      }
+    },
+    {
+      "value_id": "tea",
+      "value_code": "tea",
+      "value_display": "Tea",
+      "sort_order": 129,
+      "attributes": {
+        "category": "vegetables",
+        "certification_status": "CERTIFIED"
+      }
+    },
+    {
+      "value_id": "cumin",
+      "value_code": "cumin",
+      "value_display": "Cumin",
+      "sort_order": 130,
+      "attributes": {
+        "es_code": "65",
+        "category": "vegetables",
+        "known_for": "Spice",
+        "description": "Nigella sativa",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_MILLET",
+      "value_code": "CROP_MILLET",
+      "value_display": "Millet",
+      "sort_order": 1008,
+      "attributes": {
+        "es_code": "8",
+        "category": "CROPCAT_CEREAL",
+        "known_for": "Soil acidity tolerant",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_FOOD_OAT",
+      "value_code": "CROP_FOOD_OAT",
+      "value_display": "Food oat",
+      "sort_order": 1018,
+      "attributes": {
+        "es_code": "18",
+        "category": "CROPCAT_CEREAL",
+        "known_for": "Food",
+        "description": "Avena sativa",
+        "scientific_name": "Avena sativa",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_SUMMARSQUASH",
+      "value_code": "CROP_SUMMARSQUASH",
+      "value_display": "Summarsquash",
+      "sort_order": 1056,
+      "attributes": {
+        "es_code": "56",
+        "category": "CROPCAT_FRUIT_VEGETABLE",
+        "known_for": "Is a recent introduction and  cultivation to Ethiopia. Summer squash, members of the Cucurbitaceae  family and relatives of both the melon and the cucumber, come in  many different varieties. While each type varies in shape, color, size  and flavor, they all share some common characteristics. The entire  vegetable, including its flesh, seeds and skin, is edible.",
+        "description": "Cucurbita pepo",
+        "scientific_name": "Cucurbita pepo",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_TREE_LUCERNE",
+      "value_code": "CROP_TREE_LUCERNE",
+      "value_display": "Tree lucerne",
+      "sort_order": 1086,
+      "attributes": {
+        "es_code": "86",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Chamaecytius spp",
+        "scientific_name": "Chamaecytius spp",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_ELEPHANT_GRASS",
+      "value_code": "CROP_ELEPHANT_GRASS",
+      "value_display": "Elephant grass",
+      "sort_order": 1087,
+      "attributes": {
+        "es_code": "87",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Pennisetum purpureum",
+        "scientific_name": "Pennisetum purpureum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_RHODE",
+      "value_code": "CROP_RHODE",
+      "value_display": "Rhode",
+      "sort_order": 1088,
+      "attributes": {
+        "es_code": "88",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Chloris gayana",
+        "scientific_name": "Chloris gayana",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_PANICUM",
+      "value_code": "CROP_PANICUM",
+      "value_display": "Panicum",
+      "sort_order": 1089,
+      "attributes": {
+        "es_code": "89",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Panicum colloratum",
+        "scientific_name": "Panicum colloratum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_DOLICOS_LABLAB",
+      "value_code": "CROP_DOLICOS_LABLAB",
+      "value_display": "Dolicos lablab",
+      "sort_order": 1090,
+      "attributes": {
+        "es_code": "90",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Lablab purpureus",
+        "scientific_name": "Lablab purpureus",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_PHALARIES",
+      "value_code": "CROP_PHALARIES",
+      "value_display": "Phalaries",
+      "sort_order": 1091,
+      "attributes": {
+        "es_code": "91",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Phalaries aquatica",
+        "scientific_name": "Phalaries aquatica",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_TRIFOLIUM",
+      "value_code": "CROP_TRIFOLIUM",
+      "value_display": "Trifolium",
+      "sort_order": 1092,
+      "attributes": {
+        "es_code": "92",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Trifolium quartinianum",
+        "scientific_name": "Trifolium quartinianum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_VETCH",
+      "value_code": "CROP_VETCH",
+      "value_display": "Vetch",
+      "sort_order": 1093,
+      "attributes": {
+        "es_code": "93",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Vicia spp",
+        "scientific_name": "Vicia spp",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_COW_PEA_FORAGE",
+      "value_code": "CROP_COW_PEA_FORAGE",
+      "value_display": "Cow pea",
+      "sort_order": 1094,
+      "attributes": {
+        "es_code": "94",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Cowpea unguiculata",
+        "scientific_name": "Cowpea unguiculata",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_ANDROPOGON",
+      "value_code": "CROP_ANDROPOGON",
+      "value_display": "Andropogon",
+      "sort_order": 1095,
+      "attributes": {
+        "es_code": "95",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Andropogon gayanus",
+        "scientific_name": "Andropogon gayanus",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_SESBANIA",
+      "value_code": "CROP_SESBANIA",
+      "value_display": "Sesbania",
+      "sort_order": 1098,
+      "attributes": {
+        "es_code": "98",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Pasture",
+        "description": "Sesbania spp",
+        "scientific_name": "Sesbania spp",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_PENNISETUM_POLYSTACHION",
+      "value_code": "CROP_PENNISETUM_POLYSTACHION",
+      "value_display": "Pennisetum polystachion",
+      "sort_order": 1099,
+      "attributes": {
+        "es_code": "99",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Pasture",
+        "description": "0",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_PANICUM_MAXIMUM",
+      "value_code": "CROP_PANICUM_MAXIMUM",
+      "value_display": "Panicum maximum",
+      "sort_order": 1100,
+      "attributes": {
+        "es_code": "100",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "0",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_LUPIN",
+      "value_code": "CROP_LUPIN",
+      "value_display": "Lupin",
+      "sort_order": 1101,
+      "attributes": {
+        "es_code": "101",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "It is  an ancient traditional multipurpose crop being cultivated particularly in  the North-western part of Ethiopia. In Ethiopia lupin is believed to  have originated and introduced into Ethiopia from Egypt. It is also  believed that the Amharic local name of lupin in Ethiopia, Gibto, has  been derived from the Amharic name of Egypt, Gibtsi.",
+        "description": "Lupinus spp.",
+        "scientific_name": "Lupinus spp.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_PENNISETUM_SPHACELATUM",
+      "value_code": "CROP_PENNISETUM_SPHACELATUM",
+      "value_display": "Pennisetum sphacelatum",
+      "sort_order": 1103,
+      "attributes": {
+        "es_code": "103",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "0",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_PERENNIAL_GRASS",
+      "value_code": "CROP_PERENNIAL_GRASS",
+      "value_display": "Perennial grass",
+      "sort_order": 1104,
+      "attributes": {
+        "es_code": "104",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "0",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_DESHO_GRASS",
+      "value_code": "CROP_DESHO_GRASS",
+      "value_display": "Desho grass",
+      "sort_order": 1105,
+      "attributes": {
+        "es_code": "105",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Pennisetum glaucifolium",
+        "scientific_name": "Pennisetum glaucifolium",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_NAPIER_GRASS",
+      "value_code": "CROP_NAPIER_GRASS",
+      "value_display": "Napier grass",
+      "sort_order": 1106,
+      "attributes": {
+        "es_code": "106",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Pennisetum purpureum",
+        "scientific_name": "Pennisetum purpureum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_LOCAL_FORAGE_LEGUME",
+      "value_code": "CROP_LOCAL_FORAGE_LEGUME",
+      "value_display": "Local forage legume",
+      "sort_order": 1107,
+      "attributes": {
+        "es_code": "107",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Local",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_MULBERRY",
+      "value_code": "CROP_MULBERRY",
+      "value_display": "Mulberry",
+      "sort_order": 1108,
+      "attributes": {
+        "es_code": "108",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Morus indica",
+        "scientific_name": "Morus indica",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_SORGHUM_FORAGE",
+      "value_code": "CROP_SORGHUM_FORAGE",
+      "value_display": "Sorghum forage",
+      "sort_order": 1127,
+      "attributes": {
+        "es_code": "127",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Sorghum forage",
+        "scientific_name": "Sorghum forage",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
+      }
+    },
+    {
+      "value_id": "CROP_FORAGE_SOYABEAN",
+      "value_code": "CROP_FORAGE_SOYABEAN",
+      "value_display": "Forage Soyabean",
+      "sort_order": 1128,
+      "attributes": {
+        "es_code": "128",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Forage Soyabean",
+        "scientific_name": "Forage Soyabean",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     }
   ]

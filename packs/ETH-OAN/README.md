@@ -20,6 +20,20 @@ python3 build_eth_oan_pack.py --source <geo_level_values.json> --base ../../pack
 python3 validate_pack.py ../../packs/ETH-OAN
 ```
 
+A change to a code list or catalogue needs no geography source: edit
+`scripts/packs/eth_oan_additions/` and rebuild the lists only (the geography in this folder is kept):
+
+```bash
+python3 build_eth_oan_pack.py --lists-only --base ../../packs/ETH --out ../../packs/ETH-OAN
+python3 validate_pack.py ../../packs/ETH-OAN && python3 ../ci/check_pack_lists.py
+```
+
+What `eth_oan_additions/` holds: whole lists `ETH` does not have; `values/` (values added to an
+`ETH` list); `attributes/` (fields and their values on an `ETH` list, e.g. the Ethio-Seed / MoA
+fields); `displays/` (shown names); `recodes/` (`ETH` values given another code; every reference
+follows) and `removals/` (`ETH` values this pack does not offer), both unused: a Gen1 value that
+`ETH` already has keeps `ETH`'s code, and `sources/gen1_alignment/crosswalk.csv` pairs the two. This JSON is the only source: no SQL seeds reference data.
+
 `manifest.json` records the source file's SHA-256, so you can tell whether a rebuild used the
 same input.
 

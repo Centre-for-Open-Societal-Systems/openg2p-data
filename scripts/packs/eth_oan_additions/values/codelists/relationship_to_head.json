@@ -1,5 +1,5 @@
 {
-  "description": "The value that carries the head_of_household role, which the pack contract requires and the base list no longer has. The farmer registry marks the head with Is Head; Self is accepted only for that member.",
+  "description": "The value that carries the head_of_household role, which the pack contract requires and the base list no longer has. The farmer registry marks the head with Is Head; Self is accepted only for that member. Gen1's relationships map to the base list's values (Head: SELF, Wife/Husband - Head: SPOUSE, Son/Daughter: CHILD, Other: OTHER_RELATIVE); the registry accepts only those.",
   "values": [
     {
       "value_id": "SELF",
@@ -9,7 +9,10 @@
       "roles": [
         "head_of_household"
       ],
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "is_unique": true
+      }
     }
   ]
 }

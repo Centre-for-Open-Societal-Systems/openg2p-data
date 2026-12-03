@@ -45,6 +45,36 @@
       "value_display": "Water pump",
       "sort_order": 6,
       "display_i18n": {}
+    },
+    {
+      "value_id": "other",
+      "value_code": "other",
+      "value_display": "Other",
+      "sort_order": 7
+    },
+    {
+      "value_id": "harvester",
+      "value_code": "harvester",
+      "value_display": "Harvester",
+      "sort_order": 8
+    },
+    {
+      "value_id": "combiner",
+      "value_code": "combiner",
+      "value_display": "Combiner",
+      "sort_order": 9
+    },
+    {
+      "value_id": "maize_sheller",
+      "value_code": "maize_sheller",
+      "value_display": "Maize sheller",
+      "sort_order": 10
+    },
+    {
+      "value_id": "rice_polisher",
+      "value_code": "rice_polisher",
+      "value_display": "Rice polisher",
+      "sort_order": 11
     }
   ]
 }

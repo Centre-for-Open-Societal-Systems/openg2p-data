@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "value_id": "family_gift",
+      "value_code": "family_gift",
+      "value_display": "Family gift",
+      "sort_order": 4
+    }
+  ]
+}

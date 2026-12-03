@@ -31,6 +31,12 @@
       "value_display": "Other",
       "sort_order": 4,
       "display_i18n": {}
+    },
+    {
+      "value_id": "shop",
+      "value_code": "shop",
+      "value_display": "own small shop",
+      "sort_order": 5
     }
   ]
 }

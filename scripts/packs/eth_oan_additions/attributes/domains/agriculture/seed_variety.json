@@ -1,0 +1,179 @@
+{
+  "attribute_schema": {
+    "type": "object",
+    "required": [
+      "crop"
+    ],
+    "properties": {
+      "crop": {
+        "type": "string",
+        "title": "Crop",
+        "x-list-ref": "CROP_COMMODITY"
+      },
+      "source": {
+        "type": "string",
+        "title": "Origin / Source"
+      },
+      "category": {
+        "type": "string",
+        "title": "Crop Category"
+      },
+      "details_url": {
+        "type": "string",
+        "title": "Details URL"
+      },
+      "release_date": {
+        "type": "string",
+        "title": "Release Date"
+      },
+      "release_year": {
+        "type": "integer",
+        "title": "Release year",
+        "maximum": 2100,
+        "minimum": 1950
+      },
+      "breeding_code": {
+        "type": "string",
+        "title": "Breeding code",
+        "description": "Line or pedigree designation given with the release, e.g. DZ-Cr-387 (RIL-355)"
+      },
+      "official_name": {
+        "type": "string",
+        "title": "Official name",
+        "description": "Name under which the variety was released"
+      },
+      "research_centre": {
+        "type": "string",
+        "title": "Research centre",
+        "description": "Centre or company that released the variety"
+      },
+      "certification_status": {
+        "enum": [
+          "CERTIFIED",
+          "UNCERTIFIED",
+          "PROVISIONAL"
+        ],
+        "type": "string",
+        "title": "Certification Status",
+        "default": "UNCERTIFIED"
+      },
+      "num_field_inspections": {
+        "type": "integer",
+        "title": "Field Inspections Required",
+        "minimum": 0
+      },
+      "isolation_distance_meters": {
+        "type": "integer",
+        "title": "Isolation Distance (m)",
+        "minimum": 0
+      },
+      "preferred_ecological_zone": {
+        "type": "string",
+        "title": "Preferred Ecological Zone",
+        "x-list-ref": "AGRO_ECOLOGICAL_ZONE"
+      }
+    },
+    "additionalProperties": false
+  },
+  "values": {
+    "VAR_TEFF_QUNCHO": {
+      "crop": "CROP_TEFF",
+      "release_year": 2006,
+      "breeding_code": "DZ-Cr-387 (RIL-355)",
+      "official_name": "Quncho",
+      "research_centre": "Debre Zeit Agricultural Research Center",
+      "certification_status": "CERTIFIED",
+      "num_field_inspections": 2,
+      "isolation_distance_meters": 5
+    },
+    "VAR_TEFF_BOSET": {
+      "crop": "CROP_TEFF",
+      "source": "Domestic",
+      "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/524/",
+      "release_date": "2012-05-01",
+      "release_year": 2012,
+      "breeding_code": "DZ-Cr-409 (RIL-50D)",
+      "official_name": "Boset",
+      "research_centre": "Debre Zeit Agricultural Research Center",
+      "certification_status": "CERTIFIED",
+      "num_field_inspections": 2,
+      "isolation_distance_meters": 5
+    },
+    "VAR_WHEAT_KAKABA": {
+      "crop": "CROP_BREAD_WHEAT",
+      "source": "Domestic",
+      "category": "Cereal Crops",
+      "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/478/",
+      "release_date": "2010-01-01",
+      "release_year": 2010,
+      "research_centre": "KARC/EIAR",
+      "certification_status": "CERTIFIED",
+      "num_field_inspections": 5,
+      "isolation_distance_meters": 3,
+      "preferred_ecological_zone": "AEZ_WEYNA_DEGA"
+    },
+    "VAR_WHEAT_DANDAA": {
+      "crop": "CROP_BREAD_WHEAT",
+      "source": "Domestic",
+      "category": "Cereal Crops",
+      "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/479/",
+      "release_date": "2010-01-01",
+      "release_year": 2010,
+      "breeding_code": "Danphe #1",
+      "official_name": "Danda'a",
+      "research_centre": "Kulumsa Agricultural Research Center",
+      "certification_status": "CERTIFIED",
+      "num_field_inspections": 5,
+      "isolation_distance_meters": 3,
+      "preferred_ecological_zone": "AEZ_WEYNA_DEGA"
+    },
+    "VAR_MAIZE_BH661": {
+      "crop": "CROP_MAIZE",
+      "source": "Domestic",
+      "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/580/",
+      "release_date": "2011-01-01",
+      "release_year": 2011,
+      "official_name": "BH661",
+      "research_centre": "Bako National Maize Research Center",
+      "certification_status": "CERTIFIED",
+      "num_field_inspections": 2,
+      "isolation_distance_meters": 300,
+      "preferred_ecological_zone": "AEZ_WEYNA_DEGA"
+    },
+    "VAR_MAIZE_BH546": {
+      "crop": "CROP_MAIZE",
+      "source": "Domestic",
+      "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/321/",
+      "release_date": "2013-01-01",
+      "release_year": 2013,
+      "breeding_code": "CML395 x CML202 x BKL1",
+      "official_name": "BH546",
+      "research_centre": "Bako National Maize Research Center",
+      "certification_status": "CERTIFIED",
+      "num_field_inspections": 2,
+      "isolation_distance_meters": 300,
+      "preferred_ecological_zone": "AEZ_WEYNA_DEGA"
+    },
+    "VAR_BARLEY_HB1307": {
+      "crop": "CROP_BARLEY",
+      "release_year": 2006,
+      "breeding_code": "EH-1700/F71.B1.63",
+      "official_name": "HB-1307",
+      "research_centre": "Holetta Agricultural Research Center",
+      "certification_status": "CERTIFIED"
+    },
+    "VAR_SORGHUM_MELKAM": {
+      "crop": "CROP_SORGHUM",
+      "source": "Domestic",
+      "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/781/",
+      "release_date": "2009-01-01",
+      "release_year": 2009,
+      "breeding_code": "WSV387",
+      "official_name": "Melkam",
+      "research_centre": "Melkassa Agricultural Research Center",
+      "certification_status": "CERTIFIED",
+      "num_field_inspections": 4,
+      "isolation_distance_meters": 200
+    }
+  }
+}

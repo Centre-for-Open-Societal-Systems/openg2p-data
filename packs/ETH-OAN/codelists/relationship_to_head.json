@@ -12,7 +12,10 @@
       "roles": [
         "head_of_household"
       ],
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "is_unique": true
+      }
     },
     {
       "value_id": "SPOUSE",
@@ -56,5 +59,16 @@
       "sort_order": 7,
       "display_i18n": {}
     }
-  ]
+  ],
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "is_unique": {
+        "type": "boolean",
+        "title": "Is unique",
+        "description": "From Gen1"
+      }
+    },
+    "additionalProperties": false
+  }
 }

@@ -24,6 +24,12 @@
       "value_display": "Sharecropper",
       "sort_order": 3,
       "display_i18n": {}
+    },
+    {
+      "value_id": "family_gift",
+      "value_code": "family_gift",
+      "value_display": "Family gift",
+      "sort_order": 4
     }
   ]
 }

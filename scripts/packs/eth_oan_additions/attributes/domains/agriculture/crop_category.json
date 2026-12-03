@@ -1,0 +1,35 @@
+{
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "description": {
+        "type": "string",
+        "title": "Description"
+      }
+    },
+    "additionalProperties": false
+  },
+  "values": {
+    "CROPCAT_CEREAL": {
+      "description": "Cereal Crops"
+    },
+    "CROPCAT_FOOD_LEGUME": {
+      "description": "Pulse Crops"
+    },
+    "CROPCAT_OILSEED": {
+      "description": "Oil Crops"
+    },
+    "CROPCAT_FRUIT_VEGETABLE": {
+      "description": "Fruit, Vegetable, Root & Tuber Crops (MOA Category IDs 5-6)"
+    },
+    "CROPCAT_ROOT_TUBER": {
+      "description": "Tubers, Roots & Vegetable Crops (MOA Crop Category ID 5)"
+    },
+    "CROPCAT_STIMULANT": {},
+    "CROPCAT_INDUSTRIAL": {},
+    "CROPCAT_SPICE_MEDICINAL_AROMATIC": {},
+    "CROPCAT_OTHER": {
+      "description": "Other Crops (MOA Crop Category ID 10)"
+    }
+  }
+}

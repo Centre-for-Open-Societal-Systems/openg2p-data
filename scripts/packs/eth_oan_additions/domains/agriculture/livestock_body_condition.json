@@ -4,6 +4,31 @@
   "attribute_display": "Livestock body condition",
   "description": "OpenAgriNet farmer registry list, carried over from the previous farmer registry release.",
   "is_hierarchical": false,
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "bcs_score": {
+        "type": "integer",
+        "title": "BCS Score"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description"
+      },
+      "etlits_label": {
+        "type": "string",
+        "title": "ET-LITS Label"
+      },
+      "fatness_label": {
+        "type": "string",
+        "title": "Fatness Label"
+      },
+      "condition_label": {
+        "type": "string",
+        "title": "Condition Label"
+      }
+    }
+  },
   "values": [
     {
       "value_id": "LBCOND_POOR",

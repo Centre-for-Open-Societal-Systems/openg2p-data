@@ -31,6 +31,36 @@
       "value_display": "Exception",
       "sort_order": 4,
       "display_i18n": {}
+    },
+    {
+      "value_id": "valid",
+      "value_code": "valid",
+      "value_display": "Valid",
+      "sort_order": 5
+    },
+    {
+      "value_id": "invalid",
+      "value_code": "invalid",
+      "value_display": "Invalid",
+      "sort_order": 6
+    },
+    {
+      "value_id": "updated_validated",
+      "value_code": "updated_validated",
+      "value_display": "Updated and Validated",
+      "sort_order": 7
+    },
+    {
+      "value_id": "validated",
+      "value_code": "validated",
+      "value_display": "Validated",
+      "sort_order": 8
+    },
+    {
+      "value_id": "needs_follow_up",
+      "value_code": "needs_follow_up",
+      "value_display": "Needs Follow-up",
+      "sort_order": 9
     }
   ]
 }

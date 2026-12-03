@@ -207,6 +207,66 @@
       "value_display": "Other",
       "sort_order": 29,
       "display_i18n": {}
+    },
+    {
+      "value_id": "bovine_pasteurellosis",
+      "value_code": "bovine_pasteurellosis",
+      "value_display": "Bovine Pasteurellosis",
+      "sort_order": 30
+    },
+    {
+      "value_id": "heart_water",
+      "value_code": "heart_water",
+      "value_display": "Heart Water",
+      "sort_order": 31
+    },
+    {
+      "value_id": "orf",
+      "value_code": "orf",
+      "value_display": "Orf",
+      "sort_order": 32
+    },
+    {
+      "value_id": "ovine_pasteurellosis",
+      "value_code": "ovine_pasteurellosis",
+      "value_display": "Ovine Pasteurellosis",
+      "sort_order": 33
+    },
+    {
+      "value_id": "fasciolosis",
+      "value_code": "fasciolosis",
+      "value_display": "Fasciolosis",
+      "sort_order": 34
+    },
+    {
+      "value_id": "camel_mange",
+      "value_code": "camel_mange",
+      "value_display": "Camel mange (Scabiei)",
+      "sort_order": 35
+    },
+    {
+      "value_id": "strangles",
+      "value_code": "strangles",
+      "value_display": "Strangles",
+      "sort_order": 36
+    },
+    {
+      "value_id": "epizootic_lymphangitis",
+      "value_code": "epizootic_lymphangitis",
+      "value_display": "Epizootic lymphangitis",
+      "sort_order": 37
+    },
+    {
+      "value_id": "colic",
+      "value_code": "colic",
+      "value_display": "Colic",
+      "sort_order": 38
+    },
+    {
+      "value_id": "glanders",
+      "value_code": "glanders",
+      "value_display": "Glanders",
+      "sort_order": 39
     }
   ]
 }
