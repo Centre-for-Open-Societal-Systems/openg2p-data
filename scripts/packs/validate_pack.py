@@ -597,7 +597,7 @@ LAST_REGISTRATION = datetime.date(2026, 10, 1)
 # Ethiopia, with a margin: a point outside it is a swapped latitude and longitude.
 ETHIOPIA_BOUNDS = (3.0, 15.5, 32.5, 48.5)  # lat min, lat max, lon min, lon max
 
-FARMER_ID = re.compile(r"FR-[0-9]{12}")
+FARMER_ID = re.compile(r"FR-(?:[0-9]{10}|[0-9]{12})(?![0-9])")
 MOBILE = re.compile(r"^0[79][0-9]{8}$")
 # letters, spaces and apostrophes: what the registries accept as a person's name
 PERSON_NAME = re.compile(r"^[A-Za-z]+(?:[ '][A-Za-z]+)*$")
@@ -755,7 +755,7 @@ def check_no_farmer_ids(pack_dir, r):
         if not os.path.exists(path):
             continue
         if FARMER_ID.search(json.dumps(read_json(path))):
-            r.error(f"{name} holds a Farmer ID (FR- and twelve digits); the Farmer Registry generates them")
+            r.error(f"{name} holds a Farmer ID; the Farmer Registry generates them")
         for rec in read_json(path):
             if isinstance(rec, dict) and "farmer_id" in rec:
                 r.error(f"{name}: {rec.get('individual_id')} has a farmer_id; the Farmer Registry generates them")

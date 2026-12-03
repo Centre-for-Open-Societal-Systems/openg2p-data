@@ -128,8 +128,8 @@ stores (`FAYDA`, `PRIMARY`, `LOAN`, ...), so an existing record needs no rewrite
 
 ## Farmer IDs are generated, never written in the pack
 
-The pack holds no Farmer ID. The Farmer Registry generates every Farmer ID (`FR-` and twelve
-digits) when a sample farmer is registered through its intake path, so the Farmer IDs differ
+The pack holds no Farmer ID. The Farmer Registry generates a new ID (`FR-` followed by ten
+ASCII digits) when a sample farmer is registered through its intake path, so the Farmer IDs differ
 from one deployment to the next. A sample person is the individual (`ETH-IND-00NN`), and the
 downstream samples (`crop_sown.json`, `livestock.json`) reference the individual only. The Crop
 Sown and Livestock loaders resolve the individual to its Fayda number, find the Farmer
