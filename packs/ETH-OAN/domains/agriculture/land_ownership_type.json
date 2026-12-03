@@ -5,15 +5,15 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "OWNER",
-      "value_code": "OWNER",
+      "value_id": "owner",
+      "value_code": "owner",
       "value_display": "Owner",
       "sort_order": 1,
       "display_i18n": {}
     },
     {
-      "value_id": "TENANT",
-      "value_code": "TENANT",
+      "value_id": "tenant",
+      "value_code": "tenant",
       "value_display": "Tenant",
       "sort_order": 2,
       "display_i18n": {}
@@ -30,6 +30,18 @@
       "value_code": "family_gift",
       "value_display": "Family gift",
       "sort_order": 4
+    },
+    {
+      "value_id": "crop_share",
+      "value_code": "crop_share",
+      "value_display": "Crop Sharing",
+      "sort_order": 5
+    },
+    {
+      "value_id": "hybrid",
+      "value_code": "hybrid",
+      "value_display": "Hybrid",
+      "sort_order": 6
     }
   ]
 }

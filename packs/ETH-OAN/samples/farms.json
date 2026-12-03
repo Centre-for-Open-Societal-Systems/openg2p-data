@@ -6,22 +6,22 @@
       "first_name_local": "ብርሃኑ",
       "middle_name_local": "አበበ",
       "last_name_local": "አሰፋ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": true,
       "is_farmer": true,
       "farming_type": "MIXED",
       "income_sources": [
-        "SOI_CROP_PRODUCTION",
-        "SOI_LIVESTOCK_PRODUCTION"
+        "crop",
+        "livestock"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "lands": [
       {
         "land_ref": "L1",
-        "land_ownership_type": "OWNER",
+        "land_ownership_type": "owner",
         "land_size": 0.5,
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
@@ -32,7 +32,7 @@
       },
       {
         "land_ref": "L2",
-        "land_ownership_type": "TENANT",
+        "land_ownership_type": "tenant",
         "land_size": 1.25,
         "unit": "HECTARE",
         "soil_fertility": "SF_MEDIUM",
@@ -45,23 +45,23 @@
     "crops": [
       {
         "land_ref": "L1",
-        "commodity": "CROP_TEFF",
+        "commodity": "teff",
         "season": "SEASON_MEHER",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-10",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       },
       {
         "land_ref": "L2",
-        "commodity": "CROP_SORGHUM",
+        "commodity": "sorghum",
         "season": "SEASON_MEHER",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-11",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       }
@@ -69,7 +69,7 @@
     "livestock": [
       {
         "land_ref": "L2",
-        "livestock_type": "LSTK_CATTLE",
+        "livestock_type": "cattle",
         "breed": "BREED_LOCAL",
         "head_count": 4,
         "livestock_system": "MIXED",
@@ -77,7 +77,7 @@
         "body_condition": "GOOD",
         "is_diseased": false,
         "water_sources": [
-          "WS_SURFACE_WATER"
+          "surface_water"
         ]
       }
     ],
@@ -91,13 +91,13 @@
         "access_to_machinery": true,
         "access_to_finance": true,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "machinery_types": [
           "MACH_THRESHER"
         ],
         "finance_access_types": [
-          "SAVING"
+          "saving"
         ],
         "amount_fertilizer_utilized": 50
       },
@@ -110,13 +110,13 @@
         "access_to_machinery": true,
         "access_to_finance": true,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "machinery_types": [
           "MACH_THRESHER"
         ],
         "finance_access_types": [
-          "SAVING"
+          "saving"
         ]
       }
     ],
@@ -126,8 +126,8 @@
       "is_cooperative_union_member": true,
       "cooperative_union_name": "Raya Farmers Cooperative Union",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "LEAD",
-      "primary_commodity": "CROP_TEFF"
+      "farmer_cluster_role": "lead",
+      "primary_commodity": "teff"
     }
   },
   {
@@ -137,21 +137,21 @@
       "first_name_local": "የሺ",
       "middle_name_local": "ከበደ",
       "last_name_local": "ሰለሞን",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": true,
       "farming_type": "CROP",
       "income_sources": [
-        "SOI_CROP_PRODUCTION"
+        "crop"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "lands": [
       {
         "land_ref": "L1",
-        "land_ownership_type": "TENANT",
+        "land_ownership_type": "tenant",
         "land_size": 2.25,
         "unit": "HECTARE",
         "soil_fertility": "SF_MEDIUM",
@@ -164,12 +164,12 @@
     "crops": [
       {
         "land_ref": "L1",
-        "commodity": "CROP_SORGHUM",
+        "commodity": "sorghum",
         "season": "SEASON_MEHER",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-11",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       }
@@ -177,7 +177,7 @@
     "livestock": [
       {
         "land_ref": "L1",
-        "livestock_type": "LSTK_GOAT",
+        "livestock_type": "goat",
         "breed": "BREED_LOCAL",
         "head_count": 9,
         "livestock_system": "MIXED",
@@ -185,7 +185,7 @@
         "body_condition": "GOOD",
         "is_diseased": false,
         "water_sources": [
-          "WS_SURFACE_WATER"
+          "surface_water"
         ]
       }
     ],
@@ -199,7 +199,7 @@
         "access_to_machinery": false,
         "access_to_finance": false,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "amount_fertilizer_utilized": 55
       }
@@ -210,8 +210,8 @@
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
-      "primary_commodity": "CROP_SORGHUM"
+      "farmer_cluster_role": "member",
+      "primary_commodity": "sorghum"
     }
   },
   {
@@ -221,16 +221,16 @@
       "first_name_local": "ብርሃኑ",
       "middle_name_local": "ብርሃኑ",
       "last_name_local": "አበበ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": false,
       "income_sources": [
-        "SOI_CROP_PRODUCTION",
-        "SOI_LIVESTOCK_PRODUCTION"
+        "crop",
+        "livestock"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "membership": {
       "is_primary_cooperative_member": true,
@@ -238,8 +238,8 @@
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
-      "primary_commodity": "CROP_TEFF"
+      "farmer_cluster_role": "member",
+      "primary_commodity": "teff"
     }
   },
   {
@@ -249,15 +249,15 @@
       "first_name_local": "ሙሉጌታ",
       "middle_name_local": "ብርሃኑ",
       "last_name_local": "አበበ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": true,
       "is_farmer": false,
       "income_sources": [
         "SOI_GOVERNMENT_NGO_SUPPORT"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "membership": {
       "is_primary_cooperative_member": false,
@@ -265,7 +265,7 @@
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": false,
-      "primary_commodity": "CROP_MAIZE"
+      "primary_commodity": "maize"
     }
   },
   {
@@ -275,16 +275,16 @@
       "first_name_local": "አስቴር",
       "middle_name_local": "ብርሃኑ",
       "last_name_local": "አበበ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": false,
       "income_sources": [
-        "SOI_CROP_PRODUCTION",
-        "SOI_LIVESTOCK_PRODUCTION"
+        "crop",
+        "livestock"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "membership": {
       "is_primary_cooperative_member": true,
@@ -292,7 +292,7 @@
       "is_cooperative_union_member": true,
       "cooperative_union_name": "Raya Farmers Cooperative Union",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
+      "farmer_cluster_role": "member",
       "primary_commodity": "CROP_BARLEY"
     }
   },
@@ -303,16 +303,16 @@
       "first_name_local": "ታደሰ",
       "middle_name_local": "ብርሃኑ",
       "last_name_local": "አሰፋ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": true,
       "farming_type": "LIVESTOCK",
       "income_sources": [
-        "SOI_CROP_PRODUCTION"
+        "crop"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "lands": [
       {
@@ -328,7 +328,7 @@
       },
       {
         "land_ref": "L2",
-        "land_ownership_type": "OWNER",
+        "land_ownership_type": "owner",
         "land_size": 2.5,
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
@@ -341,18 +341,18 @@
     "crops": [
       {
         "land_ref": "L1",
-        "commodity": "CROP_SESAME",
+        "commodity": "sesame",
         "season": "SEASON_MEHER",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-15",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       },
       {
         "land_ref": "L2",
-        "commodity": "CROP_MAIZE",
+        "commodity": "maize",
         "season": "SEASON_IRRIGATION",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-16",
@@ -365,7 +365,7 @@
     "livestock": [
       {
         "land_ref": "L2",
-        "livestock_type": "LSTK_CATTLE",
+        "livestock_type": "cattle",
         "breed": "BREED_LOCAL",
         "head_count": 4,
         "livestock_system": "MIXED",
@@ -373,7 +373,7 @@
         "body_condition": "GOOD",
         "is_diseased": false,
         "water_sources": [
-          "WS_SURFACE_WATER"
+          "surface_water"
         ]
       }
     ],
@@ -387,7 +387,7 @@
         "access_to_machinery": true,
         "access_to_finance": false,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "machinery_types": [
           "MACH_THRESHER"
@@ -403,7 +403,7 @@
         "access_to_machinery": true,
         "access_to_finance": false,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "machinery_types": [
           "MACH_THRESHER"
@@ -416,8 +416,8 @@
       "is_cooperative_union_member": true,
       "cooperative_union_name": "Raya Farmers Cooperative Union",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
-      "primary_commodity": "CROP_SESAME"
+      "farmer_cluster_role": "member",
+      "primary_commodity": "sesame"
     }
   },
   {
@@ -427,22 +427,22 @@
       "first_name_local": "አስቴር",
       "middle_name_local": "ዳዊት",
       "last_name_local": "አሰፋ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": true,
       "is_farmer": true,
       "farming_type": "MIXED",
       "income_sources": [
-        "SOI_CROP_PRODUCTION",
-        "SOI_LIVESTOCK_PRODUCTION"
+        "crop",
+        "livestock"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "lands": [
       {
         "land_ref": "L1",
-        "land_ownership_type": "OWNER",
+        "land_ownership_type": "owner",
         "land_size": 1.0,
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
@@ -455,7 +455,7 @@
     "crops": [
       {
         "land_ref": "L1",
-        "commodity": "CROP_MAIZE",
+        "commodity": "maize",
         "season": "SEASON_IRRIGATION",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-16",
@@ -468,7 +468,7 @@
     "livestock": [
       {
         "land_ref": "L1",
-        "livestock_type": "LSTK_GOAT",
+        "livestock_type": "goat",
         "breed": "BREED_LOCAL",
         "head_count": 9,
         "livestock_system": "MIXED",
@@ -476,7 +476,7 @@
         "body_condition": "GOOD",
         "is_diseased": false,
         "water_sources": [
-          "WS_SURFACE_WATER"
+          "surface_water"
         ]
       }
     ],
@@ -490,10 +490,10 @@
         "access_to_machinery": false,
         "access_to_finance": true,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "finance_access_types": [
-          "SAVING"
+          "saving"
         ],
         "amount_fertilizer_utilized": 80
       }
@@ -504,8 +504,8 @@
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
-      "primary_commodity": "CROP_MAIZE"
+      "farmer_cluster_role": "member",
+      "primary_commodity": "maize"
     }
   },
   {
@@ -515,15 +515,15 @@
       "first_name_local": "ሰለሞን",
       "middle_name_local": "ታደሰ",
       "last_name_local": "ብርሃኑ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": false,
       "income_sources": [
-        "SOI_CROP_PRODUCTION"
+        "crop"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "membership": {
       "is_primary_cooperative_member": true,
@@ -531,8 +531,8 @@
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "LEAD",
-      "primary_commodity": "CROP_SORGHUM"
+      "farmer_cluster_role": "lead",
+      "primary_commodity": "sorghum"
     }
   },
   {
@@ -542,17 +542,17 @@
       "first_name_local": "አበበ",
       "middle_name_local": "ብርሃኑ",
       "last_name_local": "መኮንን",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": true,
       "farming_type": "LIVESTOCK",
       "income_sources": [
-        "SOI_CROP_PRODUCTION",
-        "SOI_LIVESTOCK_PRODUCTION"
+        "crop",
+        "livestock"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "lands": [
       {
@@ -568,7 +568,7 @@
       },
       {
         "land_ref": "L2",
-        "land_ownership_type": "OWNER",
+        "land_ownership_type": "owner",
         "land_size": 2.75,
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
@@ -581,12 +581,12 @@
     "crops": [
       {
         "land_ref": "L1",
-        "commodity": "CROP_SORGHUM",
+        "commodity": "sorghum",
         "season": "SEASON_MEHER",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-18",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       },
@@ -597,7 +597,7 @@
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-19",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       }
@@ -605,7 +605,7 @@
     "livestock": [
       {
         "land_ref": "L2",
-        "livestock_type": "LSTK_CHICKEN",
+        "livestock_type": "chicken",
         "breed": "BREED_LOCAL",
         "head_count": 15,
         "livestock_system": "MIXED",
@@ -613,7 +613,7 @@
         "body_condition": "GOOD",
         "is_diseased": false,
         "water_sources": [
-          "WS_SURFACE_WATER"
+          "surface_water"
         ]
       }
     ],
@@ -627,7 +627,7 @@
         "access_to_machinery": false,
         "access_to_finance": false,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "amount_fertilizer_utilized": 90
       },
@@ -640,7 +640,7 @@
         "access_to_machinery": false,
         "access_to_finance": false,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ]
       }
     ],
@@ -650,8 +650,8 @@
       "is_cooperative_union_member": true,
       "cooperative_union_name": "Raya Farmers Cooperative Union",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
-      "primary_commodity": "CROP_SORGHUM"
+      "farmer_cluster_role": "member",
+      "primary_commodity": "sorghum"
     }
   },
   {
@@ -661,21 +661,21 @@
       "first_name_local": "ቤተልሔም",
       "middle_name_local": "ዳዊት",
       "last_name_local": "ብርሃኑ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": true,
       "is_farmer": true,
       "farming_type": "MIXED",
       "income_sources": [
-        "SOI_CROP_PRODUCTION"
+        "crop"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "lands": [
       {
         "land_ref": "L1",
-        "land_ownership_type": "OWNER",
+        "land_ownership_type": "owner",
         "land_size": 1.25,
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
@@ -693,7 +693,7 @@
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-19",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       }
@@ -701,7 +701,7 @@
     "livestock": [
       {
         "land_ref": "L1",
-        "livestock_type": "LSTK_DONKEY",
+        "livestock_type": "donkey",
         "breed": "BREED_LOCAL",
         "head_count": 2,
         "livestock_system": "MIXED",
@@ -709,7 +709,7 @@
         "body_condition": "GOOD",
         "is_diseased": false,
         "water_sources": [
-          "WS_SURFACE_WATER"
+          "surface_water"
         ]
       }
     ],
@@ -723,10 +723,10 @@
         "access_to_machinery": false,
         "access_to_finance": true,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "finance_access_types": [
-          "SAVING"
+          "saving"
         ],
         "amount_fertilizer_utilized": 95
       }
@@ -737,7 +737,7 @@
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
+      "farmer_cluster_role": "member",
       "primary_commodity": "CROP_BARLEY"
     }
   },
@@ -748,16 +748,16 @@
       "first_name_local": "መኮንን",
       "middle_name_local": "አበበ",
       "last_name_local": "ብርሃኑ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": false,
       "income_sources": [
-        "SOI_CROP_PRODUCTION",
-        "SOI_LIVESTOCK_PRODUCTION"
+        "crop",
+        "livestock"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "membership": {
       "is_primary_cooperative_member": false,
@@ -765,7 +765,7 @@
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": false,
-      "primary_commodity": "CROP_TEFF"
+      "primary_commodity": "teff"
     }
   },
   {
@@ -775,16 +775,16 @@
       "first_name_local": "አሰፋ",
       "middle_name_local": "አበበ",
       "last_name_local": "ብርሃኑ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": false,
       "income_sources": [
-        "SOI_CROP_PRODUCTION",
-        "SOI_LIVESTOCK_PRODUCTION"
+        "crop",
+        "livestock"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "membership": {
       "is_primary_cooperative_member": true,
@@ -792,8 +792,8 @@
       "is_cooperative_union_member": true,
       "cooperative_union_name": "Raya Farmers Cooperative Union",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
-      "primary_commodity": "CROP_SESAME"
+      "farmer_cluster_role": "member",
+      "primary_commodity": "sesame"
     }
   },
   {
@@ -803,15 +803,15 @@
       "first_name_local": "መሰረት",
       "middle_name_local": "አበበ",
       "last_name_local": "ብርሃኑ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": true,
       "is_farmer": false,
       "income_sources": [
         "SOI_GOVERNMENT_NGO_SUPPORT"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "membership": {
       "is_primary_cooperative_member": false,
@@ -829,21 +829,21 @@
       "first_name_local": "ትግስት",
       "middle_name_local": "መኮንን",
       "last_name_local": "ብርሃኑ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": true,
       "farming_type": "CROP",
       "income_sources": [
-        "SOI_CROP_PRODUCTION"
+        "crop"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "lands": [
       {
         "land_ref": "L1",
-        "land_ownership_type": "TENANT",
+        "land_ownership_type": "tenant",
         "land_size": 0.75,
         "unit": "HECTARE",
         "soil_fertility": "SF_MEDIUM",
@@ -867,7 +867,7 @@
     "crops": [
       {
         "land_ref": "L1",
-        "commodity": "CROP_MAIZE",
+        "commodity": "maize",
         "season": "SEASON_IRRIGATION",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-13",
@@ -878,12 +878,12 @@
       },
       {
         "land_ref": "L2",
-        "commodity": "CROP_TEFF",
+        "commodity": "teff",
         "season": "SEASON_MEHER",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-14",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       }
@@ -891,7 +891,7 @@
     "livestock": [
       {
         "land_ref": "L2",
-        "livestock_type": "LSTK_CHICKEN",
+        "livestock_type": "chicken",
         "breed": "BREED_LOCAL",
         "head_count": 15,
         "livestock_system": "MIXED",
@@ -899,7 +899,7 @@
         "body_condition": "GOOD",
         "is_diseased": false,
         "water_sources": [
-          "WS_SURFACE_WATER"
+          "surface_water"
         ]
       }
     ],
@@ -913,7 +913,7 @@
         "access_to_machinery": false,
         "access_to_finance": false,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "amount_fertilizer_utilized": 115
       },
@@ -926,7 +926,7 @@
         "access_to_machinery": false,
         "access_to_finance": false,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ]
       }
     ],
@@ -936,8 +936,8 @@
       "is_cooperative_union_member": true,
       "cooperative_union_name": "Raya Farmers Cooperative Union",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
-      "primary_commodity": "CROP_MAIZE"
+      "farmer_cluster_role": "member",
+      "primary_commodity": "maize"
     }
   },
   {
@@ -947,15 +947,15 @@
       "first_name_local": "ራሄል",
       "middle_name_local": "ትግስት",
       "last_name_local": "መኮንን",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": false,
       "income_sources": [
-        "SOI_CROP_PRODUCTION"
+        "crop"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "membership": {
       "is_primary_cooperative_member": true,
@@ -963,8 +963,8 @@
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
-      "primary_commodity": "CROP_MAIZE"
+      "farmer_cluster_role": "member",
+      "primary_commodity": "maize"
     }
   },
   {
@@ -974,21 +974,21 @@
       "first_name_local": "አስቴር",
       "middle_name_local": "ሙሉጌታ",
       "last_name_local": "ከበደ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": true,
       "is_farmer": true,
       "farming_type": "MIXED",
       "income_sources": [
-        "SOI_CROP_PRODUCTION"
+        "crop"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "lands": [
       {
         "land_ref": "L1",
-        "land_ownership_type": "OWNER",
+        "land_ownership_type": "owner",
         "land_size": 1.75,
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
@@ -999,7 +999,7 @@
       },
       {
         "land_ref": "L2",
-        "land_ownership_type": "TENANT",
+        "land_ownership_type": "tenant",
         "land_size": 2.5,
         "unit": "HECTARE",
         "soil_fertility": "SF_MEDIUM",
@@ -1012,12 +1012,12 @@
     "crops": [
       {
         "land_ref": "L1",
-        "commodity": "CROP_SORGHUM",
+        "commodity": "sorghum",
         "season": "SEASON_MEHER",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-15",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       },
@@ -1028,7 +1028,7 @@
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-16",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       }
@@ -1036,7 +1036,7 @@
     "livestock": [
       {
         "land_ref": "L2",
-        "livestock_type": "LSTK_CATTLE",
+        "livestock_type": "cattle",
         "breed": "BREED_LOCAL",
         "head_count": 4,
         "livestock_system": "MIXED",
@@ -1044,7 +1044,7 @@
         "body_condition": "GOOD",
         "is_diseased": false,
         "water_sources": [
-          "WS_SURFACE_WATER"
+          "surface_water"
         ]
       }
     ],
@@ -1058,13 +1058,13 @@
         "access_to_machinery": true,
         "access_to_finance": true,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "machinery_types": [
           "MACH_THRESHER"
         ],
         "finance_access_types": [
-          "SAVING"
+          "saving"
         ],
         "amount_fertilizer_utilized": 125
       },
@@ -1077,13 +1077,13 @@
         "access_to_machinery": true,
         "access_to_finance": true,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "machinery_types": [
           "MACH_THRESHER"
         ],
         "finance_access_types": [
-          "SAVING"
+          "saving"
         ]
       }
     ],
@@ -1093,8 +1093,8 @@
       "is_cooperative_union_member": true,
       "cooperative_union_name": "Raya Farmers Cooperative Union",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
-      "primary_commodity": "CROP_SORGHUM"
+      "farmer_cluster_role": "member",
+      "primary_commodity": "sorghum"
     }
   },
   {
@@ -1104,15 +1104,15 @@
       "first_name_local": "በቀለ",
       "middle_name_local": "አስቴር",
       "last_name_local": "ሙሉጌታ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": false,
       "income_sources": [
-        "SOI_CROP_PRODUCTION"
+        "crop"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "membership": {
       "is_primary_cooperative_member": false,
@@ -1120,7 +1120,7 @@
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": false,
-      "primary_commodity": "CROP_FABA_BEAN"
+      "primary_commodity": "faba_bean"
     }
   },
   {
@@ -1130,16 +1130,16 @@
       "first_name_local": "በቀለ",
       "middle_name_local": "ሙሉጌታ",
       "last_name_local": "መኮንን",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": true,
       "farming_type": "LIVESTOCK",
       "income_sources": [
-        "SOI_CROP_PRODUCTION"
+        "crop"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "lands": [
       {
@@ -1155,7 +1155,7 @@
       },
       {
         "land_ref": "L2",
-        "land_ownership_type": "OWNER",
+        "land_ownership_type": "owner",
         "land_size": 1.0,
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
@@ -1173,18 +1173,18 @@
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-17",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       },
       {
         "land_ref": "L2",
-        "commodity": "CROP_FABA_BEAN",
+        "commodity": "faba_bean",
         "season": "SEASON_MEHER",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-18",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       }
@@ -1192,7 +1192,7 @@
     "livestock": [
       {
         "land_ref": "L2",
-        "livestock_type": "LSTK_SHEEP",
+        "livestock_type": "sheep",
         "breed": "BREED_LOCAL",
         "head_count": 7,
         "livestock_system": "MIXED",
@@ -1200,7 +1200,7 @@
         "body_condition": "GOOD",
         "is_diseased": false,
         "water_sources": [
-          "WS_SURFACE_WATER"
+          "surface_water"
         ]
       }
     ],
@@ -1214,7 +1214,7 @@
         "access_to_machinery": false,
         "access_to_finance": false,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "amount_fertilizer_utilized": 135
       },
@@ -1227,7 +1227,7 @@
         "access_to_machinery": false,
         "access_to_finance": false,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ]
       }
     ],
@@ -1237,7 +1237,7 @@
       "is_cooperative_union_member": true,
       "cooperative_union_name": "Raya Farmers Cooperative Union",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
+      "farmer_cluster_role": "member",
       "primary_commodity": "CROP_BREAD_WHEAT"
     }
   },
@@ -1248,22 +1248,22 @@
       "first_name_local": "ሰላማዊት",
       "middle_name_local": "ዳዊት",
       "last_name_local": "ታደሰ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": true,
       "is_farmer": true,
       "farming_type": "MIXED",
       "income_sources": [
-        "SOI_CROP_PRODUCTION",
-        "SOI_LIVESTOCK_PRODUCTION"
+        "crop",
+        "livestock"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "lands": [
       {
         "land_ref": "L1",
-        "land_ownership_type": "OWNER",
+        "land_ownership_type": "owner",
         "land_size": 2.0,
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
@@ -1276,12 +1276,12 @@
     "crops": [
       {
         "land_ref": "L1",
-        "commodity": "CROP_FABA_BEAN",
+        "commodity": "faba_bean",
         "season": "SEASON_MEHER",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-18",
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "is_diseased": false
       }
@@ -1289,7 +1289,7 @@
     "livestock": [
       {
         "land_ref": "L1",
-        "livestock_type": "LSTK_CHICKEN",
+        "livestock_type": "chicken",
         "breed": "BREED_LOCAL",
         "head_count": 15,
         "livestock_system": "MIXED",
@@ -1297,7 +1297,7 @@
         "body_condition": "GOOD",
         "is_diseased": false,
         "water_sources": [
-          "WS_SURFACE_WATER"
+          "surface_water"
         ]
       }
     ],
@@ -1311,10 +1311,10 @@
         "access_to_machinery": false,
         "access_to_finance": true,
         "water_sources": [
-          "WS_RAINFED"
+          "rainfall"
         ],
         "finance_access_types": [
-          "SAVING"
+          "saving"
         ],
         "amount_fertilizer_utilized": 140
       }
@@ -1325,8 +1325,8 @@
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
-      "primary_commodity": "CROP_FABA_BEAN"
+      "farmer_cluster_role": "member",
+      "primary_commodity": "faba_bean"
     }
   },
   {
@@ -1336,15 +1336,15 @@
       "first_name_local": "ገነት",
       "middle_name_local": "በቀለ",
       "last_name_local": "ሙሉጌታ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": false,
       "income_sources": [
-        "SOI_CROP_PRODUCTION"
+        "crop"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "membership": {
       "is_primary_cooperative_member": true,
@@ -1352,7 +1352,7 @@
       "is_cooperative_union_member": true,
       "cooperative_union_name": "Raya Farmers Cooperative Union",
       "is_farmer_cluster_member": true,
-      "farmer_cluster_role": "MEMBER",
+      "farmer_cluster_role": "member",
       "primary_commodity": "CROP_BREAD_WHEAT"
     }
   },
@@ -1363,15 +1363,15 @@
       "first_name_local": "ዘውዲቱ",
       "middle_name_local": "በቀለ",
       "last_name_local": "ሙሉጌታ",
-      "language_spoken": "TIGRINYA",
-      "local_language": "TIGRINYA",
+      "language_spoken": "Tigrinya",
+      "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": false,
       "income_sources": [
-        "SOI_CROP_PRODUCTION"
+        "crop"
       ],
       "identity_document_type": "FAYDA",
-      "phone_type": "PRIMARY"
+      "phone_type": "primary"
     },
     "membership": {
       "is_primary_cooperative_member": false,
@@ -1379,7 +1379,7 @@
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": false,
-      "primary_commodity": "CROP_SORGHUM"
+      "primary_commodity": "sorghum"
     }
   }
 ]

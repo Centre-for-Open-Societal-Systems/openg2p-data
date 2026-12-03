@@ -53,6 +53,12 @@
       "value_code": "PSUT",
       "value_display": "PSUT",
       "sort_order": 8
+    },
+    {
+      "value_id": "FAN",
+      "value_code": "FAN",
+      "value_display": "FAN",
+      "sort_order": 9
     }
   ]
 }

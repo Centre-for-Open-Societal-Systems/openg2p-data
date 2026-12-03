@@ -1,0 +1,12 @@
+{
+  "values": {
+    "SOI_CROP_PRODUCTION": {
+      "value_id": "crop",
+      "value_code": "crop"
+    },
+    "SOI_LIVESTOCK_PRODUCTION": {
+      "value_id": "livestock",
+      "value_code": "livestock"
+    }
+  }
+}

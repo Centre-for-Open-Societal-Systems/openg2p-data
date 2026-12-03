@@ -13,25 +13,31 @@
       "display_i18n": {}
     },
     {
-      "value_id": "FIN_INSURANCE",
-      "value_code": "INSURANCE",
+      "value_id": "insurance",
+      "value_code": "insurance",
       "value_display": "Insurance",
       "sort_order": 2,
       "display_i18n": {}
     },
     {
-      "value_id": "FIN_SAVING",
-      "value_code": "SAVING",
+      "value_id": "saving",
+      "value_code": "saving",
       "value_display": "Saving",
       "sort_order": 3,
       "display_i18n": {}
     },
     {
-      "value_id": "FIN_DIGITAL_BANKING",
-      "value_code": "DIGITAL_BANKING",
+      "value_id": "digital_banking",
+      "value_code": "digital_banking",
       "value_display": "Digital banking",
       "sort_order": 4,
       "display_i18n": {}
+    },
+    {
+      "value_id": "loan",
+      "value_code": "loan",
+      "value_display": "Loans",
+      "sort_order": 5
     }
   ]
 }

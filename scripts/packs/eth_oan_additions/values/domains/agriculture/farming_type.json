@@ -1,0 +1,22 @@
+{
+  "values": [
+    {
+      "value_id": "crop_farming",
+      "value_code": "crop_farming",
+      "value_display": "Crop Farming",
+      "sort_order": 6
+    },
+    {
+      "value_id": "livestock_farming",
+      "value_code": "livestock_farming",
+      "value_display": "Livestock Farming",
+      "sort_order": 7
+    },
+    {
+      "value_id": "mixed_farming",
+      "value_code": "mixed_farming",
+      "value_display": "Mixed Farming",
+      "sort_order": 8
+    }
+  ]
+}

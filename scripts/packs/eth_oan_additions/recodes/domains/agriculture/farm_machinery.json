@@ -1,0 +1,12 @@
+{
+  "values": {
+    "MACH_COMBINE": {
+      "value_id": "combine_harvester",
+      "value_code": "combine_harvester"
+    },
+    "MACH_TRACTOR": {
+      "value_id": "tractor",
+      "value_code": "tractor"
+    }
+  }
+}

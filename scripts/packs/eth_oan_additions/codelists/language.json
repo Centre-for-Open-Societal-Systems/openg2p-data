@@ -6,22 +6,22 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "LANG_AMHARIC",
-      "value_code": "AMHARIC",
+      "value_id": "Amharic",
+      "value_code": "Amharic",
       "value_display": "Amharic",
       "sort_order": 1,
       "display_i18n": {}
     },
     {
-      "value_id": "LANG_AFAAN_OROMO",
-      "value_code": "AFAAN_OROMO",
+      "value_id": "Afaan Oromoo",
+      "value_code": "Afaan Oromoo",
       "value_display": "Afaan Oromoo",
       "sort_order": 2,
       "display_i18n": {}
     },
     {
-      "value_id": "LANG_TIGRINYA",
-      "value_code": "TIGRINYA",
+      "value_id": "Tigrinya",
+      "value_code": "Tigrinya",
       "value_display": "Tigrinya",
       "sort_order": 3,
       "display_i18n": {}
@@ -34,15 +34,15 @@
       "display_i18n": {}
     },
     {
-      "value_id": "LANG_AFAR",
-      "value_code": "AFAR",
+      "value_id": "Afar",
+      "value_code": "Afar",
       "value_display": "Afar",
       "sort_order": 5,
       "display_i18n": {}
     },
     {
-      "value_id": "LANG_SOMALI",
-      "value_code": "SOMALI",
+      "value_id": "Somali",
+      "value_code": "Somali",
       "value_display": "Somali",
       "sort_order": 6,
       "display_i18n": {}
@@ -55,8 +55,8 @@
       "display_i18n": {}
     },
     {
-      "value_id": "LANG_WOLAYTTA",
-      "value_code": "WOLAYTTA",
+      "value_id": "Wolaytta",
+      "value_code": "Wolaytta",
       "value_display": "Wolaytta",
       "sort_order": 8,
       "display_i18n": {}
@@ -69,22 +69,22 @@
       "display_i18n": {}
     },
     {
-      "value_id": "LANG_GEDEO",
-      "value_code": "GEDEO",
+      "value_id": "Gedeo",
+      "value_code": "Gedeo",
       "value_display": "Gedeo",
       "sort_order": 10,
       "display_i18n": {}
     },
     {
-      "value_id": "LANG_GAMO",
-      "value_code": "GAMO",
+      "value_id": "Gamo",
+      "value_code": "Gamo",
       "value_display": "Gamo",
       "sort_order": 11,
       "display_i18n": {}
     },
     {
-      "value_id": "LANG_SILTE",
-      "value_code": "SILTE",
+      "value_id": "Silte",
+      "value_code": "Silte",
       "value_display": "Silte",
       "sort_order": 12,
       "display_i18n": {}
@@ -102,6 +102,36 @@
       "value_display": "Other language",
       "sort_order": 14,
       "display_i18n": {}
+    },
+    {
+      "value_id": "Gurage",
+      "value_code": "Gurage",
+      "value_display": "Gurage",
+      "sort_order": 15
+    },
+    {
+      "value_id": "Hadiyya",
+      "value_code": "Hadiyya",
+      "value_display": "Hadiyya",
+      "sort_order": 16
+    },
+    {
+      "value_id": "Kafa",
+      "value_code": "Kafa",
+      "value_display": "Kafa",
+      "sort_order": 17
+    },
+    {
+      "value_id": "Other",
+      "value_code": "Other",
+      "value_display": "Other Languages",
+      "sort_order": 18
+    },
+    {
+      "value_id": "Sidamo",
+      "value_code": "Sidamo",
+      "value_display": "Sidamo",
+      "sort_order": 19
     }
   ]
 }

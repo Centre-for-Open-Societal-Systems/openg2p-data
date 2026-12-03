@@ -5,6 +5,18 @@
       "value_code": "family_gift",
       "value_display": "Family gift",
       "sort_order": 4
+    },
+    {
+      "value_id": "crop_share",
+      "value_code": "crop_share",
+      "value_display": "Crop Sharing",
+      "sort_order": 5
+    },
+    {
+      "value_id": "hybrid",
+      "value_code": "hybrid",
+      "value_display": "Hybrid",
+      "sort_order": 6
     }
   ]
 }

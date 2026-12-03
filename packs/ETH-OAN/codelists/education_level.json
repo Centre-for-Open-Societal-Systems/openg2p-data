@@ -5,15 +5,15 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "ILLITERATE",
-      "value_code": "ILLITERATE",
+      "value_id": "illiterate",
+      "value_code": "illiterate",
       "value_display": "Illiterate",
       "sort_order": 1,
       "display_i18n": {}
     },
     {
-      "value_id": "CAN_READ_AND_WRITE",
-      "value_code": "CAN_READ_AND_WRITE",
+      "value_id": "read_write",
+      "value_code": "read_write",
       "value_display": "Can read and write",
       "sort_order": 2,
       "display_i18n": {}
@@ -73,6 +73,24 @@
       "value_display": "Higher education",
       "sort_order": 10,
       "display_i18n": {}
+    },
+    {
+      "value_id": "basic",
+      "value_code": "basic",
+      "value_display": "Basic(1-8)",
+      "sort_order": 11
+    },
+    {
+      "value_id": "higher_education",
+      "value_code": "higher_education",
+      "value_display": "Higher Education(University and College)",
+      "sort_order": 12
+    },
+    {
+      "value_id": "intermediary",
+      "value_code": "intermediary",
+      "value_display": "Intermediary(9-12)",
+      "sort_order": 13
     }
   ]
 }
