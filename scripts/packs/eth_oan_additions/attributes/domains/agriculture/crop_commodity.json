@@ -212,7 +212,7 @@
     },
     "CROP_FABA_BEAN": {
       "es_code": "19",
-      "category": "CROPCAT_CEREAL",
+      "category": "CROPCAT_FOOD_LEGUME",
       "known_for": "It is widely used for food and has high protein content. Due to its  nitrogen fixing capacity it is used in crop rotation.",
       "description": "Vicia faba",
       "scientific_name": "Vicia faba",
@@ -322,7 +322,7 @@
     },
     "CROP_NOUG": {
       "es_code": "30",
-      "category": "CROPCAT_FOOD_LEGUME",
+      "category": "CROPCAT_OILSEED",
       "known_for": "Noug is an oil-seed crop, indigenous to Ethiopia and holds significant  promise for improving rural livelihoods in Sub-Saharan Africa. The  species is used in intercropping systems, grows on poor but also  extremely wet soils, and contributes to soil conservation",
       "description": "Guizotia abyssinica L.",
       "isolation_distance": 600,
@@ -383,7 +383,7 @@
     },
     "CROP_SOYBEAN": {
       "es_code": "26",
-      "category": "CROPCAT_FOOD_LEGUME",
+      "category": "CROPCAT_OILSEED",
       "known_for": "Is classed as an oilseed and  pulse. Fat-free (defatted) soybean meal is a primary, low-cost, source  of protein for animal feeds and most prepackaged meals; soy vegetable  oil is another valuable product of processing the soybean crop",
       "description": "Glycine max",
       "scientific_name": "Glycine max",
@@ -424,7 +424,7 @@
     },
     "CROP_BANANA": {
       "es_code": "80",
-      "category": "fruits",
+      "category": "CROPCAT_FRUIT_VEGETABLE",
       "known_for": "There are two types of banana, namely dessert and cooking types.  Banana flowers in about 9-12 months and the fruits mature in about 3-4  months. Hence the crop would be ready for harvest in 12 - 16 months  after planting depending on the variety. The yield is roughly 30 - 40  tons/ha.",
       "description": "Musa paradisiaca var. sapiertum",
       "scientific_name": "Musa paradisiaca var. sapientum",
@@ -434,7 +434,7 @@
     },
     "CROP_MANGO": {
       "es_code": "81",
-      "category": "fruits",
+      "category": "CROPCAT_FRUIT_VEGETABLE",
       "known_for": "Mango is a fruit of frost free tropical  and warmer sub-tropical climates. Nowadays it is produced more than  any other fruit crop around the world.",
       "description": "Mangifera indica L.",
       "scientific_name": "Mangifera indica L.",
@@ -444,7 +444,7 @@
     },
     "CROP_PINEAPPLE": {
       "es_code": "82",
-      "category": "fruits",
+      "category": "CROPCAT_FRUIT_VEGETABLE",
       "known_for": "Pineapple is an herbaceous short-lived perennial plant which  grows to 1.0 to 1.5 meters tall. The plant only produces one fruit and  then dies. Commercially suckers that appear around the base are  cultivated",
       "description": "Ananas comosus",
       "scientific_name": "Ananas comosus",
@@ -454,7 +454,7 @@
     },
     "CROP_AVOCADO": {
       "es_code": "84",
-      "category": "fruits",
+      "category": "CROPCAT_FRUIT_VEGETABLE",
       "known_for": "Avocados are loaded with nutrients such as dietary fiber, vitamin B6,  vitamin C, vitamin E, potassium, magnesium, and folate. They're also  cholesterol and sodium free. Avocados contain 60% more potassium  per ounce than bananas. This fruit is an excellent source of  monounsaturated fat.",
       "description": "Persea americana M.\n\nAvocados were first seen in the United States in the early 1800's.\nCalifornia is currently the largest producer of avocados stateside. There\nare more than 80 varieties, with the \"Hass\" variety dominating the crop\nshare. A single mature avocado tree can produce more than 400 pieces\nof fruit in a year.Avocados are loaded with nutrients such as dietary fiber, vitamin B6,\nvitamin C, vitamin E, potassium, magnesium, and folate. They're also\ncholesterol and sodium free.",
       "scientific_name": "Persea americana Mill.",
@@ -464,7 +464,7 @@
       "num_field_inspection_needed": 0
     },
     "CROP_PAPAYA": {
-      "category": "fruits",
+      "category": "CROPCAT_FRUIT_VEGETABLE",
       "scientific_name": "Carica papaya L.",
       "certification_status": "CERTIFIED"
     },
@@ -480,7 +480,7 @@
     },
     "CROP_GARLIC": {
       "es_code": "47",
-      "category": "vegetables",
+      "category": "CROPCAT_FRUIT_VEGETABLE",
       "known_for": "Garlic is used as a seasoning in many foods worldwide, without garlic  many of our popular dishes would lack the flavor and character that  make them favorites. Garlic's volatile oil has many sulfur containing  compounds that are responsible for the strong odor, its distinctive  flavor and pungency as well as for its healthful benefits.  Medicinal activity seems to be highest in fresh garlic or garlic oil with  high allicin content.",
       "description": "Allium Sativum.",
       "scientific_name": "Allium sativum",
@@ -490,7 +490,7 @@
     },
     "CROP_SHALLOT": {
       "es_code": "49",
-      "category": "vegetables",
+      "category": "CROPCAT_FRUIT_VEGETABLE",
       "known_for": "widely cultivated as a source of income by  peasant farmers in many parts of the Ethiopia. They have a wide range  of climatic and soil adaptation and are cultivated both under rain-fed  and irrigated conditions. They are grown primarily for the bulb,  although the green tops may also be consumed.",
       "description": "Allium cepa var. asculonicum Barker; syn.   A. ascalonicum auct. non L.",
       "scientific_name": "Allium cepa var. ascalonicum",
@@ -500,7 +500,7 @@
     },
     "CROP_CARROT": {
       "es_code": "52",
-      "category": "vegetables",
+      "category": "CROPCAT_FRUIT_VEGETABLE",
       "known_for": "Carrot is particularly rich in carotene (pro-vitamin A). It is consumed  either fresh, as a salad crop, or cooked.",
       "description": "Daucus carota L.",
       "scientific_name": "Daucus carota L.",
@@ -540,7 +540,7 @@
     },
     "CROP_PEPPER": {
       "es_code": "50",
-      "category": "vegetables",
+      "category": "CROPCAT_FRUIT_VEGETABLE",
       "known_for": "It is one of the most important  vegetable crops for fresh consumption (as chilies), for processing and  as a spice (for making stew). It is also a very important crop for spice  extraction since it has a lot of Oleoresin for dying of food items",
       "description": "Capsicum annum) and Chili  (Capsicum frutenscens",
       "scientific_name": "Capsicum frutescens",
@@ -550,7 +550,7 @@
     },
     "CROP_TOMATO": {
       "es_code": "46",
-      "category": "vegetables",
+      "category": "CROPCAT_FRUIT_VEGETABLE",
       "known_for": "It is an important cash-generating crop to small scale farmers and provides employment in the production and  processing industries. It is also important source of vitamin A and C as  well as minerals",
       "description": "Lycopersicum esculentum.Mill",
       "scientific_name": "Lycopersicon esculentum Mill.",
@@ -560,7 +560,7 @@
     },
     "CROP_ONION": {
       "es_code": "48",
-      "category": "vegetables",
+      "category": "CROPCAT_FRUIT_VEGETABLE",
       "known_for": "It is considerably important in the  daily Ethiopian diet. All the plant parts are edible, but the bulbs and the  lower stems sections are the most popular as seasonings or as  vegetables in stews.",
       "description": "Allium cepa L.",
       "scientific_name": "Allium cepa L.",
@@ -570,7 +570,7 @@
     },
     "CROP_CABBAGE": {
       "es_code": "51",
-      "category": "vegetables",
+      "category": "CROPCAT_FRUIT_VEGETABLE",
       "known_for": "Cabbage is alkaline in reaction, high in cellulose or roughage, and has  very low calorie content and is very effective in helping overcome  constipation, and sauerkraut, or sauerkraut juice, is particularly good  for a sluggish intestinal tract, and for more serious cases of  constipation",
       "description": "Brassica oleracea",
       "scientific_name": "Brassica oleracea",
@@ -660,7 +660,7 @@
     },
     "CROP_POTATO": {
       "es_code": "40",
-      "category": "vegetables",
+      "category": "CROPCAT_ROOT_TUBER",
       "known_for": "It was  introduced to Ethiopia in 1858 and since then it has become an  important crop in many parts of the country. In volume of  production it ranks fourth in the world after maize, rice, and wheat.  Among root crops, potato ranks first in volume produced and  consumed, followed by cassava, sweet potato, and yam.",
       "description": "Solanum tuberosum",
       "scientific_name": "Solanum tuberosum",
@@ -670,7 +670,7 @@
     },
     "CROP_SWEET_POTATO": {
       "es_code": "41",
-      "category": "vegetables",
+      "category": "CROPCAT_ROOT_TUBER",
       "known_for": "Its large, starchy, sweet tasting tuberous roots are an  important root vegetable. The young leaves and shoots are sometimes  eaten as greens. It is one of the major root crops of Ethiopia, which is  cultivated around home for several years and is used for food and feed.",
       "description": "Ipomoea batatas",
       "scientific_name": "Ipomoea batatas",
@@ -680,7 +680,7 @@
     },
     "CROP_TARO": {
       "es_code": "42",
-      "category": "vegetables",
+      "category": "CROPCAT_ROOT_TUBER",
       "known_for": "It is a root crop of secondary importance grown in many parts of the  wet tropics, and does best on a moist or even slightly swampy soil. It is  known as taro in the Pacific Islands, eddo or dasheen in the West  Indies, as old cocoyam in West Africa and „Godere‟ in Ethiopia.",
       "description": "Colocasia esculenta",
       "scientific_name": "Colocasia esculenta",
@@ -690,7 +690,7 @@
     },
     "CROP_CASSAVA": {
       "es_code": "43",
-      "category": "vegetables",
+      "category": "CROPCAT_ROOT_TUBER",
       "known_for": "The  carbohydrate rich but low in protein storage roots represent an  important energy source and are a staple food stuff for more than 500  million people throughout tropical Africa, Latin America and parts of  Asia. Cassava can grow under poor soil conditions and can withstand  drought. It is therefore usually considered as an important famine  reserve crop in countries with unreliable rainfall.",
       "description": "Manihot esculenta",
       "scientific_name": "Manihot esculenta",
@@ -700,7 +700,7 @@
     },
     "CROP_ENSET": {
       "es_code": "44",
-      "category": "vegetables",
+      "category": "CROPCAT_ROOT_TUBER",
       "known_for": "It is Ethiopia's most important root  crop, a traditional staple crop in the densely populated south and  southwestern parts of Ethiopia. Enset provides more amount of food  stuff per unit area than most cereals.",
       "description": "Ensete ventricosum (Welw.) Cheesman",
       "scientific_name": "Ensete ventricosum (Welw.) Cheesman",
@@ -710,7 +710,7 @@
     },
     "CROP_YAM": {
       "es_code": "45",
-      "category": "vegetables",
+      "category": "CROPCAT_ROOT_TUBER",
       "known_for": "This  thick, tropical-vine tuber is popular in Africa, the West Indies, and  parts of Asia, South and Central America. By virtue of its excellent  palatability, it is a high value crop. Yams are cultivated throughout the  tropics, and in parts of the sub-tropics and temperate zones. In West  Africa and New Guinea, the yam is a primary agricultural commodity.",
       "description": "Dioscorea spp",
       "scientific_name": "Dioscorea spp",
@@ -720,7 +720,7 @@
     },
     "CROP_COFFEE": {
       "es_code": "112",
-      "category": "vegetables",
+      "category": "CROPCAT_STIMULANT",
       "known_for": "Coffee is the most important agricultural commodity and beverage  enjoyed throughout the world. Coffee grows at various altitudes,  ranging from 550 to 2750 meters above sea level.",
       "description": "Coffea arabica L.",
       "scientific_name": "Coffea arabica L.",
@@ -960,7 +960,7 @@
     },
     "CROP_BLACK_PEPPER": {
       "es_code": "58",
-      "category": "vegetables",
+      "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
       "known_for": "Spice",
       "description": "Piper nigrum L.",
       "scientific_name": "Piper nigrum L.",
@@ -970,7 +970,7 @@
     },
     "CROP_GINGER": {
       "es_code": "59",
-      "category": "vegetables",
+      "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
       "known_for": "Spice",
       "description": "Zingeber officinale Rosc",
       "scientific_name": "Zingiber officinale Roscoe",
@@ -980,7 +980,7 @@
     },
     "CROP_TURMERIC": {
       "es_code": "60",
-      "category": "vegetables",
+      "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
       "known_for": "Spice",
       "description": "Curcuma domestica",
       "scientific_name": "Curcuma domestica",
@@ -990,7 +990,7 @@
     },
     "CROP_CARDAMOM": {
       "es_code": "61",
-      "category": "vegetables",
+      "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
       "known_for": "Spice",
       "description": "Elettaria cardamomum",
       "scientific_name": "Elettaria cardamomum",
@@ -1020,7 +1020,7 @@
     },
     "CROP_FENUGREEK": {
       "es_code": "29",
-      "category": "vegetables",
+      "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
       "known_for": "Fenugreek is a plant in the family of Fabaceae. It is used both as an  herb (the leaves) and as a spice (the seed).",
       "description": "Trigonella foenum-graecum",
       "scientific_name": "Trigonella foenum-graecum",
@@ -1040,7 +1040,7 @@
     },
     "CROP_KORARIMA": {
       "es_code": "124",
-      "category": "vegetables",
+      "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
       "known_for": "Spice",
       "description": "Aframomum corrorima (Braun) P.C.M. Jansen",
       "scientific_name": "Aframomum corrorima (Braun) P.C.M. Jansen",
@@ -1057,6 +1057,15 @@
       "isolation_distance": 0,
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 2
+    },
+    "CROP_BARLEY": {
+      "category": "CROPCAT_CEREAL",
+      "scientific_name": "Hordeum vulgare",
+      "es_code": "4",
+      "known_for": "The crop is now grown worldwide with  greater concentration in temperate areas and high altitudes of the  tropics and subtropics",
+      "isolation_distance": 0,
+      "certification_status": "CERTIFIED",
+      "num_field_inspection_needed": 0
     }
   }
 }

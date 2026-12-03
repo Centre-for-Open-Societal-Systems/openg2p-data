@@ -14,7 +14,7 @@ CROP_COMMODITY,07 Crops,1,maize,CROP_MAIZE,CROP_MAIZE,MAP TO GEN2 CODE (name dif
 CROP_COMMODITY,07 Crops,2,wheat,,wheat,ADD
 CROP_COMMODITY,07 Crops,3,teff,CROP_TEFF,CROP_TEFF,MAP TO GEN2 CODE
 CROP_COMMODITY,07 Crops,4,malt_barley,CROP_MALT_BARLEY,CROP_MALT_BARLEY,MAP TO GEN2 CODE (name differs)
-CROP_COMMODITY,07 Crops,5,food_barley,,food_barley,ADD
+CROP_COMMODITY,07 Crops,5,food_barley,CROP_BARLEY,CROP_BARLEY,MAP TO GEN2 CODE (name differs)
 CROP_COMMODITY,07 Crops,6,sorghum,CROP_SORGHUM,CROP_SORGHUM,MAP TO GEN2 CODE
 CROP_COMMODITY,07 Crops,7,rice,CROP_RICE,CROP_RICE,MAP TO GEN2 CODE
 CROP_COMMODITY,07 Crops,8,finger_millet,CROP_FINGER_MILLET,CROP_FINGER_MILLET,MAP TO GEN2 CODE (name differs)
@@ -58,7 +58,7 @@ CROP_COMMODITY,15 Primary commodities,1,wheat,,wheat,SAME CODE ALREADY PLANNED
 CROP_COMMODITY,15 Primary commodities,2,teff,CROP_TEFF,CROP_TEFF,MAP TO GEN2 CODE
 CROP_COMMODITY,15 Primary commodities,3,maize,CROP_MAIZE,CROP_MAIZE,MAP TO GEN2 CODE
 CROP_COMMODITY,15 Primary commodities,4,sesame,CROP_SESAME,CROP_SESAME,MAP TO GEN2 CODE
-CROP_COMMODITY,15 Primary commodities,5,malt,,malt,ADD
+CROP_COMMODITY,15 Primary commodities,5,malt,CROP_MALT_BARLEY,CROP_MALT_BARLEY,MAP TO GEN2 CODE (name differs)
 CROP_COMMODITY,15 Primary commodities,6,tomato,CROP_TOMATO,CROP_TOMATO,MAP TO GEN2 CODE
 CROP_COMMODITY,15 Primary commodities,7,onion,CROP_ONION,CROP_ONION,MAP TO GEN2 CODE
 CROP_COMMODITY,15 Primary commodities,8,avocado,CROP_AVOCADO,CROP_AVOCADO,MAP TO GEN2 CODE
@@ -195,7 +195,7 @@ CROP_DISEASE,08 Illness types,14,smudge,,smudge,ADD
 CROP_DISEASE,08 Illness types,15,net_blotch,,net_blotch,ADD
 CROP_DISEASE,08 Illness types,16,scald,,scald,ADD
 CROP_DISEASE,08 Illness types,17,spot_blotch,,spot_blotch,ADD
-CROP_DISEASE,08 Illness types,18,anthracnose,CROP_DISEASE_ANTHRACNOSE,CROP_DISEASE_ANTHRACNOSE,MAP TO GEN2 CODE
+CROP_DISEASE,08 Illness types,18,anthracnose,ANTHRACNOSE,ANTHRACNOSE,MAP TO GEN2 CODE
 CROP_DISEASE,08 Illness types,19,mold,,mold,ADD
 CROP_DISEASE,08 Illness types,20,head_smut,,head_smut,ADD
 CROP_DISEASE,08 Illness types,21,sooty_blight,,sooty_blight,ADD
@@ -209,9 +209,9 @@ CROP_DISEASE,08 Illness types,28,finger_blast,,finger_blast,ADD
 CROP_DISEASE,08 Illness types,29,chocolate_spot,,chocolate_spot,ADD
 CROP_DISEASE,08 Illness types,30,faba_bean_gall,,faba_bean_gall,ADD
 CROP_DISEASE,08 Illness types,31,rot_rot,,rot_rot,ADD
-CROP_DISEASE,08 Illness types,32,rust,CROP_DISEASE_RUST,CROP_DISEASE_RUST,MAP TO GEN2 CODE
+CROP_DISEASE,08 Illness types,32,rust,RUST,RUST,MAP TO GEN2 CODE
 CROP_DISEASE,08 Illness types,33,ascochyta_blight,,ascochyta_blight,ADD
-CROP_DISEASE,08 Illness types,34,powdery_mildew,CROP_DISEASE_POWDERY_MILDEW,CROP_DISEASE_POWDERY_MILDEW,MAP TO GEN2 CODE (name differs)
+CROP_DISEASE,08 Illness types,34,powdery_mildew,POWDERY_MILDEW,POWDERY_MILDEW,MAP TO GEN2 CODE (name differs)
 CROP_DISEASE,08 Illness types,35,common_bacterial_blight,,common_bacterial_blight,ADD
 CROP_DISEASE,08 Illness types,36,angular_leafspot,,angular_leafspot,ADD
 CROP_DISEASE,08 Illness types,37,cercospora_leaf_spot,,cercospora_leaf_spot,ADD
@@ -220,8 +220,8 @@ CROP_DISEASE,08 Illness types,39,leaf_blotch,,leaf_blotch,ADD
 CROP_DISEASE,08 Illness types,40,bacterial_blight,,bacterial_blight,ADD
 CROP_DISEASE,08 Illness types,41,frog_eye_leaf_spot,,frog_eye_leaf_spot,ADD
 CROP_DISEASE,08 Illness types,42,fusarium_wilt,,fusarium_wilt,ADD
-CROP_DISEASE,08 Illness types,43,root_rot,CROP_DISEASE_ROOT_ROT,CROP_DISEASE_ROOT_ROT,MAP TO GEN2 CODE (name differs)
-CROP_DISEASE,08 Illness types,44,wilt,CROP_DISEASE_WILT,CROP_DISEASE_WILT,MAP TO GEN2 CODE
+CROP_DISEASE,08 Illness types,43,root_rot,ROOT_ROT,ROOT_ROT,MAP TO GEN2 CODE (name differs)
+CROP_DISEASE,08 Illness types,44,wilt,WILT,WILT,MAP TO GEN2 CODE
 CROP_DISEASE,08 Illness types,45,sesame_bacterial_blight,,sesame_bacterial_blight,ADD
 CROP_DISEASE,08 Illness types,46,head_and_stalk_rot,,head_and_stalk_rot,ADD
 CROP_DISEASE,08 Illness types,47,leaf_drop,,leaf_drop,ADD
@@ -241,7 +241,7 @@ CROP_DISEASE,08 Illness types,60,alternaria_leaf_blight,,alternaria_leaf_blight,
 CROP_DISEASE,08 Illness types,61,root_knot_nematode,,root_knot_nematode,ADD
 CROP_DISEASE,08 Illness types,62,white_rot,,white_rot,ADD
 CROP_DISEASE,08 Illness types,63,garlic_rust,,garlic_rust,ADD
-CROP_DISEASE,08 Illness types,64,downy_mildew,CROP_DISEASE_DOWNY_MILDEW,CROP_DISEASE_DOWNY_MILDEW,MAP TO GEN2 CODE (name differs)
+CROP_DISEASE,08 Illness types,64,downy_mildew,DOWNY_MILDEW,DOWNY_MILDEW,MAP TO GEN2 CODE (name differs)
 CROP_DISEASE,08 Illness types,65,purple_blotch,,purple_blotch,ADD
 CROP_DISEASE,08 Illness types,66,coffee_berry_disease,,coffee_berry_disease,ADD
 CROP_DISEASE,08 Illness types,67,coffee_wilt_disease,,coffee_wilt_disease,ADD
@@ -258,10 +258,10 @@ LIVESTOCK_DISEASE,08 Illness types,,,LIVESTOCK_DISEASE_BLOAT,LIVESTOCK_DISEASE_B
 LIVESTOCK_DISEASE,08 Illness types,,,LIVESTOCK_DISEASE_RETAINED_PLACENTA,LIVESTOCK_DISEASE_RETAINED_PLACENTA,KEEP (Gen2 only)
 LIVESTOCK_DISEASE,08 Illness types,,,LIVESTOCK_DISEASE_DIARRHOEA,LIVESTOCK_DISEASE_DIARRHOEA,KEEP (Gen2 only)
 LIVESTOCK_DISEASE,08 Illness types,,,LIVESTOCK_DISEASE_OTHER_DISEASE,LIVESTOCK_DISEASE_OTHER_DISEASE,KEEP (Gen2 only)
-CROP_DISEASE,08 Illness types,,,CROP_DISEASE_BLIGHT,CROP_DISEASE_BLIGHT,KEEP (Gen2 only)
-CROP_DISEASE,08 Illness types,,,CROP_DISEASE_LEAF_SPOT,CROP_DISEASE_LEAF_SPOT,KEEP (Gen2 only)
-CROP_DISEASE,08 Illness types,,,CROP_DISEASE_MOSAIC_VIRUS,CROP_DISEASE_MOSAIC_VIRUS,KEEP (Gen2 only)
-CROP_DISEASE,08 Illness types,,,CROP_DISEASE_SMUT,CROP_DISEASE_SMUT,KEEP (Gen2 only)
+CROP_DISEASE,08 Illness types,,,BLIGHT,BLIGHT,KEEP (Gen2 only)
+CROP_DISEASE,08 Illness types,,,LEAF_SPOT,LEAF_SPOT,KEEP (Gen2 only)
+CROP_DISEASE,08 Illness types,,,MOSAIC_VIRUS,MOSAIC_VIRUS,KEEP (Gen2 only)
+CROP_DISEASE,08 Illness types,,,SMUT,SMUT,KEEP (Gen2 only)
 LIVESTOCK_TYPE,09 Livestock types,1,cattle,LSTK_CATTLE,LSTK_CATTLE,MAP TO GEN2 CODE
 LIVESTOCK_TYPE,09 Livestock types,2,camel,LSTK_CAMEL,LSTK_CAMEL,MAP TO GEN2 CODE
 LIVESTOCK_TYPE,09 Livestock types,3,sheep,LSTK_SHEEP,LSTK_SHEEP,MAP TO GEN2 CODE

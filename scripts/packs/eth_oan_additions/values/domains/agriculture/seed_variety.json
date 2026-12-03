@@ -328,7 +328,7 @@
       "sort_order": 116,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/20/",
@@ -346,7 +346,7 @@
       "sort_order": 117,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/21/",
@@ -1201,7 +1201,7 @@
       "sort_order": 161,
       "display_i18n": {},
       "attributes": {
-        "crop": "cumin",
+        "crop": "CROP_WHITE_CUMIN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/75/",
         "release_date": "2021-01-01",
@@ -1218,7 +1218,7 @@
       "sort_order": 162,
       "display_i18n": {},
       "attributes": {
-        "crop": "cumin",
+        "crop": "CROP_WHITE_CUMIN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/76/",
         "release_date": "2021-01-01",
@@ -2412,7 +2412,7 @@
       "sort_order": 223,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/152/",
@@ -3402,7 +3402,7 @@
       "sort_order": 274,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/209/",
@@ -3420,7 +3420,7 @@
       "sort_order": 275,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/210/",
@@ -3438,7 +3438,7 @@
       "sort_order": 276,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/211/",
@@ -3659,7 +3659,7 @@
       "sort_order": 287,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "release_year": 2017,
         "official_name": "Awash Mitra",
         "research_centre": "Melkassa ARC/EIRA",
@@ -3849,7 +3849,7 @@
       "sort_order": 297,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/239/",
@@ -3865,7 +3865,7 @@
       "sort_order": 298,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/240/",
@@ -4261,7 +4261,7 @@
       "sort_order": 318,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/263/",
         "official_name": "Wabero",
@@ -4297,7 +4297,7 @@
       "sort_order": 320,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/265/",
         "release_date": "2018-05-01",
@@ -4354,7 +4354,7 @@
       "sort_order": 323,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/268/",
         "release_date": "2018-05-01",
@@ -5548,7 +5548,7 @@
       "sort_order": 385,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/339/",
@@ -5604,7 +5604,7 @@
       "sort_order": 388,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/342/",
@@ -5661,7 +5661,7 @@
       "sort_order": 391,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/345/",
@@ -5677,7 +5677,7 @@
       "sort_order": 392,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/346/",
@@ -5695,7 +5695,7 @@
       "sort_order": 393,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/347/",
@@ -6964,7 +6964,7 @@
       "sort_order": 459,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/424/",
         "release_date": "2014-05-01",
@@ -9340,7 +9340,7 @@
       "sort_order": 578,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/557/",
@@ -9378,7 +9378,7 @@
       "sort_order": 580,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/559/",
@@ -9396,7 +9396,7 @@
       "sort_order": 581,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/560/",
@@ -9414,7 +9414,7 @@
       "sort_order": 582,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/562/",
@@ -9430,7 +9430,7 @@
       "sort_order": 583,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/563/",
@@ -9448,7 +9448,7 @@
       "sort_order": 584,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/564/",
@@ -9466,7 +9466,7 @@
       "sort_order": 585,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/565/",
@@ -9897,7 +9897,7 @@
       "sort_order": 607,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/742/",
         "release_date": "2012-05-01",
@@ -10474,7 +10474,7 @@
       "sort_order": 638,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/619/",
@@ -10492,7 +10492,7 @@
       "sort_order": 639,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/620/",
@@ -10510,7 +10510,7 @@
       "sort_order": 640,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/621/",
@@ -10528,7 +10528,7 @@
       "sort_order": 641,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/622/",
@@ -10546,7 +10546,7 @@
       "sort_order": 642,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/623/",
@@ -11884,7 +11884,7 @@
       "sort_order": 711,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/699/",
         "release_date": "2021-05-01",
@@ -11905,7 +11905,7 @@
         "am": "ሚልኬሳ"
       },
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/700/",
         "release_date": "2021-05-01",
@@ -11926,7 +11926,7 @@
         "am": "ሆራ"
       },
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/701/",
         "release_date": "2021-05-01",
@@ -11945,7 +11945,7 @@
       "sort_order": 714,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/702/",
         "release_date": "2021-05-01",
@@ -11964,7 +11964,7 @@
       "sort_order": 715,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "release_year": 2021,
         "official_name": "Belete (DAB-372)",
         "research_centre": "Melkassa ARC/EIAR",
@@ -11982,7 +11982,7 @@
         "am": "ሁንዳፍ"
       },
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "release_year": 2019,
         "official_name": "Hundaf",
         "research_centre": "Sinana ARC/ORARI",
@@ -12502,7 +12502,7 @@
       "sort_order": 741,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/743/",
         "release_date": "2012-05-01",
@@ -12780,7 +12780,7 @@
       "sort_order": 756,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/758/",
         "release_date": "2019-05-01",
@@ -12799,7 +12799,7 @@
       "sort_order": 757,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "release_year": 2012,
         "official_name": "Babile (ECAB 0247)",
         "research_centre": "Haramaya University",
@@ -12815,7 +12815,7 @@
       "sort_order": 758,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "release_year": 2012,
         "official_name": "Hundane",
         "research_centre": "Haramaya University",
@@ -12831,7 +12831,7 @@
       "sort_order": 759,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "release_year": 1990,
         "official_name": "Awash-1",
         "research_centre": "MARC/EIAR",
@@ -12847,7 +12847,7 @@
       "sort_order": 760,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/764/",
         "release_date": "1998-01-01",
@@ -12866,7 +12866,7 @@
       "sort_order": 761,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/765/",
         "release_date": "2005-01-01",
@@ -12885,7 +12885,7 @@
       "sort_order": 762,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/767/",
         "release_date": "1974-01-01",
@@ -12904,7 +12904,7 @@
       "sort_order": 763,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/768/",
         "release_date": "1997-01-01",
@@ -12923,7 +12923,7 @@
       "sort_order": 764,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "release_year": 1977,
         "official_name": "Gofta",
         "research_centre": "HU",
@@ -12939,7 +12939,7 @@
       "sort_order": 765,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "release_year": 1997,
         "official_name": "Ayenew",
         "research_centre": "HU",
@@ -12955,7 +12955,7 @@
       "sort_order": 766,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/771/",
         "release_date": "1997-01-01",
@@ -12974,7 +12974,7 @@
       "sort_order": 767,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/772/",
         "release_date": "1997-01-01",
@@ -12993,7 +12993,7 @@
       "sort_order": 768,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/773/",
         "release_date": "1998-01-01",
@@ -13496,7 +13496,7 @@
       "sort_order": 794,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/821/",
         "release_date": "2013-11-11",
@@ -13514,7 +13514,7 @@
       "sort_order": 795,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/822/",
         "release_date": "2013-01-01",
@@ -13532,7 +13532,7 @@
       "sort_order": 796,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/823/",
         "release_date": "2008-01-01",
@@ -13550,7 +13550,7 @@
       "sort_order": 797,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/824/",
         "release_date": "2013-01-11",
@@ -13623,7 +13623,7 @@
       "sort_order": 801,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/829/",
         "release_date": "2014-01-01",
@@ -13642,7 +13642,7 @@
       "sort_order": 802,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/830/",
         "release_date": "2014-01-01",
@@ -14002,7 +14002,7 @@
       "sort_order": 821,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/854/",
@@ -14019,7 +14019,7 @@
       "sort_order": 822,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "release_year": 2023,
         "official_name": "Gishen (Acc204669-1)",
         "certification_status": "CERTIFIED"
@@ -14032,7 +14032,7 @@
       "sort_order": 823,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/856/",
@@ -14049,7 +14049,7 @@
       "sort_order": 824,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/857/",
@@ -14135,7 +14135,7 @@
       "sort_order": 829,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/862/",
         "release_date": "2023-01-01",
@@ -14153,7 +14153,7 @@
       "sort_order": 830,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/863/",
         "release_date": "2023-01-01",
@@ -14171,7 +14171,7 @@
       "sort_order": 831,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/864/",
         "release_date": "2023-02-02",
@@ -14556,7 +14556,7 @@
       "sort_order": 852,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/889/",
         "release_date": "2003-01-01",
@@ -14575,7 +14575,7 @@
       "sort_order": 853,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_HARICOT_BEAN",
+        "crop": "CROP_COMMON_BEAN",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/891/",
         "release_date": "2005-01-01",
@@ -14688,7 +14688,7 @@
       "sort_order": 859,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/900/",
@@ -14705,7 +14705,7 @@
       "sort_order": 860,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/901/",
@@ -14722,7 +14722,7 @@
       "sort_order": 861,
       "display_i18n": {},
       "attributes": {
-        "crop": "food_barley",
+        "crop": "CROP_BARLEY",
         "release_year": 2023,
         "official_name": "Fetenech (GNT1808)",
         "certification_status": "CERTIFIED"

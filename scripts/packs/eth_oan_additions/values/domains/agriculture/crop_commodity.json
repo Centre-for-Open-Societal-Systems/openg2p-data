@@ -42,7 +42,7 @@
       "display_i18n": {},
       "attributes": {
         "es_code": "102",
-        "category": "CROPCAT_FORAGE_PASTURE",
+        "category": "CROPCAT_OTHER",
         "known_for": "Forage",
         "description": "Medicago sativa",
         "scientific_name": "Medicago sativa L.",
@@ -80,21 +80,6 @@
       }
     },
     {
-      "value_id": "food_barley",
-      "value_code": "food_barley",
-      "value_display": "Food Barley",
-      "sort_order": 127,
-      "attributes": {
-        "es_code": "4",
-        "category": "CROPCAT_CEREAL",
-        "known_for": "The crop is now grown worldwide with  greater concentration in temperate areas and high altitudes of the  tropics and subtropics",
-        "description": "Hordeum vulgare",
-        "isolation_distance": 0,
-        "certification_status": "CERTIFIED",
-        "num_field_inspection_needed": 0
-      }
-    },
-    {
       "value_id": "tea",
       "value_code": "tea",
       "value_display": "Tea",
@@ -114,21 +99,6 @@
         "category": "vegetables",
         "known_for": "Spice",
         "description": "Nigella sativa",
-        "isolation_distance": 0,
-        "certification_status": "CERTIFIED",
-        "num_field_inspection_needed": 0
-      }
-    },
-    {
-      "value_id": "malt",
-      "value_code": "malt",
-      "value_display": "Malt Barley (primary commodity)",
-      "sort_order": 131,
-      "attributes": {
-        "es_code": "5",
-        "category": "CROPCAT_CEREAL",
-        "known_for": "The major (90%) raw material for beer  production. Characterized as two-rowed and six rowed barley in  which only the middle spiklet of each three produces seed, the other  two being sterile or male",
-        "description": "Hordeum distichon",
         "isolation_distance": 0,
         "certification_status": "CERTIFIED",
         "num_field_inspection_needed": 0
