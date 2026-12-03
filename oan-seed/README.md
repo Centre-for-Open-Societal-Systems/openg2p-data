@@ -6,8 +6,10 @@ deployment. Loading only creates records that are missing.
 
 | Directory | Service | Holds |
 |---|---|---|
-| [`a2c/`](a2c) | OAN A2C | Banks, loan products, status stages, terms, users and their bank permissions |
-| [`grievance/`](grievance) | OAN Grievance Service | Administrative areas, departments, categories, types, routing, SLAs, providers, users |
+| [`a2c-master/`](a2c-master) | OAN A2C (master) | Country-specific taxonomy (`A2C Term`, `A2C Term Category`, `A2C Term Tag`), roles, workflows, custom fields, property setters, notifications, IAM service |
+| [`a2c-demo/`](a2c-demo) | OAN A2C (demo) | Sample participating banks, loan products, status stages, term relationships, attribute lookups, demo users and their bank permissions |
+| [`grievance-master/`](grievance-master) | OAN Grievance Service (master) | Administrative areas, departments, categories, types, routing, SLAs, positions, roles, workflows, settings |
+| [`grievance-demo/`](grievance-demo) | OAN Grievance Service (demo) | Demo users and sample service providers |
 
 Each directory has a `manifest.json` (load order and Single DocTypes), `data/<DocType>.json`
 with one record per line, and, where a service has attachments, `files/{public,private}`.

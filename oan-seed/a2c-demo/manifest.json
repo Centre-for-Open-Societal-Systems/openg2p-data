@@ -1,0 +1,25 @@
+{
+ "order": [
+  "User",
+  "File",
+  "A2C Participating Bank",
+  "A2C Loan Status Stage",
+  "A2C Loan Product",
+  "A2C Loan Product Lookup",
+  "A2C Loan Product Attribute Lookup",
+  "A2C Term Relationship",
+  "User Permission"
+ ],
+ "singles": [],
+ "files": {
+  "User": "User.json",
+  "File": "File.json",
+  "A2C Participating Bank": "A2C_Participating_Bank.json",
+  "A2C Loan Status Stage": "A2C_Loan_Status_Stage.json",
+  "A2C Loan Product": "A2C_Loan_Product.json",
+  "A2C Loan Product Lookup": "A2C_Loan_Product_Lookup.json",
+  "A2C Loan Product Attribute Lookup": "A2C_Loan_Product_Attribute_Lookup.json",
+  "A2C Term Relationship": "A2C_Term_Relationship.json",
+  "User Permission": "User_Permission.json"
+ }
+}
