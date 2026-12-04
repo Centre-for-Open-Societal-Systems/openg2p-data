@@ -254,7 +254,7 @@
       "is_psnp_user": true,
       "is_farmer": false,
       "income_sources": [
-        "SOI_GOVERNMENT_NGO_SUPPORT"
+        "gov_ngo"
       ],
       "identity_document_type": "FAYDA",
       "phone_type": "primary"
@@ -317,7 +317,7 @@
     "lands": [
       {
         "land_ref": "L1",
-        "land_ownership_type": "CROP_SHARE",
+        "land_ownership_type": "crop_share",
         "land_size": 1.75,
         "unit": "HECTARE",
         "soil_fertility": "SF_LOW",
@@ -557,7 +557,7 @@
     "lands": [
       {
         "land_ref": "L1",
-        "land_ownership_type": "CROP_SHARE",
+        "land_ownership_type": "crop_share",
         "land_size": 2.0,
         "unit": "HECTARE",
         "soil_fertility": "SF_LOW",
@@ -808,7 +808,7 @@
       "is_psnp_user": true,
       "is_farmer": false,
       "income_sources": [
-        "SOI_GOVERNMENT_NGO_SUPPORT"
+        "gov_ngo"
       ],
       "identity_document_type": "FAYDA",
       "phone_type": "primary"
@@ -854,7 +854,7 @@
       },
       {
         "land_ref": "L2",
-        "land_ownership_type": "CROP_SHARE",
+        "land_ownership_type": "crop_share",
         "land_size": 1.5,
         "unit": "HECTARE",
         "soil_fertility": "SF_LOW",
@@ -1144,7 +1144,7 @@
     "lands": [
       {
         "land_ref": "L1",
-        "land_ownership_type": "CROP_SHARE",
+        "land_ownership_type": "crop_share",
         "land_size": 2.75,
         "unit": "HECTARE",
         "soil_fertility": "SF_LOW",

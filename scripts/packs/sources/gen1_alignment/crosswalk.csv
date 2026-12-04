@@ -151,29 +151,29 @@ CROP_COMMODITY,07 Crops,,,CROP_OAT,CROP_OAT,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_PIGEON_PEA,CROP_PIGEON_PEA,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_ALFALFA,CROP_ALFALFA,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_BRACHIARIA,CROP_BRACHIARIA,KEEP (Gen2 only)
-LIVESTOCK_DISEASE,08 Illness types,69,fmd,LIVESTOCK_DISEASE_FMD,fmd,ADD (no exact name in Gen2)
-LIVESTOCK_DISEASE,08 Illness types,70,cbpp,LIVESTOCK_DISEASE_CBPP,cbpp,ADD (no exact name in Gen2)
-LIVESTOCK_DISEASE,08 Illness types,71,lsd,LIVESTOCK_DISEASE_LSD,lsd,ADD (no exact name in Gen2)
+LIVESTOCK_DISEASE,08 Illness types,69,fmd,LIVESTOCK_DISEASE_FMD,fmd,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,70,cbpp,LIVESTOCK_DISEASE_CBPP,cbpp,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,71,lsd,LIVESTOCK_DISEASE_LSD,lsd,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LIVESTOCK_DISEASE,08 Illness types,72,anthrax,LIVESTOCK_DISEASE_ANTHRAX,anthrax,RENAME CODE (Gen2 takes the Gen1 code)
 LIVESTOCK_DISEASE,08 Illness types,73,blackleg,LIVESTOCK_DISEASE_BLACKLEG,blackleg,RENAME CODE (Gen2 takes the Gen1 code)
 LIVESTOCK_DISEASE,08 Illness types,74,bovine_pasteurellosis,,bovine_pasteurellosis,ADD
-LIVESTOCK_DISEASE,08 Illness types,75,bovine_tuberculosis,LIVESTOCK_DISEASE_BOVINE_TB,bovine_tuberculosis,RENAME CODE (Gen2 takes the Gen1 code)
+LIVESTOCK_DISEASE,08 Illness types,75,bovine_tuberculosis,LIVESTOCK_DISEASE_BOVINE_TB,bovine_tuberculosis,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LIVESTOCK_DISEASE,08 Illness types,76,mastitis,LIVESTOCK_DISEASE_MASTITIS,mastitis,RENAME CODE (Gen2 takes the Gen1 code)
 LIVESTOCK_DISEASE,08 Illness types,77,heart_water,,heart_water,ADD
-LIVESTOCK_DISEASE,08 Illness types,78,endoparasitosis,LIVESTOCK_DISEASE_INTERNAL_PARASITES,endoparasitosis,ADD (no exact name in Gen2)
-LIVESTOCK_DISEASE,08 Illness types,79,ectoparasitosis,LIVESTOCK_DISEASE_EXTERNAL_PARASITES,ectoparasitosis,ADD (no exact name in Gen2)
-LIVESTOCK_DISEASE,08 Illness types,80,ppr,LIVESTOCK_DISEASE_PPR,ppr,ADD (no exact name in Gen2)
-LIVESTOCK_DISEASE,08 Illness types,81,sgp,LIVESTOCK_DISEASE_SHEEP_GOAT_POX,sgp,ADD (no exact name in Gen2)
-LIVESTOCK_DISEASE,08 Illness types,82,ccpp,LIVESTOCK_DISEASE_CCPP,ccpp,ADD (no exact name in Gen2)
+LIVESTOCK_DISEASE,08 Illness types,78,endoparasitosis,LIVESTOCK_DISEASE_INTERNAL_PARASITES,endoparasitosis,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,79,ectoparasitosis,LIVESTOCK_DISEASE_EXTERNAL_PARASITES,ectoparasitosis,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,80,ppr,LIVESTOCK_DISEASE_PPR,ppr,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,81,sgp,LIVESTOCK_DISEASE_SHEEP_GOAT_POX,sgp,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,82,ccpp,LIVESTOCK_DISEASE_CCPP,ccpp,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LIVESTOCK_DISEASE,08 Illness types,83,orf,,orf,ADD
-LIVESTOCK_DISEASE,08 Illness types,84,foot_rot,LIVESTOCK_DISEASE_FOOT_ROT,foot_rot,ADD (no exact name in Gen2)
+LIVESTOCK_DISEASE,08 Illness types,84,foot_rot,LIVESTOCK_DISEASE_FOOT_ROT,foot_rot,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LIVESTOCK_DISEASE,08 Illness types,85,ovine_pasteurellosis,,ovine_pasteurellosis,ADD
 LIVESTOCK_DISEASE,08 Illness types,86,brucellosis,LIVESTOCK_DISEASE_BRUCELLOSIS,brucellosis,RENAME CODE (Gen2 takes the Gen1 code)
 LIVESTOCK_DISEASE,08 Illness types,87,fasciolosis,,fasciolosis,ADD
 LIVESTOCK_DISEASE,08 Illness types,88,trypanosomiasis,LIVESTOCK_DISEASE_TRYPANOSOMIASIS,trypanosomiasis,RENAME CODE (Gen2 takes the Gen1 code)
 LIVESTOCK_DISEASE,08 Illness types,89,camel_pox,LIVESTOCK_DISEASE_CAMEL_POX,camel_pox,RENAME CODE (Gen2 takes the Gen1 code)
 LIVESTOCK_DISEASE,08 Illness types,90,camel_mange,,camel_mange,ADD
-LIVESTOCK_DISEASE,08 Illness types,91,african_horse_sickness,LIVESTOCK_DISEASE_AFRICAN_HORSE_SICKNESS,african_horse_sickness,ADD (no exact name in Gen2)
+LIVESTOCK_DISEASE,08 Illness types,91,african_horse_sickness,LIVESTOCK_DISEASE_AFRICAN_HORSE_SICKNESS,african_horse_sickness,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LIVESTOCK_DISEASE,08 Illness types,92,strangles,,strangles,ADD
 LIVESTOCK_DISEASE,08 Illness types,93,epizootic_lymphangitis,,epizootic_lymphangitis,ADD
 LIVESTOCK_DISEASE,08 Illness types,94,colic,,colic,ADD
@@ -285,10 +285,10 @@ FINANCE_ACCESS_TYPE,11 Finance access,1,loan,LOAN,loan,RENAME CODE AND NAME (Gen
 FINANCE_ACCESS_TYPE,11 Finance access,2,insurance,INSURANCE,insurance,RENAME CODE (Gen2 takes the Gen1 code)
 FINANCE_ACCESS_TYPE,11 Finance access,3,saving,SAVING,saving,RENAME CODE (Gen2 takes the Gen1 code)
 FINANCE_ACCESS_TYPE,11 Finance access,4,digital_banking,DIGITAL_BANKING,digital_banking,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
-SOURCE_OF_INCOME,12 Household income,1,crop,SOI_CROP_PRODUCTION,crop,RENAME CODE (Gen2 takes the Gen1 code)
-SOURCE_OF_INCOME,12 Household income,2,livestock,SOI_LIVESTOCK_PRODUCTION,livestock,RENAME CODE (Gen2 takes the Gen1 code)
-SOURCE_OF_INCOME,12 Household income,3,gov_ngo,SOI_GOVERNMENT_NGO_SUPPORT,gov_ngo,ADD (no exact name in Gen2)
-SOURCE_OF_INCOME,12 Household income,4,other,SOI_OTHERS,other,ADD (no exact name in Gen2)
+SOURCE_OF_INCOME,12 Household income,1,crop,SOI_CROP_PRODUCTION,crop,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+SOURCE_OF_INCOME,12 Household income,2,livestock,SOI_LIVESTOCK_PRODUCTION,livestock,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+SOURCE_OF_INCOME,12 Household income,3,gov_ngo,SOI_GOVERNMENT_NGO_SUPPORT,gov_ngo,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+SOURCE_OF_INCOME,12 Household income,4,other,SOI_OTHERS,other,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 SOURCE_OF_INCOME,12 Household income,5,shop,,shop,ADD
 WATER_SOURCE,13 Water sources,1,rainfall,WS_RAINFED,rainfall,RENAME CODE (Gen2 takes the Gen1 code)
 WATER_SOURCE,13 Water sources,2,irrigation_ground,WS_IRRIGATION_GROUND,irrigation_ground,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
@@ -299,17 +299,17 @@ WATER_SOURCE,13 Water sources,6,surface_water,WS_SURFACE_WATER,surface_water,REN
 LANGUAGE,14 Languages,1,Amharic,AMHARIC,Amharic,RENAME CODE (Gen2 takes the Gen1 code)
 LANGUAGE,14 Languages,2,Afaan Oromoo,AFAAN_OROMO,Afaan Oromoo,RENAME CODE (Gen2 takes the Gen1 code)
 LANGUAGE,14 Languages,3,Tigrinya,TIGRINYA,Tigrinya,RENAME CODE (Gen2 takes the Gen1 code)
-LANGUAGE,14 Languages,4,Sidamo,SIDAAMU_AFOO,Sidamo,ADD (no exact name in Gen2)
+LANGUAGE,14 Languages,4,Sidamo,SIDAAMU_AFOO,Sidamo,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LANGUAGE,14 Languages,5,Afar,AFAR,Afar,RENAME CODE (Gen2 takes the Gen1 code)
 LANGUAGE,14 Languages,6,Somali,SOMALI,Somali,RENAME CODE (Gen2 takes the Gen1 code)
-LANGUAGE,14 Languages,7,Gurage,GURAGIGNA,Gurage,ADD (no exact name in Gen2)
+LANGUAGE,14 Languages,7,Gurage,GURAGIGNA,Gurage,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LANGUAGE,14 Languages,8,Wolaytta,WOLAYTTA,Wolaytta,RENAME CODE (Gen2 takes the Gen1 code)
-LANGUAGE,14 Languages,9,Hadiyya,HADIYYISA,Hadiyya,ADD (no exact name in Gen2)
+LANGUAGE,14 Languages,9,Hadiyya,HADIYYISA,Hadiyya,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LANGUAGE,14 Languages,10,Gedeo,GEDEO,Gedeo,RENAME CODE (Gen2 takes the Gen1 code)
 LANGUAGE,14 Languages,11,Gamo,GAMO,Gamo,RENAME CODE (Gen2 takes the Gen1 code)
 LANGUAGE,14 Languages,12,Silte,SILTE,Silte,RENAME CODE (Gen2 takes the Gen1 code)
-LANGUAGE,14 Languages,13,Kafa,KAFI_NOONOO,Kafa,ADD (no exact name in Gen2)
-LANGUAGE,14 Languages,14,Other,OTHER,Other,ADD (no exact name in Gen2)
+LANGUAGE,14 Languages,13,Kafa,KAFI_NOONOO,Kafa,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LANGUAGE,14 Languages,14,Other,OTHER,Other,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 PRIMARY_COOPERATIVE,16 Primary cooperatives,1,Wegahita,,Wegahita,ADD
 PRIMARY_COOPERATIVE,16 Primary cooperatives,2,Hiwet,,Hiwet,ADD
 PRIMARY_COOPERATIVE,16 Primary cooperatives,3,H/Genet,,H/Genet,ADD
@@ -10426,23 +10426,23 @@ GENDER,18 Genders,3,Male,MALE,Male,RENAME CODE (Gen2 takes the Gen1 code)
 GENDER,18 Genders,4,Female,FEMALE,Female,RENAME CODE (Gen2 takes the Gen1 code)
 GENDER,18 Genders,,,OTHER,OTHER,KEEP (Gen2 only)
 GENDER,18 Genders,,,UNKNOWN,UNKNOWN,KEEP (Gen2 only)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,1,Head,SELF,Head,ADD (no exact name in Gen2)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,7,Wife - Head,SPOUSE,Wife - Head,ADD (no exact name in Gen2)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,8,Husband - Head,SPOUSE,Husband - Head,ADD (no exact name in Gen2)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,9,Son,CHILD,Son,ADD (no exact name in Gen2)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,10,Daughter,CHILD,Daughter,ADD (no exact name in Gen2)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,11,Other,OTHER_RELATIVE,Other,ADD (no exact name in Gen2)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,,,SPOUSE,SPOUSE,KEEP (Gen2 only)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,,,CHILD,CHILD,KEEP (Gen2 only)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,1,Head,SELF,Head,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,7,Wife - Head,SPOUSE,Wife - Head,SPLIT BY GENDER (Gen2 SPOUSE is removed; Gen1 records it by gender)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,8,Husband - Head,SPOUSE,Husband - Head,SPLIT BY GENDER (Gen2 SPOUSE is removed; Gen1 records it by gender)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,9,Son,CHILD,Son,SPLIT BY GENDER (Gen2 CHILD is removed; Gen1 records it by gender)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,10,Daughter,CHILD,Daughter,SPLIT BY GENDER (Gen2 CHILD is removed; Gen1 records it by gender)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,11,Other,OTHER_RELATIVE,Other,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,,,SPOUSE,,REMOVE (split by gender into the Gen1 values)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,,,CHILD,,REMOVE (split by gender into the Gen1 values)
 RELATIONSHIP_TO_HEAD,19 Membership kinds,,,PARENT,PARENT,KEEP (Gen2 only)
 RELATIONSHIP_TO_HEAD,19 Membership kinds,,,SIBLING,SIBLING,KEEP (Gen2 only)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,,,OTHER_RELATIVE,OTHER_RELATIVE,KEEP (Gen2 only)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,,,OTHER_RELATIVE,Other,MERGED INTO Other
 RELATIONSHIP_TO_HEAD,19 Membership kinds,,,NON_RELATIVE,NON_RELATIVE,KEEP (Gen2 only)
 SUBJECT_ID_TYPE,20 ID types,5,UID,,UID,ADD
 SUBJECT_ID_TYPE,20 ID types,6,RID,,RID,ADD
 SUBJECT_ID_TYPE,20 ID types,7,Farmer ODK ACK ID,,Farmer ODK ACK ID,ADD
 SUBJECT_ID_TYPE,20 ID types,8,Member ODK ACK ID,,Member ODK ACK ID,ADD
-SUBJECT_ID_TYPE,20 ID types,9,FAN,FAYDA_FAN,FAN,ADD (no exact name in Gen2)
+SUBJECT_ID_TYPE,20 ID types,9,FAN,FAYDA_FAN,FAN,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 SUBJECT_ID_TYPE,20 ID types,10,Mavuno Farmer ID,,Mavuno Farmer ID,ADD
 SUBJECT_ID_TYPE,20 ID types,11,PSUT,,PSUT,ADD
 SUBJECT_ID_TYPE,20 ID types,,,FARMER_ID,FARMER_ID,KEEP (Gen2 only)
@@ -10456,8 +10456,8 @@ VERIFICATION_STATUS,21 Fixed choices,14,valid,,valid,ADD
 VERIFICATION_STATUS,21 Fixed choices,15,invalid,,invalid,ADD
 OWNERSHIP_TYPE,21 Fixed choices,16,owner,OWNER,owner,RENAME CODE (Gen2 takes the Gen1 code)
 OWNERSHIP_TYPE,21 Fixed choices,17,tenant,TENANT,tenant,RENAME CODE (Gen2 takes the Gen1 code)
-OWNERSHIP_TYPE,21 Fixed choices,18,crop_share,CROP_SHARING,crop_share,RENAME CODE (Gen2 takes the Gen1 code)
-OWNERSHIP_TYPE,21 Fixed choices,19,family_gift,FAMILY_GIFT,family_gift,RENAME CODE (Gen2 takes the Gen1 code)
+OWNERSHIP_TYPE,21 Fixed choices,18,crop_share,CROP_SHARING,crop_share,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+OWNERSHIP_TYPE,21 Fixed choices,19,family_gift,FAMILY_GIFT,family_gift,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 YES_NO,21 Fixed choices,20,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,21,no,,no,SAME CODE ALREADY PLANNED
 PHONE_NUMBER_TYPE,21 Fixed choices,22,primary,PRIMARY,primary,RENAME CODE (Gen2 takes the Gen1 code)
@@ -10546,7 +10546,7 @@ EDUCATION_LEVEL,21 Fixed choices,,,SECONDARY,SECONDARY,KEEP (Gen2 only)
 EDUCATION_LEVEL,21 Fixed choices,,,TERTIARY,TERTIARY,KEEP (Gen2 only)
 FARMING_TYPE,21 Fixed choices,,,AQUACULTURE,AQUACULTURE,KEEP (Gen2 only)
 FARMING_TYPE,21 Fixed choices,,,AGROFORESTRY,AGROFORESTRY,KEEP (Gen2 only)
-LAND_OWNERSHIP_TYPE,21 Fixed choices,,,CROP_SHARE,CROP_SHARE,KEEP (Gen2 only)
+LAND_OWNERSHIP_TYPE,21 Fixed choices,,,CROP_SHARE,crop_share,MERGED INTO crop_share
 MARITAL_STATUS,21 Fixed choices,,,SEPARATED,SEPARATED,KEEP (Gen2 only)
 MARITAL_STATUS,21 Fixed choices,,,UNKNOWN,UNKNOWN,KEEP (Gen2 only)
 VERIFICATION_STATUS,21 Fixed choices,,,VERIFIED,VERIFIED,KEEP (Gen2 only)
@@ -32172,7 +32172,7 @@ INFESTATION_AGENT,08 Illness types,67,coffee_wilt_disease,,coffee_wilt_disease,A
 INFESTATION_AGENT,08 Illness types,68,birds_eye_spot,,birds_eye_spot,ADD
 LAND_OWNERSHIP_TYPE,21 Fixed choices,16,owner,OWNER,owner,RENAME CODE (Gen2 takes the Gen1 code)
 LAND_OWNERSHIP_TYPE,21 Fixed choices,17,tenant,TENANT,tenant,RENAME CODE (Gen2 takes the Gen1 code)
-LAND_OWNERSHIP_TYPE,21 Fixed choices,18,crop_share,CROP_SHARE,crop_share,ADD (no exact name in Gen2)
+LAND_OWNERSHIP_TYPE,21 Fixed choices,18,crop_share,CROP_SHARE,crop_share,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LAND_OWNERSHIP_TYPE,21 Fixed choices,19,family_gift,,family_gift,ADD
 IRRIGATION_METHOD,21 Fixed choices,64,pump,,pump,ADD
 IRRIGATION_METHOD,21 Fixed choices,65,canal,,canal,ADD

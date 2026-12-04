@@ -398,12 +398,19 @@ def check_samples(pack_dir, r, geo_ids):
     if not os.path.isdir(d):
         return
     lists = {}
+    # The head's relationship is the value with the head_of_household role (ETH-OAN: Head);
+    # a pack whose list carries no role names the head SELF.
+    head_values = set()
     cl = os.path.join(pack_dir, "codelists")
     if os.path.isdir(cl):
         for fn in os.listdir(cl):
             if fn.endswith(".json"):
                 doc = read_json(os.path.join(cl, fn))
                 lists[doc.get("attribute_id")] = {v.get("value_id") for v in doc.get("values", [])}
+                if doc.get("attribute_id") == "RELATIONSHIP_TO_HEAD":
+                    head_values = {v.get("value_id") for v in doc.get("values", [])
+                                   if "head_of_household" in (v.get("roles") or [])}
+    head_values = head_values or {"SELF"}
 
     data = {}
     for kind in ("individuals", "households"):
@@ -496,9 +503,9 @@ def check_samples(pack_dir, r, geo_ids):
         if head.get("household_id") != h.get("household_id"):
             r.error(f"household {h.get('household_id')} is headed by someone in "
                     f"another household")
-        if head.get("relationship_to_head") != "SELF":
+        if head.get("relationship_to_head") not in head_values:
             r.error(f"the head of {h.get('household_id')} is recorded as "
-                    f"{head.get('relationship_to_head')}, not SELF")
+                    f"{head.get('relationship_to_head')}, not {' or '.join(sorted(head_values))}")
         # headship_type must agree with the head's gender, or every gender
         # breakdown of headship disagrees with the underlying people
         # ETH-OAN keeps Gen1's gender codes (Male, Female); the other packs use MALE, FEMALE.

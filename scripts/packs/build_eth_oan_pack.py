@@ -21,7 +21,8 @@ What is taken from where
   Ethiopia packs describe a farmer the same way. Lists only the farmer
   registry needs are added from eth_oan_additions/ and never replace a base
   list. eth_oan_additions/values/ adds values to a base list, never replacing
-  one: SELF, which carries the head_of_household role the contract requires.
+  one: Head, Gen1's head of household, which carries the head_of_household
+  role the contract requires.
   eth_oan_additions/attributes/ adds per-value `attributes`, and the
   `attribute_schema` describing them, to a base list, never replacing a value:
   LIVESTOCK_SPECIES says per species whether an animal carries an ear tag and
@@ -41,8 +42,8 @@ What is taken from where
   An attributes/ schema may extend the base list's (more fields), never drop
   one of its fields.
   eth_oan_additions/displays/ sets the shown name of base-list values where
-  OpenAgriNet's wording differs (SUBJECT_ID_TYPE FAYDA_FAN reads "Fayda FAN
-  ID", as in the registries' field labels). Each file is {"values": {value_id:
+  OpenAgriNet's wording differs (EDUCATION_LEVEL basic reads "Basic
+  education"). Each file is {"values": {value_id:
   value_display}}; the build stops if a named value is missing. `ETH` keeps its
   own wording. Kebele moves out of address.json's sub_levels, because here it
   is a level.
@@ -334,6 +335,16 @@ def apply_removals(out):
                         raise SystemExit(f"{doc['attribute_id']} {v['value_id']} still points at removed {target} {x}")
 
 
+# The sample people's relationship in Gen1's terms, where it is no recode: the
+# head is Head (the value carrying the head_of_household role; ETH has none and
+# the base samples say SELF), and Gen1 records a spouse or child by gender.
+SAMPLE_RELATIONSHIP = {
+    "SELF": "Head",
+    "SPOUSE": {"Male": "Husband - Head", "Female": "Wife - Head"},
+    "CHILD": {"Male": "Son", "Female": "Daughter"},
+}
+
+
 def recode_samples(out, renames):
     """Coded fields of the sample people follow the recodes of their own list."""
     import sys
@@ -361,6 +372,14 @@ def recode_samples(out, renames):
         path = os.path.join(out, "samples", name)
         if os.path.exists(path):
             write_json(path, rewrite(read_json(path), flat[name]))
+    path = os.path.join(out, "samples", "individuals.json")
+    if os.path.exists(path):
+        people = read_json(path)
+        for person in people:
+            moves = SAMPLE_RELATIONSHIP.get(person.get("relationship_to_head"))
+            if moves:
+                person["relationship_to_head"] = moves if isinstance(moves, str) else moves[person["gender"]]
+        write_json(path, people)
 
 
 def apply_displays(out):

@@ -27,9 +27,9 @@
       "display_i18n": {}
     },
     {
-      "value_id": "LANG_SIDAAMU_AFOO",
-      "value_code": "SIDAAMU_AFOO",
-      "value_display": "Sidaamu Afoo (Sidamo)",
+      "value_id": "Sidamo",
+      "value_code": "Sidamo",
+      "value_display": "Sidamo",
       "sort_order": 4,
       "display_i18n": {}
     },
@@ -48,9 +48,9 @@
       "display_i18n": {}
     },
     {
-      "value_id": "LANG_GURAGIGNA",
-      "value_code": "GURAGIGNA",
-      "value_display": "Guragigna (Gurage)",
+      "value_id": "Gurage",
+      "value_code": "Gurage",
+      "value_display": "Gurage",
       "sort_order": 7,
       "display_i18n": {}
     },
@@ -62,9 +62,9 @@
       "display_i18n": {}
     },
     {
-      "value_id": "LANG_HADIYYISA",
-      "value_code": "HADIYYISA",
-      "value_display": "Hadiyyisa (Hadiyya)",
+      "value_id": "Hadiyya",
+      "value_code": "Hadiyya",
+      "value_display": "Hadiyya",
       "sort_order": 9,
       "display_i18n": {}
     },
@@ -90,48 +90,18 @@
       "display_i18n": {}
     },
     {
-      "value_id": "LANG_KAFI_NOONOO",
-      "value_code": "KAFI_NOONOO",
-      "value_display": "Kafi Noonoo (Kafa)",
-      "sort_order": 13,
-      "display_i18n": {}
-    },
-    {
-      "value_id": "LANG_OTHER",
-      "value_code": "OTHER",
-      "value_display": "Other language",
-      "sort_order": 14,
-      "display_i18n": {}
-    },
-    {
-      "value_id": "Gurage",
-      "value_code": "Gurage",
-      "value_display": "Gurage",
-      "sort_order": 15
-    },
-    {
-      "value_id": "Hadiyya",
-      "value_code": "Hadiyya",
-      "value_display": "Hadiyya",
-      "sort_order": 16
-    },
-    {
       "value_id": "Kafa",
       "value_code": "Kafa",
       "value_display": "Kafa",
-      "sort_order": 17
+      "sort_order": 13,
+      "display_i18n": {}
     },
     {
       "value_id": "Other",
       "value_code": "Other",
       "value_display": "Other Languages",
-      "sort_order": 18
-    },
-    {
-      "value_id": "Sidamo",
-      "value_code": "Sidamo",
-      "value_display": "Sidamo",
-      "sort_order": 19
+      "sort_order": 14,
+      "display_i18n": {}
     }
   ]
 }

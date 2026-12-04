@@ -2,11 +2,23 @@
   "values": {
     "SOI_CROP_PRODUCTION": {
       "value_id": "crop",
-      "value_code": "crop"
+      "value_code": "crop",
+      "value_display": "Crop Production"
+    },
+    "SOI_GOVERNMENT_NGO_SUPPORT": {
+      "value_id": "gov_ngo",
+      "value_code": "gov_ngo",
+      "value_display": "Government/ NGO support"
     },
     "SOI_LIVESTOCK_PRODUCTION": {
       "value_id": "livestock",
-      "value_code": "livestock"
+      "value_code": "livestock",
+      "value_display": "Livestock Production"
+    },
+    "SOI_OTHERS": {
+      "value_id": "other",
+      "value_code": "other",
+      "value_display": "Others"
     }
   }
 }

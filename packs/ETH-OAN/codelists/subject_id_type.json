@@ -5,9 +5,9 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "FAYDA_FAN",
-      "value_code": "FAYDA_FAN",
-      "value_display": "Fayda FAN ID",
+      "value_id": "FAN",
+      "value_code": "FAN",
+      "value_display": "FAN",
       "sort_order": 1,
       "display_i18n": {}
     },
@@ -53,12 +53,6 @@
       "value_code": "PSUT",
       "value_display": "PSUT",
       "sort_order": 8
-    },
-    {
-      "value_id": "FAN",
-      "value_code": "FAN",
-      "value_display": "FAN",
-      "sort_order": 9
     }
   ]
 }

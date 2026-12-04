@@ -1,5 +1,10 @@
 {
   "values": {
+    "CROP_SHARE": {
+      "value_id": "crop_share",
+      "value_code": "crop_share",
+      "value_display": "Crop Sharing"
+    },
     "OWNER": {
       "value_id": "owner",
       "value_code": "owner"
