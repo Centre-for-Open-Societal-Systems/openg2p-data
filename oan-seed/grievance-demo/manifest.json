@@ -1,0 +1,11 @@
+{
+ "order": [
+  "User",
+  "Grievance Service Provider"
+ ],
+ "singles": [],
+ "files": {
+  "User": "User.json",
+  "Grievance Service Provider": "Grievance_Service_Provider.json"
+ }
+}
