@@ -259,7 +259,7 @@
     {
       "value_id": "finger_millet",
       "value_code": "finger_millet",
-      "value_display": "Finger millet",
+      "value_display": "Finger Millet",
       "sort_order": 11,
       "display_i18n": {
         "am": "ዳጉሳ"
@@ -312,7 +312,7 @@
     {
       "value_id": "maize",
       "value_code": "maize",
-      "value_display": "Maize",
+      "value_display": "Maize (Corn)",
       "sort_order": 14,
       "display_i18n": {
         "am": "በቆሎ"
@@ -352,7 +352,7 @@
     {
       "value_id": "faba_bean",
       "value_code": "faba_bean",
-      "value_display": "Faba bean",
+      "value_display": "Faba Bean",
       "sort_order": 16,
       "display_i18n": {},
       "attributes": {
@@ -407,7 +407,7 @@
     {
       "value_id": "field_pea",
       "value_code": "field_pea",
-      "value_display": "Field pea",
+      "value_display": "Field Pea",
       "sort_order": 19,
       "display_i18n": {},
       "attributes": {
@@ -460,7 +460,7 @@
     {
       "value_id": "haricot_bean",
       "value_code": "haricot_bean",
-      "value_display": "Haricot bean",
+      "value_display": "Haricot Bean",
       "sort_order": 22,
       "display_i18n": {},
       "attributes": {
@@ -1319,7 +1319,7 @@
     {
       "value_id": "sweet_potato",
       "value_code": "sweet_potato",
-      "value_display": "Sweet potato",
+      "value_display": "Sweet Potato",
       "sort_order": 74,
       "display_i18n": {
         "am": "ስኳር ድንች"
@@ -1922,7 +1922,7 @@
     {
       "value_id": "black_pepper",
       "value_code": "black_pepper",
-      "value_display": "Black pepper",
+      "value_display": "Black Pepper",
       "sort_order": 109,
       "display_i18n": {},
       "attributes": {

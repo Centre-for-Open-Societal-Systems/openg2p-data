@@ -15,7 +15,8 @@
     },
     "CROP_BLACK_PEPPER": {
       "value_id": "black_pepper",
-      "value_code": "black_pepper"
+      "value_code": "black_pepper",
+      "value_display": "Black Pepper"
     },
     "CROP_CABBAGE": {
       "value_id": "cabbage",
@@ -47,7 +48,8 @@
     },
     "CROP_FABA_BEAN": {
       "value_id": "faba_bean",
-      "value_code": "faba_bean"
+      "value_code": "faba_bean",
+      "value_display": "Faba Bean"
     },
     "CROP_FENUGREEK": {
       "value_id": "fenugreek",
@@ -55,11 +57,13 @@
     },
     "CROP_FIELD_PEA": {
       "value_id": "field_pea",
-      "value_code": "field_pea"
+      "value_code": "field_pea",
+      "value_display": "Field Pea"
     },
     "CROP_FINGER_MILLET": {
       "value_id": "finger_millet",
-      "value_code": "finger_millet"
+      "value_code": "finger_millet",
+      "value_display": "Finger Millet"
     },
     "CROP_GARLIC": {
       "value_id": "garlic",
@@ -71,7 +75,8 @@
     },
     "CROP_HARICOT_BEAN": {
       "value_id": "haricot_bean",
-      "value_code": "haricot_bean"
+      "value_code": "haricot_bean",
+      "value_display": "Haricot Bean"
     },
     "CROP_KORARIMA": {
       "value_id": "korerima",
@@ -84,7 +89,8 @@
     },
     "CROP_MAIZE": {
       "value_id": "maize",
-      "value_code": "maize"
+      "value_code": "maize",
+      "value_display": "Maize (Corn)"
     },
     "CROP_MALT_BARLEY": {
       "value_id": "malt_barley",
@@ -146,7 +152,8 @@
     },
     "CROP_SWEET_POTATO": {
       "value_id": "sweet_potato",
-      "value_code": "sweet_potato"
+      "value_code": "sweet_potato",
+      "value_display": "Sweet Potato"
     },
     "CROP_TARO": {
       "value_id": "taro",
