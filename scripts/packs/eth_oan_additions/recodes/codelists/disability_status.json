@@ -1,0 +1,12 @@
+{
+  "values": {
+    "NO": {
+      "value_id": "no",
+      "value_code": "no"
+    },
+    "YES": {
+      "value_id": "yes",
+      "value_code": "yes"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "values": {
-    "BASIC": "Basic education",
-    "INTERMEDIARY": "Intermediate (middle school)"
+    "basic": "Basic education",
+    "intermediary": "Intermediate (middle school)"
   }
 }

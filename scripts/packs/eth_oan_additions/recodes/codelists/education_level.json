@@ -1,0 +1,24 @@
+{
+  "values": {
+    "BASIC": {
+      "value_id": "basic",
+      "value_code": "basic"
+    },
+    "CAN_READ_AND_WRITE": {
+      "value_id": "read_write",
+      "value_code": "read_write"
+    },
+    "HIGHER_EDUCATION": {
+      "value_id": "higher_education",
+      "value_code": "higher_education"
+    },
+    "ILLITERATE": {
+      "value_id": "illiterate",
+      "value_code": "illiterate"
+    },
+    "INTERMEDIARY": {
+      "value_id": "intermediary",
+      "value_code": "intermediary"
+    }
+  }
+}

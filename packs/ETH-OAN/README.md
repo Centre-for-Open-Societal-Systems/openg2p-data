@@ -30,9 +30,36 @@ python3 validate_pack.py ../../packs/ETH-OAN && python3 ../ci/check_pack_lists.p
 
 What `eth_oan_additions/` holds: whole lists `ETH` does not have; `values/` (values added to an
 `ETH` list); `attributes/` (fields and their values on an `ETH` list, e.g. the Ethio-Seed / MoA
-fields); `displays/` (shown names); `recodes/` (`ETH` values given another code; every reference
-follows) and `removals/` (`ETH` values this pack does not offer), both unused: a Gen1 value that
-`ETH` already has keeps `ETH`'s code, and `sources/gen1_alignment/crosswalk.csv` pairs the two. This JSON is the only source: no SQL seeds reference data.
+fields); `displays/` (shown names); `recodes/` (`ETH` values given the Gen1 code; every
+reference follows) and `removals/` (`ETH` values this pack does not offer: Spouse and Child in
+Relationship to the head).
+This JSON is the only source: no SQL seeds reference data.
+
+Gen1 rule (the OpenAgriNet farmer registry's code lists), list by list:
+- a Gen1 value whose name is exactly a Gen2 value's name (letter case aside) gives that value
+  its Gen1 code: Cereals `CROPCAT_CEREAL` is `cereals`, Mango `CROP_MANGO` is `mango`. In an
+  `ETH` list that is a `recodes/` entry; in a list of our own the file itself carries the code.
+- a Gen1 value that is the same thing as a Gen2 value under slightly different wording gives
+  that value its Gen1 code and its Gen1 name, so the list has one value, not two (reviewed
+  value by value, 4 Dec 2026): Irrigation (ground water) `WS_IRRIGATION_GROUND` is
+  Irrigation - Ground Water `irrigation_ground`, Noug `CROP_NOUG` is Nug `nug`, Crop
+  `CROP` is Crop Farming `crop_farming`. Education levels take the Gen1 code and keep their name.
+- any other Gen1 value with no exact name in Gen2 is added with its Gen1 code and name
+  (Pulses `pulses` next to Food legumes).
+- a merged value keeps its place, translations and attributes. No Gen2 value is removed, except
+  Relationship to the head's Spouse and Child: Gen1 records them by gender (Wife - Head /
+  Husband - Head, Son / Daughter), so a registry moves a stored Spouse or Child by the member's
+  gender. Other relative is Gen1's Other; Parent, Sibling and Non-relative stay.
+- Subject ID type `FAYDA_FAN` is Gen1's `FAN`; Land ownership `CROP_SHARE` is `crop_share`
+  (Crop Sharing).
+- "Gen1 name" means the name exactly as Gen1 has it, letter case and punctuation included:
+  Maize (Corn), Faba Bean, canal. Nine primary cooperatives keep their Gen1 name in Ethiopic
+  script or ending in a separator (ሰገን, Hara Wazu T/D/B/B/D-, ...); they are listed in
+  `scripts/ci/gen1_names.json` so the list check accepts exactly those names.
+
+`sources/gen1_alignment/crosswalk.csv` records, per Gen1 value, the Gen2 code before and after.
+Gen1 has two codes for Malt Barley (`malt_barley`, `malt`); the value takes `malt_barley`.
+Geography is not part of this rule yet (a separate change).
 
 `manifest.json` records the source file's SHA-256, so you can tell whether a rebuild used the
 same input.
@@ -74,14 +101,15 @@ parent's code. Compared with the source catalog:
 whether it was kept, re-minted or merged. Use it to rewrite geo ids already stored in a
 registry before you point that environment at this pack.
 
-## `SELF` in Relationship to the head
+## `Head` in Relationship to the head
 
-`ETH`'s list no longer has `SELF`, so on its own it fails `validate_pack.py`: no value carries
-the `head_of_household` role, and six samples use `SELF`. The pack contract needs one value with
-that role, so this pack adds `SELF` ("Head of household", sort order 1, role `head_of_household`) from
-[`eth_oan_additions/values/`](../../scripts/packs/eth_oan_additions/values). The farmer registry
-marks the head with Is Head, and accepts `SELF` only for that member. If `ETH` gets `SELF` back,
-the build stops and names the addition to drop.
+`ETH`'s list has no value with the `head_of_household` role, which the pack contract needs, and
+its samples call the head `SELF`. This pack adds Gen1's `Head` ("Head", sort order 1, role
+`head_of_household`) from
+[`eth_oan_additions/values/`](../../scripts/packs/eth_oan_additions/values), and the build
+writes the sample heads as `Head` (and a sample spouse or child by gender, as Gen1 does).
+`validate_pack.py` checks that a household's head holds the value with that role. The farmer
+registry marks the head with Is Head, and accepts `Head` only for that member.
 
 ## Species settings on `LIVESTOCK_SPECIES`
 
@@ -118,10 +146,9 @@ overrides it. Values without `interval_days` get no default due date.
 ## Names that differ from `ETH`
 
 A few base values are shown under OpenAgriNet's wording, so the dropdown matches the registries'
-field labels and reads as plain text in a farmer form: `SUBJECT_ID_TYPE` `FAYDA_FAN` reads "Fayda FAN
-ID", `EDUCATION_LEVEL` `BASIC` "Basic education" and `INTERMEDIARY` "Intermediate (middle school)",
-`MOBILE_PHONE_TYPE` `BASIC` "Basic phone (calls and SMS)", `LAND_OWNERSHIP_TYPE` `CROP_SHARE`
-"Sharecropper", `LIVESTOCK_SPECIES` `GOATS` "Goat" and `CAMELS` "Camel" (as the other species, and
+field labels and reads as plain text in a farmer form: `EDUCATION_LEVEL` `basic` "Basic education"
+and `intermediary` "Intermediate (middle school)", `MOBILE_PHONE_TYPE` `BASIC` "Basic phone (calls
+and SMS)", `LIVESTOCK_SPECIES` `GOATS` "Goat" and `CAMELS` "Camel" (as the other species, and
 the livestock ODK form, read). The names come from
 [`eth_oan_additions/displays/`](../../scripts/packs/eth_oan_additions/displays), one file per list
 as `{"values": {value_id: value_display}}`. The build sets only `value_display` on those values,
@@ -182,24 +209,24 @@ If the base pack's `individuals.json` is rebuilt, re-apply these dates and value
 
 | Individual | Household | Name | Sex | Age | Birth date | Relationship to head |
 | --- | --- | --- | --- | --- | --- | --- |
-| `ETH-IND-0001` | ETH-HH-001 | Berhanu Abebe | M | 42 | 1984-08-06 | SELF |
-| `ETH-IND-0002` | ETH-HH-001 | Yeshi Kebede | F | 34 | 1992-08-18 | SPOUSE |
+| `ETH-IND-0001` | ETH-HH-001 | Berhanu Abebe | M | 42 | 1984-08-06 | Head |
+| `ETH-IND-0002` | ETH-HH-001 | Yeshi Kebede | F | 34 | 1992-08-18 | Wife - Head |
 | `ETH-IND-0003` | ETH-HH-001 | Berhanu Berhanu | M | 31 | 1995-03-01 | SIBLING |
-| `ETH-IND-0004` | ETH-HH-001 | Mulugeta Berhanu | M | 36 | 1990-03-04 | OTHER_RELATIVE |
+| `ETH-IND-0004` | ETH-HH-001 | Mulugeta Berhanu | M | 36 | 1990-03-04 | Other |
 | `ETH-IND-0005` | ETH-HH-001 | Aster Berhanu | F | 33 | 1993-01-15 | SIBLING |
-| `ETH-IND-0006` | ETH-HH-002 | Tadesse Berhanu | M | 42 | 1983-12-18 | SELF |
-| `ETH-IND-0007` | ETH-HH-002 | Aster Dawit | F | 40 | 1986-07-02 | SPOUSE |
+| `ETH-IND-0006` | ETH-HH-002 | Tadesse Berhanu | M | 42 | 1983-12-18 | Head |
+| `ETH-IND-0007` | ETH-HH-002 | Aster Dawit | F | 40 | 1986-07-02 | Wife - Head |
 | `ETH-IND-0008` | ETH-HH-002 | Solomon Tadesse | M | 45 | 1981-02-08 | SIBLING |
-| `ETH-IND-0009` | ETH-HH-003 | Abebe Berhanu | M | 34 | 1992-03-24 | SELF |
-| `ETH-IND-0010` | ETH-HH-003 | Bethlehem Dawit | F | 34 | 1992-06-10 | SPOUSE |
-| `ETH-IND-0011` | ETH-HH-003 | Mekonnen Abebe | M | 52 | 1974-09-01 | OTHER_RELATIVE |
+| `ETH-IND-0009` | ETH-HH-003 | Abebe Berhanu | M | 34 | 1992-03-24 | Head |
+| `ETH-IND-0010` | ETH-HH-003 | Bethlehem Dawit | F | 34 | 1992-06-10 | Wife - Head |
+| `ETH-IND-0011` | ETH-HH-003 | Mekonnen Abebe | M | 52 | 1974-09-01 | Other |
 | `ETH-IND-0012` | ETH-HH-003 | Assefa Abebe | M | 61 | 1965-03-21 | PARENT |
-| `ETH-IND-0013` | ETH-HH-003 | Meseret Abebe | F | 47 | 1979-06-28 | OTHER_RELATIVE |
-| `ETH-IND-0014` | ETH-HH-004 | Tigist Mekonnen | F | 35 | 1991-03-13 | SELF |
+| `ETH-IND-0013` | ETH-HH-003 | Meseret Abebe | F | 47 | 1979-06-28 | Other |
+| `ETH-IND-0014` | ETH-HH-004 | Tigist Mekonnen | F | 35 | 1991-03-13 | Head |
 | `ETH-IND-0015` | ETH-HH-004 | Rahel Tigist | F | 58 | 1968-01-23 | PARENT |
-| `ETH-IND-0016` | ETH-HH-005 | Aster Mulugeta | F | 57 | 1969-03-20 | SELF |
+| `ETH-IND-0016` | ETH-HH-005 | Aster Mulugeta | F | 57 | 1969-03-20 | Head |
 | `ETH-IND-0017` | ETH-HH-005 | Bekele Aster | M | 66 | 1960-02-03 | SIBLING |
-| `ETH-IND-0018` | ETH-HH-006 | Bekele Mulugeta | M | 51 | 1975-05-21 | SELF |
-| `ETH-IND-0019` | ETH-HH-006 | Selamawit Dawit | F | 38 | 1988-08-09 | SPOUSE |
+| `ETH-IND-0018` | ETH-HH-006 | Bekele Mulugeta | M | 51 | 1975-05-21 | Head |
+| `ETH-IND-0019` | ETH-HH-006 | Selamawit Dawit | F | 38 | 1988-08-09 | Wife - Head |
 | `ETH-IND-0020` | ETH-HH-006 | Genet Bekele | F | 44 | 1982-08-28 | SIBLING |
-| `ETH-IND-0021` | ETH-HH-006 | Zewditu Bekele | F | 63 | 1962-11-03 | OTHER_RELATIVE |
+| `ETH-IND-0021` | ETH-HH-006 | Zewditu Bekele | F | 63 | 1962-11-03 | Other |
