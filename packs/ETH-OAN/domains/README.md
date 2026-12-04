@@ -18,8 +18,11 @@ platform logic ever needs to reason about a domain value's meaning; none do toda
 
 | Lists | Used by |
 |---|---|
-| `CROP_COMMODITY`, `CROP_END_USE`, `CROP_SEASON`, `CURRENT_LAND_USE`, `FARMER_CLUSTER_ROLE`, `FARMING_TYPE`, `LAND_OWNERSHIP_TYPE`, `LAND_SIZE_UNIT`, `LIVESTOCK_BREED`, `LIVESTOCK_SYSTEM`, `LIVESTOCK_TYPE`, `MEANS_OF_ACQUISITION`, `SOURCE_OF_INCOME`, `WATER_SOURCE` | Farmer Registry |
+| `CROP_COMMODITY`, `CROP_END_USE`, `CROP_SEASON`, `CURRENT_LAND_USE`, `FARMER_CLUSTER_ROLE`, `FARMING_TYPE`, `LAND_OWNERSHIP_TYPE`, `LAND_SIZE_UNIT`, `LIVESTOCK_BREED`, `LIVESTOCK_SYSTEM`, `LIVESTOCK_TYPE`, `MEANS_OF_ACQUISITION`, `SOURCE_OF_INCOME`, `WATER_SOURCE`; from `eth_oan_additions/`: `LIVESTOCK_BODY_CONDITION`, `LIVESTOCK_PRODUCTION_TYPE`, `LAND_DOCUMENT_TYPE`, `FARMER_DOCUMENT_TYPE`, `FINANCE_ACCESS_TYPE` | Farmer Registry |
 | `CROP_COMMODITY` (with `CROP_CATEGORY`), `CROP_SEASON`, `SOIL_FERTILITY`, `WATER_SOURCE`, and the crop-season lists: `CROPPING_SYSTEM`, `LAND_PREPARATION_METHOD`, `IRRIGATION_SOURCE`, `IRRIGATION_METHOD`, `SEED_TYPE`, `SEED_SOURCE`, `SEED_VARIETY`, `SOWING_METHOD`, `FERTILIZER_TYPE`, `FARM_MACHINERY`, `CROP_GROWTH_STAGE`, `CROP_CONDITION`, `INFESTATION_TYPE`, `INFESTATION_AGENT`, `INFESTATION_SEVERITY`, `PEST_CONTROL_ACTION`, `CROP_DAMAGE_CAUSE`, `AGRO_ECOLOGICAL_ZONE` | Crop Sown Registry |
+| `LIVESTOCK_SPECIES`, `LIVESTOCK_BREED` (per species), `LIVESTOCK_SEX` and `VACCINE_TYPE` (per species), `LIVESTOCK_DISEASE`; from `eth_oan_additions/`: `LIVESTOCK_HEALTH_STATUS`, `LIVESTOCK_VACCINATION_STATUS`, `LIVESTOCK_HEALTH_EVENT_TYPE`, `LIVESTOCK_VITAL_EVENT_TYPE`, `LIVESTOCK_BREEDING_METHOD`, `LIVESTOCK_EVENT_LOCATION`, `LIVESTOCK_CAUSE_OF_DEATH`, `LIVESTOCK_BREEDING_OUTCOME`, `LIVESTOCK_RETAG_REASON` | Livestock Registry |
+
+**Not agriculture, so not here.** A list belongs in `agriculture/` only if it describes farming: land, crops, livestock, farm inputs, the farmer's cluster or cooperative. The Development Agent registry's lists (`DA_EDUCATION_LEVEL`, `DA_SPECIALISATION`, `DA_POSITION`, `DA_SOURCE`, `DA_RELATIONSHIP`, `DA_MARITAL_STATUS`), the Staff register's (`STAFF_DEPARTMENT`, `STAFF_POSITION`) and the record workflow's `APPROVAL_STATUS` describe people, organisations and workflow, so they live in `../codelists/`. Which folder a list is in never changes its `attribute_id`, and Master Data holds both in one table.
 
 Seasons follow Ethiopia's CSA Agricultural Sample Survey: Meher (main rains),
 Belg (short rains) and irrigated dry-season production. Each list's codes carry a
@@ -32,3 +35,12 @@ where `x-list-ref` names another list (a crop's `category` is a `CROP_CATEGORY`
 code; a variety's `crop` is a `CROP_COMMODITY` code). `validate_pack.py` checks
 them. On an existing install, approve the `CROP_COMMODITY` draft before
 `SEED_VARIETY`'s, whose varieties refer to the new crops.
+
+ETH-OAN also carries the COSS enrichment that used to be applied with SQL: Ethio-Seed / MoA fields
+on `CROP_COMMODITY` (`es_code`, `known_for`, `isolation_distance`, …), `CROP_CATEGORY`,
+`AGRO_ECOLOGICAL_ZONE`, `SEED_TYPE`, `SEED_VARIETY` and the livestock lists, `certification_status`
+on the catalogues, and `INPUT_CATALOG` (`input_catalog.json`, agricultural inputs). Values follow
+Gen1's codes and names (see `../README.md`); `scripts/packs/sources/gen1_alignment/crosswalk.csv`
+gives each Gen1 value its code before and after, and the registries move their stored records.
+All of it comes from `scripts/packs/eth_oan_additions/`; rebuild with
+`build_eth_oan_pack.py`, never edit these files by hand.
