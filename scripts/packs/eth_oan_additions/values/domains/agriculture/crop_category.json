@@ -24,12 +24,6 @@
       }
     },
     {
-      "value_id": "oil_seeds",
-      "value_code": "oil_seeds",
-      "value_display": "Oil Seeds",
-      "sort_order": 16
-    },
-    {
       "value_id": "pulses",
       "value_code": "pulses",
       "value_display": "Pulses",

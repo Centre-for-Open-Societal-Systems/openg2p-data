@@ -12,57 +12,39 @@
       "display_i18n": {}
     },
     {
-      "value_id": "WS_IRRIGATION_GROUND",
-      "value_code": "WS_IRRIGATION_GROUND",
-      "value_display": "Irrigation (ground water)",
+      "value_id": "irrigation_ground",
+      "value_code": "irrigation_ground",
+      "value_display": "Irrigation - Ground Water",
       "sort_order": 2,
       "display_i18n": {}
     },
     {
-      "value_id": "WS_IRRIGATION_SURFACE",
-      "value_code": "WS_IRRIGATION_SURFACE",
-      "value_display": "Irrigation (surface water)",
+      "value_id": "irrigation_surface",
+      "value_code": "irrigation_surface",
+      "value_display": "Irrigation - Surface Water",
       "sort_order": 3,
       "display_i18n": {}
     },
     {
-      "value_id": "WS_WELL_GROUND",
-      "value_code": "WS_WELL_GROUND",
-      "value_display": "Well (ground water)",
+      "value_id": "well_water",
+      "value_code": "well_water",
+      "value_display": "Well Water(GroundWater)",
       "sort_order": 4,
       "display_i18n": {}
     },
     {
       "value_id": "water_harvesting",
       "value_code": "water_harvesting",
-      "value_display": "Water harvesting",
+      "value_display": "Water Harvesting",
       "sort_order": 5,
       "display_i18n": {}
     },
     {
       "value_id": "surface_water",
       "value_code": "surface_water",
-      "value_display": "Surface water",
+      "value_display": "Surface Water",
       "sort_order": 6,
       "display_i18n": {}
-    },
-    {
-      "value_id": "irrigation_ground",
-      "value_code": "irrigation_ground",
-      "value_display": "Irrigation - Ground Water",
-      "sort_order": 7
-    },
-    {
-      "value_id": "irrigation_surface",
-      "value_code": "irrigation_surface",
-      "value_display": "Irrigation - Surface Water",
-      "sort_order": 8
-    },
-    {
-      "value_id": "well_water",
-      "value_code": "well_water",
-      "value_display": "Well Water(GroundWater)",
-      "sort_order": 9
     }
   ]
 }

@@ -10,7 +10,7 @@
       "local_language": "Tigrinya",
       "is_psnp_user": true,
       "is_farmer": true,
-      "farming_type": "MIXED",
+      "farming_type": "mixed_farming",
       "income_sources": [
         "crop",
         "livestock"
@@ -26,7 +26,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
         "current_land_use": "AGRICULTURAL",
-        "farming_type": "CROP",
+        "farming_type": "crop_farming",
         "year_of_acquisition": 2000,
         "means_of_acquisition": "MOA_INHERITANCE"
       },
@@ -37,7 +37,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_MEDIUM",
         "current_land_use": "GRAZING",
-        "farming_type": "LIVESTOCK",
+        "farming_type": "livestock_farming",
         "year_of_acquisition": 2001,
         "means_of_acquisition": "MOA_REALLOCATION"
       }
@@ -94,7 +94,7 @@
           "rainfall"
         ],
         "machinery_types": [
-          "MACH_THRESHER"
+          "multi_crop_trasher"
         ],
         "finance_access_types": [
           "saving"
@@ -113,7 +113,7 @@
           "rainfall"
         ],
         "machinery_types": [
-          "MACH_THRESHER"
+          "multi_crop_trasher"
         ],
         "finance_access_types": [
           "saving"
@@ -141,7 +141,7 @@
       "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": true,
-      "farming_type": "CROP",
+      "farming_type": "crop_farming",
       "income_sources": [
         "crop"
       ],
@@ -156,7 +156,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_MEDIUM",
         "current_land_use": "AGRICULTURAL",
-        "farming_type": "CROP",
+        "farming_type": "crop_farming",
         "year_of_acquisition": 2003,
         "means_of_acquisition": "MOA_REALLOCATION"
       }
@@ -293,7 +293,7 @@
       "cooperative_union_name": "Raya Farmers Cooperative Union",
       "is_farmer_cluster_member": true,
       "farmer_cluster_role": "member",
-      "primary_commodity": "CROP_BARLEY"
+      "primary_commodity": "food_barley"
     }
   },
   {
@@ -307,7 +307,7 @@
       "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": true,
-      "farming_type": "LIVESTOCK",
+      "farming_type": "livestock_farming",
       "income_sources": [
         "crop"
       ],
@@ -322,7 +322,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_LOW",
         "current_land_use": "AGRICULTURAL",
-        "farming_type": "CROP",
+        "farming_type": "crop_farming",
         "year_of_acquisition": 2015,
         "means_of_acquisition": "MOA_RENTING_LEASING"
       },
@@ -333,7 +333,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
         "current_land_use": "GRAZING",
-        "farming_type": "LIVESTOCK",
+        "farming_type": "livestock_farming",
         "year_of_acquisition": 2016,
         "means_of_acquisition": "MOA_INHERITANCE"
       }
@@ -357,7 +357,7 @@
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-16",
         "water_sources": [
-          "WS_IRRIGATION_SURFACE"
+          "irrigation_surface"
         ],
         "is_diseased": false
       }
@@ -390,7 +390,7 @@
           "rainfall"
         ],
         "machinery_types": [
-          "MACH_THRESHER"
+          "multi_crop_trasher"
         ],
         "amount_fertilizer_utilized": 75
       },
@@ -406,7 +406,7 @@
           "rainfall"
         ],
         "machinery_types": [
-          "MACH_THRESHER"
+          "multi_crop_trasher"
         ]
       }
     ],
@@ -431,7 +431,7 @@
       "local_language": "Tigrinya",
       "is_psnp_user": true,
       "is_farmer": true,
-      "farming_type": "MIXED",
+      "farming_type": "mixed_farming",
       "income_sources": [
         "crop",
         "livestock"
@@ -447,7 +447,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
         "current_land_use": "AGRICULTURAL",
-        "farming_type": "CROP",
+        "farming_type": "crop_farming",
         "year_of_acquisition": 2018,
         "means_of_acquisition": "MOA_INHERITANCE"
       }
@@ -460,7 +460,7 @@
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-16",
         "water_sources": [
-          "WS_IRRIGATION_SURFACE"
+          "irrigation_surface"
         ],
         "is_diseased": false
       }
@@ -546,7 +546,7 @@
       "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": true,
-      "farming_type": "LIVESTOCK",
+      "farming_type": "livestock_farming",
       "income_sources": [
         "crop",
         "livestock"
@@ -562,7 +562,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_LOW",
         "current_land_use": "AGRICULTURAL",
-        "farming_type": "CROP",
+        "farming_type": "crop_farming",
         "year_of_acquisition": 2000,
         "means_of_acquisition": "MOA_RENTING_LEASING"
       },
@@ -573,7 +573,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
         "current_land_use": "GRAZING",
-        "farming_type": "LIVESTOCK",
+        "farming_type": "livestock_farming",
         "year_of_acquisition": 2001,
         "means_of_acquisition": "MOA_INHERITANCE"
       }
@@ -592,7 +592,7 @@
       },
       {
         "land_ref": "L2",
-        "commodity": "CROP_BARLEY",
+        "commodity": "food_barley",
         "season": "SEASON_BELG",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-19",
@@ -665,7 +665,7 @@
       "local_language": "Tigrinya",
       "is_psnp_user": true,
       "is_farmer": true,
-      "farming_type": "MIXED",
+      "farming_type": "mixed_farming",
       "income_sources": [
         "crop"
       ],
@@ -680,7 +680,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
         "current_land_use": "AGRICULTURAL",
-        "farming_type": "CROP",
+        "farming_type": "crop_farming",
         "year_of_acquisition": 2003,
         "means_of_acquisition": "MOA_INHERITANCE"
       }
@@ -688,7 +688,7 @@
     "crops": [
       {
         "land_ref": "L1",
-        "commodity": "CROP_BARLEY",
+        "commodity": "food_barley",
         "season": "SEASON_BELG",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-19",
@@ -738,7 +738,7 @@
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
       "farmer_cluster_role": "member",
-      "primary_commodity": "CROP_BARLEY"
+      "primary_commodity": "food_barley"
     }
   },
   {
@@ -819,7 +819,7 @@
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": false,
-      "primary_commodity": "CROP_BARLEY"
+      "primary_commodity": "food_barley"
     }
   },
   {
@@ -833,7 +833,7 @@
       "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": true,
-      "farming_type": "CROP",
+      "farming_type": "crop_farming",
       "income_sources": [
         "crop"
       ],
@@ -848,7 +848,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_MEDIUM",
         "current_land_use": "AGRICULTURAL",
-        "farming_type": "CROP",
+        "farming_type": "crop_farming",
         "year_of_acquisition": 2015,
         "means_of_acquisition": "MOA_REALLOCATION"
       },
@@ -859,7 +859,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_LOW",
         "current_land_use": "GRAZING",
-        "farming_type": "LIVESTOCK",
+        "farming_type": "livestock_farming",
         "year_of_acquisition": 2016,
         "means_of_acquisition": "MOA_RENTING_LEASING"
       }
@@ -872,7 +872,7 @@
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-13",
         "water_sources": [
-          "WS_IRRIGATION_SURFACE"
+          "irrigation_surface"
         ],
         "is_diseased": false
       },
@@ -978,7 +978,7 @@
       "local_language": "Tigrinya",
       "is_psnp_user": true,
       "is_farmer": true,
-      "farming_type": "MIXED",
+      "farming_type": "mixed_farming",
       "income_sources": [
         "crop"
       ],
@@ -993,7 +993,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
         "current_land_use": "AGRICULTURAL",
-        "farming_type": "CROP",
+        "farming_type": "crop_farming",
         "year_of_acquisition": 2021,
         "means_of_acquisition": "MOA_INHERITANCE"
       },
@@ -1004,7 +1004,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_MEDIUM",
         "current_land_use": "GRAZING",
-        "farming_type": "LIVESTOCK",
+        "farming_type": "livestock_farming",
         "year_of_acquisition": 2022,
         "means_of_acquisition": "MOA_REALLOCATION"
       }
@@ -1023,7 +1023,7 @@
       },
       {
         "land_ref": "L2",
-        "commodity": "CROP_BARLEY",
+        "commodity": "food_barley",
         "season": "SEASON_BELG",
         "end_use": "FOOD_HUMAN_CONSUMPTION",
         "planted_date": "2026-07-16",
@@ -1061,7 +1061,7 @@
           "rainfall"
         ],
         "machinery_types": [
-          "MACH_THRESHER"
+          "multi_crop_trasher"
         ],
         "finance_access_types": [
           "saving"
@@ -1080,7 +1080,7 @@
           "rainfall"
         ],
         "machinery_types": [
-          "MACH_THRESHER"
+          "multi_crop_trasher"
         ],
         "finance_access_types": [
           "saving"
@@ -1134,7 +1134,7 @@
       "local_language": "Tigrinya",
       "is_psnp_user": false,
       "is_farmer": true,
-      "farming_type": "LIVESTOCK",
+      "farming_type": "livestock_farming",
       "income_sources": [
         "crop"
       ],
@@ -1149,7 +1149,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_LOW",
         "current_land_use": "AGRICULTURAL",
-        "farming_type": "CROP",
+        "farming_type": "crop_farming",
         "year_of_acquisition": 2003,
         "means_of_acquisition": "MOA_RENTING_LEASING"
       },
@@ -1160,7 +1160,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
         "current_land_use": "GRAZING",
-        "farming_type": "LIVESTOCK",
+        "farming_type": "livestock_farming",
         "year_of_acquisition": 2004,
         "means_of_acquisition": "MOA_INHERITANCE"
       }
@@ -1252,7 +1252,7 @@
       "local_language": "Tigrinya",
       "is_psnp_user": true,
       "is_farmer": true,
-      "farming_type": "MIXED",
+      "farming_type": "mixed_farming",
       "income_sources": [
         "crop",
         "livestock"
@@ -1268,7 +1268,7 @@
         "unit": "HECTARE",
         "soil_fertility": "SF_HIGH",
         "current_land_use": "AGRICULTURAL",
-        "farming_type": "CROP",
+        "farming_type": "crop_farming",
         "year_of_acquisition": 2006,
         "means_of_acquisition": "MOA_INHERITANCE"
       }

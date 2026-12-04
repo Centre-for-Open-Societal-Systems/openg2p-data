@@ -16,7 +16,7 @@
     "CROPCAT_FOOD_LEGUME": {
       "description": "Pulse Crops"
     },
-    "CROPCAT_OILSEED": {
+    "oil_seeds": {
       "description": "Oil Crops"
     },
     "CROPCAT_FRUIT_VEGETABLE": {

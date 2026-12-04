@@ -496,36 +496,6 @@
         "certification_status": "CERTIFIED",
         "num_field_inspection_needed": 2
       }
-    },
-    {
-      "value_id": "food_barley",
-      "value_code": "food_barley",
-      "value_display": "Food Barley",
-      "sort_order": 1129,
-      "attributes": {
-        "category": "cereals",
-        "scientific_name": "Hordeum vulgare"
-      }
-    },
-    {
-      "value_id": "korerima",
-      "value_code": "korerima",
-      "value_display": "Korerima",
-      "sort_order": 1130,
-      "attributes": {
-        "category": "vegetables",
-        "scientific_name": "Aframomum corrorima (Braun) P.C.M. Jansen"
-      }
-    },
-    {
-      "value_id": "nug",
-      "value_code": "nug",
-      "value_display": "Nug",
-      "sort_order": 1132,
-      "attributes": {
-        "category": "pulses",
-        "scientific_name": "Guizotia abyssinica L."
-      }
     }
   ]
 }

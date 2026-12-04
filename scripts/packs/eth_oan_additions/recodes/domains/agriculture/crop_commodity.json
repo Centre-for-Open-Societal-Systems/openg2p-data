@@ -8,6 +8,11 @@
       "value_id": "banana",
       "value_code": "banana"
     },
+    "CROP_BARLEY": {
+      "value_id": "food_barley",
+      "value_code": "food_barley",
+      "value_display": "Food Barley"
+    },
     "CROP_BLACK_PEPPER": {
       "value_id": "black_pepper",
       "value_code": "black_pepper"
@@ -68,6 +73,11 @@
       "value_id": "haricot_bean",
       "value_code": "haricot_bean"
     },
+    "CROP_KORARIMA": {
+      "value_id": "korerima",
+      "value_code": "korerima",
+      "value_display": "Korerima"
+    },
     "CROP_LENTIL": {
       "value_id": "lentil",
       "value_code": "lentil"
@@ -78,11 +88,17 @@
     },
     "CROP_MALT_BARLEY": {
       "value_id": "malt_barley",
-      "value_code": "malt_barley"
+      "value_code": "malt_barley",
+      "value_display": "Malt Barley"
     },
     "CROP_MANGO": {
       "value_id": "mango",
       "value_code": "mango"
+    },
+    "CROP_NOUG": {
+      "value_id": "nug",
+      "value_code": "nug",
+      "value_display": "Nug"
     },
     "CROP_ONION": {
       "value_id": "onion",

@@ -14,14 +14,14 @@
     {
       "value_id": "powdery_mildew",
       "value_code": "powdery_mildew",
-      "value_display": "Powdery mildew",
+      "value_display": "Powdery Mildew",
       "sort_order": 2,
       "display_i18n": {}
     },
     {
       "value_id": "downy_mildew",
       "value_code": "downy_mildew",
-      "value_display": "Downy mildew",
+      "value_display": "Downy Mildew",
       "sort_order": 3,
       "display_i18n": {}
     },
@@ -70,7 +70,7 @@
     {
       "value_id": "root_rot",
       "value_code": "root_rot",
-      "value_display": "Root rot",
+      "value_display": "Root Rot",
       "sort_order": 10,
       "display_i18n": {}
     },

@@ -38,9 +38,14 @@ Gen1 rule (the OpenAgriNet farmer registry's code lists), list by list:
 - a Gen1 value whose name is exactly a Gen2 value's name (letter case aside) gives that value
   its Gen1 code: Cereals `CROPCAT_CEREAL` is `cereals`, Mango `CROP_MANGO` is `mango`. In an
   `ETH` list that is a `recodes/` entry; in a list of our own the file itself carries the code.
-- a Gen1 value with no exact name in Gen2 is added with its Gen1 code and name (Pulses
-  `pulses` next to Food legumes).
-- no Gen2 value is removed.
+- a Gen1 value that is the same thing as a Gen2 value under slightly different wording gives
+  that value its Gen1 code and its Gen1 name, so the list has one value, not two (reviewed
+  value by value, 4 Dec 2026): Irrigation (ground water) `WS_IRRIGATION_GROUND` is
+  Irrigation - Ground Water `irrigation_ground`, Noug `CROP_NOUG` is Nug `nug`, Crop
+  `CROP` is Crop Farming `crop_farming`. Education levels take the Gen1 code and keep their name.
+- any other Gen1 value with no exact name in Gen2 is added with its Gen1 code and name
+  (Pulses `pulses` next to Food legumes).
+- no Gen2 value is removed: a merged value keeps its place, translations and attributes.
 
 `sources/gen1_alignment/crosswalk.csv` records, per Gen1 value, the Gen2 code before and after.
 Gen1 has two codes for Malt Barley (`malt_barley`, `malt`); the value takes `malt_barley`.

@@ -1,7 +1,7 @@
 gen2_list,gen1_table,gen1_id,gen1_code,old_gen2_code,new_gen2_code,action
 CROP_CATEGORY,06 Crop categories,1,cereals,CROPCAT_CEREAL,cereals,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_CATEGORY,06 Crop categories,2,pulses,CROPCAT_FOOD_LEGUME,pulses,ADD (no exact name in Gen2)
-CROP_CATEGORY,06 Crop categories,3,oil_seeds,CROPCAT_OILSEED,oil_seeds,ADD (no exact name in Gen2)
+CROP_CATEGORY,06 Crop categories,3,oil_seeds,CROPCAT_OILSEED,oil_seeds,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 CROP_CATEGORY,06 Crop categories,4,vegetables,,vegetables,ADD
 CROP_CATEGORY,06 Crop categories,5,fruits,,fruits,ADD
 CROP_CATEGORY,06 Crop categories,,,CROPCAT_FRUIT_VEGETABLE,CROPCAT_FRUIT_VEGETABLE,KEEP (Gen2 only)
@@ -13,8 +13,8 @@ CROP_CATEGORY,06 Crop categories,,,CROPCAT_OTHER,CROPCAT_OTHER,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,1,maize,CROP_MAIZE,maize,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,2,wheat,,wheat,ADD
 CROP_COMMODITY,07 Crops,3,teff,CROP_TEFF,teff,RENAME CODE (Gen2 takes the Gen1 code)
-CROP_COMMODITY,07 Crops,4,malt_barley,CROP_MALT_BARLEY,malt_barley,RENAME CODE (Gen2 takes the Gen1 code)
-CROP_COMMODITY,07 Crops,5,food_barley,CROP_BARLEY,food_barley,ADD (no exact name in Gen2)
+CROP_COMMODITY,07 Crops,4,malt_barley,CROP_MALT_BARLEY,malt_barley,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+CROP_COMMODITY,07 Crops,5,food_barley,CROP_BARLEY,food_barley,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 CROP_COMMODITY,07 Crops,6,sorghum,CROP_SORGHUM,sorghum,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,7,rice,CROP_RICE,rice,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,8,finger_millet,CROP_FINGER_MILLET,finger_millet,RENAME CODE (Gen2 takes the Gen1 code)
@@ -24,7 +24,7 @@ CROP_COMMODITY,07 Crops,11,haricot_bean,CROP_HARICOT_BEAN,haricot_bean,RENAME CO
 CROP_COMMODITY,07 Crops,12,soybean,CROP_SOYBEAN,soybean,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,13,chickpea,CROP_CHICKPEA,chickpea,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,14,lentil,CROP_LENTIL,lentil,RENAME CODE (Gen2 takes the Gen1 code)
-CROP_COMMODITY,07 Crops,15,nug,CROP_NOUG,nug,ADD (no exact name in Gen2)
+CROP_COMMODITY,07 Crops,15,nug,CROP_NOUG,nug,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 CROP_COMMODITY,07 Crops,16,sesame,CROP_SESAME,sesame,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,17,avocado,CROP_AVOCADO,avocado,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,18,banana,CROP_BANANA,banana,RENAME CODE (Gen2 takes the Gen1 code)
@@ -49,7 +49,7 @@ CROP_COMMODITY,07 Crops,36,tea,,tea,ADD
 CROP_COMMODITY,07 Crops,37,ginger,CROP_GINGER,ginger,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,38,turmeric,CROP_TURMERIC,turmeric,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,39,cardamom,CROP_CARDAMOM,cardamom,RENAME CODE (Gen2 takes the Gen1 code)
-CROP_COMMODITY,07 Crops,40,korerima,CROP_KORARIMA,korerima,ADD (no exact name in Gen2)
+CROP_COMMODITY,07 Crops,40,korerima,CROP_KORARIMA,korerima,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 CROP_COMMODITY,07 Crops,41,cumin,,cumin,ADD
 CROP_COMMODITY,07 Crops,42,fenugreek,CROP_FENUGREEK,fenugreek,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,43,black_pepper,CROP_BLACK_PEPPER,black_pepper,RENAME CODE (Gen2 takes the Gen1 code)
@@ -211,7 +211,7 @@ CROP_DISEASE,08 Illness types,30,faba_bean_gall,,faba_bean_gall,ADD
 CROP_DISEASE,08 Illness types,31,rot_rot,,rot_rot,ADD
 CROP_DISEASE,08 Illness types,32,rust,RUST,rust,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_DISEASE,08 Illness types,33,ascochyta_blight,,ascochyta_blight,ADD
-CROP_DISEASE,08 Illness types,34,powdery_mildew,POWDERY_MILDEW,powdery_mildew,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_DISEASE,08 Illness types,34,powdery_mildew,POWDERY_MILDEW,powdery_mildew,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 CROP_DISEASE,08 Illness types,35,common_bacterial_blight,,common_bacterial_blight,ADD
 CROP_DISEASE,08 Illness types,36,angular_leafspot,,angular_leafspot,ADD
 CROP_DISEASE,08 Illness types,37,cercospora_leaf_spot,,cercospora_leaf_spot,ADD
@@ -220,7 +220,7 @@ CROP_DISEASE,08 Illness types,39,leaf_blotch,,leaf_blotch,ADD
 CROP_DISEASE,08 Illness types,40,bacterial_blight,,bacterial_blight,ADD
 CROP_DISEASE,08 Illness types,41,frog_eye_leaf_spot,,frog_eye_leaf_spot,ADD
 CROP_DISEASE,08 Illness types,42,fusarium_wilt,,fusarium_wilt,ADD
-CROP_DISEASE,08 Illness types,43,root_rot,ROOT_ROT,root_rot,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_DISEASE,08 Illness types,43,root_rot,ROOT_ROT,root_rot,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 CROP_DISEASE,08 Illness types,44,wilt,WILT,wilt,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_DISEASE,08 Illness types,45,sesame_bacterial_blight,,sesame_bacterial_blight,ADD
 CROP_DISEASE,08 Illness types,46,head_and_stalk_rot,,head_and_stalk_rot,ADD
@@ -241,7 +241,7 @@ CROP_DISEASE,08 Illness types,60,alternaria_leaf_blight,,alternaria_leaf_blight,
 CROP_DISEASE,08 Illness types,61,root_knot_nematode,,root_knot_nematode,ADD
 CROP_DISEASE,08 Illness types,62,white_rot,,white_rot,ADD
 CROP_DISEASE,08 Illness types,63,garlic_rust,,garlic_rust,ADD
-CROP_DISEASE,08 Illness types,64,downy_mildew,DOWNY_MILDEW,downy_mildew,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_DISEASE,08 Illness types,64,downy_mildew,DOWNY_MILDEW,downy_mildew,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 CROP_DISEASE,08 Illness types,65,purple_blotch,,purple_blotch,ADD
 CROP_DISEASE,08 Illness types,66,coffee_berry_disease,,coffee_berry_disease,ADD
 CROP_DISEASE,08 Illness types,67,coffee_wilt_disease,,coffee_wilt_disease,ADD
@@ -271,31 +271,31 @@ LIVESTOCK_TYPE,09 Livestock types,6,donkey,LSTK_DONKEY,donkey,RENAME CODE (Gen2 
 LIVESTOCK_TYPE,09 Livestock types,7,horse,LSTK_HORSE,horse,RENAME CODE (Gen2 takes the Gen1 code)
 LIVESTOCK_TYPE,09 Livestock types,8,mule,LSTK_MULE,mule,RENAME CODE (Gen2 takes the Gen1 code)
 FARM_MACHINERY,10 Machinery,1,tractor,MACH_TRACTOR,tractor,RENAME CODE (Gen2 takes the Gen1 code)
-FARM_MACHINERY,10 Machinery,2,combine_harvester,MACH_COMBINE,combine_harvester,RENAME CODE (Gen2 takes the Gen1 code)
-FARM_MACHINERY,10 Machinery,3,planter,MACH_ROW_PLANTER,planter,ADD (no exact name in Gen2)
+FARM_MACHINERY,10 Machinery,2,combine_harvester,MACH_COMBINE,combine_harvester,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+FARM_MACHINERY,10 Machinery,3,planter,MACH_ROW_PLANTER,planter,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 FARM_MACHINERY,10 Machinery,4,other,,other,ADD
 FARM_MACHINERY,10 Machinery,5,harvester,,harvester,ADD
 FARM_MACHINERY,10 Machinery,6,combiner,,combiner,ADD
-FARM_MACHINERY,10 Machinery,7,multi_crop_trasher,MACH_THRESHER,multi_crop_trasher,ADD (no exact name in Gen2)
+FARM_MACHINERY,10 Machinery,7,multi_crop_trasher,MACH_THRESHER,multi_crop_trasher,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 FARM_MACHINERY,10 Machinery,8,maize_sheller,,maize_sheller,ADD
 FARM_MACHINERY,10 Machinery,9,rice_polisher,,rice_polisher,ADD
 FARM_MACHINERY,10 Machinery,,,MACH_SPRAYER,MACH_SPRAYER,KEEP (Gen2 only)
 FARM_MACHINERY,10 Machinery,,,MACH_WATER_PUMP,MACH_WATER_PUMP,KEEP (Gen2 only)
-FINANCE_ACCESS_TYPE,11 Finance access,1,loan,LOAN,loan,ADD (no exact name in Gen2)
+FINANCE_ACCESS_TYPE,11 Finance access,1,loan,LOAN,loan,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 FINANCE_ACCESS_TYPE,11 Finance access,2,insurance,INSURANCE,insurance,RENAME CODE (Gen2 takes the Gen1 code)
 FINANCE_ACCESS_TYPE,11 Finance access,3,saving,SAVING,saving,RENAME CODE (Gen2 takes the Gen1 code)
-FINANCE_ACCESS_TYPE,11 Finance access,4,digital_banking,DIGITAL_BANKING,digital_banking,RENAME CODE (Gen2 takes the Gen1 code)
+FINANCE_ACCESS_TYPE,11 Finance access,4,digital_banking,DIGITAL_BANKING,digital_banking,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 SOURCE_OF_INCOME,12 Household income,1,crop,SOI_CROP_PRODUCTION,crop,RENAME CODE (Gen2 takes the Gen1 code)
 SOURCE_OF_INCOME,12 Household income,2,livestock,SOI_LIVESTOCK_PRODUCTION,livestock,RENAME CODE (Gen2 takes the Gen1 code)
 SOURCE_OF_INCOME,12 Household income,3,gov_ngo,SOI_GOVERNMENT_NGO_SUPPORT,gov_ngo,ADD (no exact name in Gen2)
 SOURCE_OF_INCOME,12 Household income,4,other,SOI_OTHERS,other,ADD (no exact name in Gen2)
 SOURCE_OF_INCOME,12 Household income,5,shop,,shop,ADD
 WATER_SOURCE,13 Water sources,1,rainfall,WS_RAINFED,rainfall,RENAME CODE (Gen2 takes the Gen1 code)
-WATER_SOURCE,13 Water sources,2,irrigation_ground,WS_IRRIGATION_GROUND,irrigation_ground,ADD (no exact name in Gen2)
-WATER_SOURCE,13 Water sources,3,irrigation_surface,WS_IRRIGATION_SURFACE,irrigation_surface,ADD (no exact name in Gen2)
-WATER_SOURCE,13 Water sources,4,well_water,WS_WELL_GROUND,well_water,ADD (no exact name in Gen2)
-WATER_SOURCE,13 Water sources,5,water_harvesting,WS_WATER_HARVESTING,water_harvesting,RENAME CODE (Gen2 takes the Gen1 code)
-WATER_SOURCE,13 Water sources,6,surface_water,WS_SURFACE_WATER,surface_water,RENAME CODE (Gen2 takes the Gen1 code)
+WATER_SOURCE,13 Water sources,2,irrigation_ground,WS_IRRIGATION_GROUND,irrigation_ground,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+WATER_SOURCE,13 Water sources,3,irrigation_surface,WS_IRRIGATION_SURFACE,irrigation_surface,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+WATER_SOURCE,13 Water sources,4,well_water,WS_WELL_GROUND,well_water,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+WATER_SOURCE,13 Water sources,5,water_harvesting,WS_WATER_HARVESTING,water_harvesting,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+WATER_SOURCE,13 Water sources,6,surface_water,WS_SURFACE_WATER,surface_water,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LANGUAGE,14 Languages,1,Amharic,AMHARIC,Amharic,RENAME CODE (Gen2 takes the Gen1 code)
 LANGUAGE,14 Languages,2,Afaan Oromoo,AFAAN_OROMO,Afaan Oromoo,RENAME CODE (Gen2 takes the Gen1 code)
 LANGUAGE,14 Languages,3,Tigrinya,TIGRINYA,Tigrinya,RENAME CODE (Gen2 takes the Gen1 code)
@@ -10477,12 +10477,12 @@ YES_NO,21 Fixed choices,39,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,40,no,,no,SAME CODE ALREADY PLANNED
 EDUCATION_LEVEL,21 Fixed choices,41,illiterate,ILLITERATE,illiterate,RENAME CODE (Gen2 takes the Gen1 code)
 EDUCATION_LEVEL,21 Fixed choices,42,read_write,CAN_READ_AND_WRITE,read_write,RENAME CODE (Gen2 takes the Gen1 code)
-EDUCATION_LEVEL,21 Fixed choices,43,basic,BASIC,basic,ADD (no exact name in Gen2)
-EDUCATION_LEVEL,21 Fixed choices,44,intermediary,INTERMEDIARY,intermediary,ADD (no exact name in Gen2)
-EDUCATION_LEVEL,21 Fixed choices,45,higher_education,HIGHER_EDUCATION,higher_education,ADD (no exact name in Gen2)
-FARMING_TYPE,21 Fixed choices,46,crop_farming,CROP,crop_farming,ADD (no exact name in Gen2)
-FARMING_TYPE,21 Fixed choices,47,livestock_farming,LIVESTOCK,livestock_farming,ADD (no exact name in Gen2)
-FARMING_TYPE,21 Fixed choices,48,mixed_farming,MIXED,mixed_farming,ADD (no exact name in Gen2)
+EDUCATION_LEVEL,21 Fixed choices,43,basic,BASIC,basic,RENAME CODE (Gen2 takes the Gen1 code)
+EDUCATION_LEVEL,21 Fixed choices,44,intermediary,INTERMEDIARY,intermediary,RENAME CODE (Gen2 takes the Gen1 code)
+EDUCATION_LEVEL,21 Fixed choices,45,higher_education,HIGHER_EDUCATION,higher_education,RENAME CODE (Gen2 takes the Gen1 code)
+FARMING_TYPE,21 Fixed choices,46,crop_farming,CROP,crop_farming,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+FARMING_TYPE,21 Fixed choices,47,livestock_farming,LIVESTOCK,livestock_farming,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+FARMING_TYPE,21 Fixed choices,48,mixed_farming,MIXED,mixed_farming,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 YES_NO,21 Fixed choices,49,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,50,no,,no,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,51,yes,,yes,SAME CODE ALREADY PLANNED
@@ -32111,7 +32111,7 @@ INFESTATION_AGENT,08 Illness types,6,ear_rot,,ear_rot,ADD
 INFESTATION_AGENT,08 Illness types,7,stem_rust,,stem_rust,ADD
 INFESTATION_AGENT,08 Illness types,8,yellow_rust,,yellow_rust,ADD
 INFESTATION_AGENT,08 Illness types,9,leaf_rust,,leaf_rust,ADD
-INFESTATION_AGENT,08 Illness types,10,septoria_leaf_spot,AGENT_SEPTORIA,septoria_leaf_spot,ADD (no exact name in Gen2)
+INFESTATION_AGENT,08 Illness types,10,septoria_leaf_spot,AGENT_SEPTORIA,septoria_leaf_spot,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 INFESTATION_AGENT,08 Illness types,11,fusarium_head_blight,,fusarium_head_blight,ADD
 INFESTATION_AGENT,08 Illness types,12,loose_smut,,loose_smut,ADD
 INFESTATION_AGENT,08 Illness types,13,take_all,,take_all,ADD

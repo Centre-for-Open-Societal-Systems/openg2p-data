@@ -6,9 +6,9 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "FIN_LOAN",
-      "value_code": "LOAN",
-      "value_display": "Loan",
+      "value_id": "loan",
+      "value_code": "loan",
+      "value_display": "Loans",
       "sort_order": 1,
       "display_i18n": {}
     },
@@ -29,15 +29,9 @@
     {
       "value_id": "digital_banking",
       "value_code": "digital_banking",
-      "value_display": "Digital banking",
+      "value_display": "Digital Banking",
       "sort_order": 4,
       "display_i18n": {}
-    },
-    {
-      "value_id": "loan",
-      "value_code": "loan",
-      "value_display": "Loans",
-      "sort_order": 5
     }
   ]
 }

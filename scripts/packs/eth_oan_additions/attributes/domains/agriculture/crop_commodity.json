@@ -320,9 +320,9 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 2
     },
-    "CROP_NOUG": {
+    "nug": {
       "es_code": "30",
-      "category": "CROPCAT_OILSEED",
+      "category": "oil_seeds",
       "known_for": "Noug is an oil-seed crop, indigenous to Ethiopia and holds significant  promise for improving rural livelihoods in Sub-Saharan Africa. The  species is used in intercropping systems, grows on poor but also  extremely wet soils, and contributes to soil conservation",
       "description": "Guizotia abyssinica L.",
       "isolation_distance": 600,
@@ -332,7 +332,7 @@
     },
     "CROP_LINSEED": {
       "es_code": "31",
-      "category": "CROPCAT_OILSEED",
+      "category": "oil_seeds",
       "known_for": "It is the second most important oil crop after Noug.",
       "description": "Linum usitatissimum L.",
       "scientific_name": "Linum usitatissimum L.",
@@ -342,7 +342,7 @@
     },
     "CROP_RAPESEED": {
       "es_code": "32",
-      "category": "CROPCAT_OILSEED",
+      "category": "oil_seeds",
       "known_for": "Ground seeds are used to grease a bread-baking clay pan,  cure certain ailments or stomach upsets and prepare beverages; the  leaves of young plants are good source of vegetable relish. The oil,  very often adulterated with the premium oil from noug is the  commercial product",
       "description": "Brassica spp.",
       "scientific_name": "Brassica napus",
@@ -352,7 +352,7 @@
     },
     "CROP_ETHIOPIAN_MUSTARD": {
       "es_code": "132",
-      "category": "CROPCAT_OILSEED",
+      "category": "oil_seeds",
       "known_for": "Ground seeds are used to grease a bread-baking clay pan,  cure certain ailments or stomach upsets and prepare beverages; the  leaves of young plants are good source of vegetable relish.",
       "description": "Ethiopian mustard \n(Brassica carinata Braun) known us 'Gomenzer' in Amharic, and the \nexotic rapeseed (Brassica napus). It is widely cultivated in the \nhighland and semi-highland parts of the country with altitudes ranging \nfrom 1800-2600 m.a.s.l.; and it prefers low temperature with average \nrainfall of 650 mm.",
       "scientific_name": "Brassica carinata",
@@ -363,7 +363,7 @@
     },
     "sunflower": {
       "es_code": "35",
-      "category": "CROPCAT_OILSEED",
+      "category": "oil_seeds",
       "known_for": "Sunflower oil, extracted from the seeds, is used for cooking, as carrier  oil and to produce margarine and bio-diesel, as it is cheaper than olive  oil.",
       "description": "Helianthus annuus",
       "scientific_name": "Helianthus annuus",
@@ -373,7 +373,7 @@
     },
     "CROP_SAFFLOWER": {
       "es_code": "36",
-      "category": "CROPCAT_OILSEED",
+      "category": "oil_seeds",
       "known_for": "This herb is  highly branched with many long sharp spines on the leaves. Plants are  generally 30 to150 cm tall with globular flower heads (capitula) and  commonly, brilliant yellow, orange or red flowers. It is widely grown  for its red or orange flower heads and seeds that yield valuable oil.",
       "description": "Carthamus tinctorius L.",
       "scientific_name": "Carthamus tinctorius L.",
@@ -383,7 +383,7 @@
     },
     "soybean": {
       "es_code": "26",
-      "category": "CROPCAT_OILSEED",
+      "category": "oil_seeds",
       "known_for": "Is classed as an oilseed and  pulse. Fat-free (defatted) soybean meal is a primary, low-cost, source  of protein for animal feeds and most prepackaged meals; soy vegetable  oil is another valuable product of processing the soybean crop",
       "description": "Glycine max",
       "scientific_name": "Glycine max",
@@ -393,7 +393,7 @@
     },
     "sesame": {
       "es_code": "33",
-      "category": "CROPCAT_OILSEED",
+      "category": "oil_seeds",
       "known_for": "Sesame is used for food. The dried seeds are eaten in soups and, mixed  with sugar, are a popular sweet in Africa and Asia. It is used as a salad  and cooking oil. The oil is also used in the manufacture of margarine  and compound cooking fats",
       "description": "Sesamum indicum.",
       "scientific_name": "Sesamum indicum",
@@ -404,7 +404,7 @@
     },
     "CROP_GROUNDNUT": {
       "es_code": "34",
-      "category": "CROPCAT_OILSEED",
+      "category": "oil_seeds",
       "known_for": "It is a major  cash crop and widely grown in all the tropical and sub tropical regions  of the world for direct use as food, oil, and high protein meal.",
       "description": "Arachis hypogaea",
       "scientific_name": "Arachis hypogaea",
@@ -1038,7 +1038,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 0
     },
-    "CROP_KORARIMA": {
+    "korerima": {
       "es_code": "124",
       "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
       "known_for": "Spice",
@@ -1058,7 +1058,7 @@
       "certification_status": "CERTIFIED",
       "num_field_inspection_needed": 2
     },
-    "CROP_BARLEY": {
+    "food_barley": {
       "category": "cereals",
       "scientific_name": "Hordeum vulgare",
       "es_code": "4",

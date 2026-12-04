@@ -155,7 +155,7 @@
       "preferred_ecological_zone": "AEZ_WEYNA_DEGA"
     },
     "VAR_BARLEY_HB1307": {
-      "crop": "CROP_BARLEY",
+      "crop": "food_barley",
       "release_year": 2006,
       "breeding_code": "EH-1700/F71.B1.63",
       "official_name": "HB-1307",

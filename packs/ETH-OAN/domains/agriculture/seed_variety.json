@@ -208,7 +208,7 @@
       "sort_order": 7,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "release_year": 2006,
         "breeding_code": "EH-1700/F71.B1.63",
         "official_name": "HB-1307",
@@ -564,7 +564,7 @@
       "sort_order": 116,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/20/",
@@ -582,7 +582,7 @@
       "sort_order": 117,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/21/",
@@ -1492,7 +1492,7 @@
       "sort_order": 164,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_KORARIMA",
+        "crop": "korerima",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/78/",
         "release_date": "2021-01-01",
@@ -1511,7 +1511,7 @@
       "sort_order": 165,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_KORARIMA",
+        "crop": "korerima",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/79/",
         "release_date": "2021-01-01",
@@ -2648,7 +2648,7 @@
       "sort_order": 223,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/152/",
@@ -3638,7 +3638,7 @@
       "sort_order": 274,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/209/",
@@ -3656,7 +3656,7 @@
       "sort_order": 275,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/210/",
@@ -3674,7 +3674,7 @@
       "sort_order": 276,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/211/",
@@ -4085,7 +4085,7 @@
       "sort_order": 297,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/239/",
@@ -4101,7 +4101,7 @@
       "sort_order": 298,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/240/",
@@ -5784,7 +5784,7 @@
       "sort_order": 385,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/339/",
@@ -5840,7 +5840,7 @@
       "sort_order": 388,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/342/",
@@ -5897,7 +5897,7 @@
       "sort_order": 391,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/345/",
@@ -5913,7 +5913,7 @@
       "sort_order": 392,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/346/",
@@ -5931,7 +5931,7 @@
       "sort_order": 393,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/347/",
@@ -9576,7 +9576,7 @@
       "sort_order": 578,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/557/",
@@ -9614,7 +9614,7 @@
       "sort_order": 580,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/559/",
@@ -9632,7 +9632,7 @@
       "sort_order": 581,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/560/",
@@ -9650,7 +9650,7 @@
       "sort_order": 582,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/562/",
@@ -9666,7 +9666,7 @@
       "sort_order": 583,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/563/",
@@ -9684,7 +9684,7 @@
       "sort_order": 584,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/564/",
@@ -9702,7 +9702,7 @@
       "sort_order": 585,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/565/",
@@ -10710,7 +10710,7 @@
       "sort_order": 638,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/619/",
@@ -10728,7 +10728,7 @@
       "sort_order": 639,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/620/",
@@ -10746,7 +10746,7 @@
       "sort_order": 640,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/621/",
@@ -10764,7 +10764,7 @@
       "sort_order": 641,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/622/",
@@ -10782,7 +10782,7 @@
       "sort_order": 642,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/623/",
@@ -11654,7 +11654,7 @@
       "sort_order": 687,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_NOUG",
+        "crop": "nug",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/672/",
         "release_date": "1988-01-01",
@@ -11673,7 +11673,7 @@
       "sort_order": 688,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_NOUG",
+        "crop": "nug",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/673/",
         "release_date": "1988-01-01",
@@ -11692,7 +11692,7 @@
       "sort_order": 689,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_NOUG",
+        "crop": "nug",
         "source": "Domestic",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/674/",
         "release_date": "1994-01-01",
@@ -14238,7 +14238,7 @@
       "sort_order": 821,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/854/",
@@ -14255,7 +14255,7 @@
       "sort_order": 822,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "release_year": 2023,
         "official_name": "Gishen (Acc204669-1)",
         "certification_status": "CERTIFIED"
@@ -14268,7 +14268,7 @@
       "sort_order": 823,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/856/",
@@ -14285,7 +14285,7 @@
       "sort_order": 824,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/857/",
@@ -14924,7 +14924,7 @@
       "sort_order": 859,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/900/",
@@ -14941,7 +14941,7 @@
       "sort_order": 860,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "source": "Domestic",
         "category": "Cereal Crops",
         "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/901/",
@@ -14958,7 +14958,7 @@
       "sort_order": 861,
       "display_i18n": {},
       "attributes": {
-        "crop": "CROP_BARLEY",
+        "crop": "food_barley",
         "release_year": 2023,
         "official_name": "Fetenech (GNT1808)",
         "certification_status": "CERTIFIED"
