@@ -871,6 +871,11 @@ def check_crop_sown_samples(pack_dir, r):
             for field, attr in CROP_LEFT_OUT.items():
                 if field in row and attr not in lists:
                     r.error(f"{label}: {field} is set but the pack has no {attr} list; leave the field out")
+                elif field in row and row[field] is not None:
+                    # The pack ships the list now: the value must be one of its codes.
+                    for val in row[field] if isinstance(row[field], list) else [row[field]]:
+                        if val not in lists[attr]:
+                            r.error(f"{label}: {field}={val!r} is not a value of {attr}")
             # Sowing and Harvest: a Clustered row is saved under Land ID (cluster), which the form
             # requires while Clustered is ticked (97g_sowing_harvest_land_rows.sql in cropsown-regsitry).
             if section in ("sowing", "harvest") and "CLUSTERED" in (row.get("cluster_status") or [])                     and row.get("cluster_land_id") != land_id:
