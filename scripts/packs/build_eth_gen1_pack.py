@@ -37,7 +37,7 @@ What is taken from where
 - boundaries/: OCHA polygons (--polygons, the ETH pack) re-keyed to the Gen 1
   id of the unit they were matched to. Gen 1 has no link to OCHA, so the match
   is made here, conservatively (see "Polygon matching"), and written to
-  migration/polygon_match.csv for a person to review. Units with no match have
+  review/polygon_match.csv for a person to review. Units with no match have
   no polygon; kebeles never do (OCHA has none).
 
 Polygon matching
@@ -88,6 +88,10 @@ NOISE = ("subcity", "zone", "ketema", "astedader", "astedadar", "town", "city",
 REGION_ALIASES = {"oromiya": "oromia", "ethiopiasomali": "somali", "hareri": "harari",
                   "direawa": "diredawa", "diredawaastedadar": "diredawa",
                   "benishangulgumuz": "benishangulgumuz", "southwestethiopiapeople": "southwestethiopia"}
+# When two Gen 1 units propose the same OCHA unit: strongest evidence first.
+METHOD_RANK = {"code+name": 0, "name": 1, "name+region": 2}
+# Marks an urban unit ("Goba town", "Goba Ketema"); a rural woreda has none.
+URBAN = ("town", "ketema", "astedader", "astedadar", "city", "administration")
 SOURCE_FILES = ("01_regions.csv", "02_zones.csv", "03_woredas.csv", "04_kebeles.csv")
 
 
@@ -101,6 +105,11 @@ def write_json(path, data):
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(data, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
+
+
+def is_urban(name):
+    s = name.lower()
+    return any(w in s for w in URBAN)
 
 
 def norm(name):
@@ -157,46 +166,76 @@ def match_polygons(units, base_values, base_features):
         if v.get("parent_level_value_id"):
             kids[v["parent_level_value_id"]].append(v["level_value_id"])
     matched = {COUNTRY["id"]: ("ET", "root", 1.0)}
-    review = []
-    for lvl, code, name, parent in units:
-        if lvl == "kebele":
-            continue
-        pm = matched.get(parent)
-        via_region = False
-        if not pm and lvl == "woreda":
-            # The zone did not match (zone names differ most between Gen 1 and OCHA):
-            # fall back to the matched region, by name only, and say so.
-            zone_parent = next(u[3] for u in units if u[1] == parent)
-            pm = matched.get(zone_parent)
-            via_region = bool(pm)
-        if not pm:
-            review.append((lvl, code, name, parent, "", "", "", "parent has no polygon"))
-            continue
-        pcode_parent = pm[0]
-        if via_region:
-            cand = [w for z in kids.get(pcode_parent, []) for w in kids.get(z, []) if w in has_poly[lvl]]
-        else:
-            cand = [c for c in kids.get(pcode_parent, []) if c in has_poly[lvl]]
-        pick, method, ratio = None, "", 0.0
-        if code in cand and not via_region:
-            ratio = difflib.SequenceMatcher(None, norm(name), norm(ocha[code]["level_value_mnemonic"])).ratio()
-            same = norm(name) in norm(ocha[code]["level_value_mnemonic"]) or norm(ocha[code]["level_value_mnemonic"]) in norm(name)
-            if ratio >= NAME_RATIO or (same and norm(name)):
-                pick, method = code, "code+name"
-        if pick is None:
-            same_name = [c for c in cand if norm(ocha[c]["level_value_mnemonic"]) == norm(name) and norm(name)]
-            if len(same_name) == 1:
-                pick, method = same_name[0], "name+region" if via_region else "name"
-                ratio = 1.0
-        if pick is None:
-            why = "code matches an OCHA unit with a different name" if code in cand else "no unique match under the matched parent"
-            review.append((lvl, code, name, parent, "", "", "", why))
-            continue
-        if any(m[0] == pick for m in matched.values()):
-            review.append((lvl, code, name, parent, pick, method, f"{ratio:.2f}", "OCHA unit already used by another Gen 1 unit"))
-            continue
-        matched[code] = (pick, method, ratio)
-        review.append((lvl, code, name, parent, pick, method, f"{ratio:.2f}", ""))
+    review_by_code = {}
+    for level in ("region", "zone", "woreda"):
+        proposals = []  # (code, name, parent, pick, method, ratio)
+        for lvl, code, name, parent in units:
+            if lvl != level:
+                continue
+            pm = matched.get(parent)
+            via_region = False
+            if not pm and lvl == "woreda":
+                # The zone did not match (zone names differ most between Gen 1 and OCHA):
+                # fall back to the matched region, by name only, and say so.
+                zone_parent = next(u[3] for u in units if u[1] == parent)
+                pm = matched.get(zone_parent)
+                via_region = bool(pm)
+            if not pm:
+                review_by_code[code] = (lvl, code, name, parent, "", "", "", "parent has no polygon")
+                continue
+            pcode_parent = pm[0]
+            if via_region:
+                cand = [w for z in kids.get(pcode_parent, []) for w in kids.get(z, []) if w in has_poly[lvl]]
+            else:
+                cand = [c for c in kids.get(pcode_parent, []) if c in has_poly[lvl]]
+            pick, method, ratio = None, "", 0.0
+            if code in cand and not via_region:
+                ratio = difflib.SequenceMatcher(None, norm(name), norm(ocha[code]["level_value_mnemonic"])).ratio()
+                same = norm(name) in norm(ocha[code]["level_value_mnemonic"]) or norm(ocha[code]["level_value_mnemonic"]) in norm(name)
+                if ratio >= NAME_RATIO or (same and norm(name)):
+                    pick, method = code, "code+name"
+            if pick is None:
+                same_name = [c for c in cand if norm(ocha[c]["level_value_mnemonic"]) == norm(name) and norm(name)]
+                if len(same_name) == 1:
+                    pick, method = same_name[0], "name+region" if via_region else "name"
+                    ratio = 1.0
+            if pick is None:
+                why = "code matches an OCHA unit with a different name" if code in cand else "no unique match under the matched parent"
+                review_by_code[code] = (lvl, code, name, parent, "", "", "", why)
+                continue
+            proposals.append((code, name, parent, pick, method, ratio))
+
+        # Several Gen 1 units can propose the same OCHA unit (a town and its rural
+        # woreda share a name once "Ketema" etc. are dropped). The strongest evidence
+        # wins, whatever the order of the input; if two are equally strong neither gets it.
+        by_pick = defaultdict(list)
+        for prop in proposals:
+            by_pick[prop[3]].append(prop)
+
+        def strength(prop):
+            code, name, parent, pick, method, ratio = prop
+            o = ocha[pick]
+            return (METHOD_RANK[method],
+                    0 if is_urban(name) == is_urban(o["level_value_mnemonic"]) else 1,
+                    0 if name.strip().lower() == o["level_value_mnemonic"].strip().lower() else 1,
+                    0 if o.get("parent_level_value_id") == parent else 1,
+                    -ratio)
+
+        for pick, group in by_pick.items():
+            group.sort(key=strength)
+            best = strength(group[0])
+            tied = [g for g in group if strength(g) == best]
+            for g in group:
+                code, name, parent, _, method, ratio = g
+                if len(tied) == 1 and g is group[0]:
+                    matched[code] = (pick, method, ratio)
+                    why = ""
+                elif g in tied:
+                    why = "two Gen 1 units match this OCHA unit equally well; neither is used"
+                else:
+                    why = "OCHA unit already used by another Gen 1 unit"
+                review_by_code[code] = (level, code, name, parent, pick, method, f"{ratio:.2f}", why)
+    review = [review_by_code[code] for lvl, code, _, _ in units if lvl != "kebele"]
     return matched, review
 
 
@@ -235,6 +274,7 @@ def main():
     base_features = {m: read_json(os.path.join(args.polygons, "boundaries", f"{m}.geojson"))["features"]
                      for m in LEVELS[:4]}
     matched, review = match_polygons(units, base_values, base_features)
+    ocha_by_id = {v["level_value_id"]: v for v in base_values}
     # Every matched polygon is kept at every level. The manifest declares
     # boundary_coverage, so the validator accepts a parent whose children are
     # only partly drawn and still flags a parent the children overshoot.
@@ -279,11 +319,26 @@ def main():
     write_json(os.path.join(args.out, "address.json"), address)
 
     review.sort(key=lambda r: (LEVELS.index(r[0]), r[1]))
-    os.makedirs(os.path.join(args.out, "migration"), exist_ok=True)
-    with open(os.path.join(args.out, "migration", "polygon_match.csv"), "w", encoding="utf-8", newline="") as fh:
+    os.makedirs(os.path.join(args.out, "review"), exist_ok=True)
+    with open(os.path.join(args.out, "review", "polygon_match.csv"), "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, lineterminator="\n")
-        w.writerow(["level", "gen1_code", "gen1_name", "gen1_parent", "ocha_pcode", "method", "name_ratio", "reason_no_polygon"])
-        w.writerows(review)
+        w.writerow(["level", "gen1_code", "gen1_name", "gen1_parent", "gen1_parent_name",
+                    "ocha_pcode", "ocha_name", "ocha_parent", "ocha_parent_name",
+                    "same_code", "same_parent_code", "method", "name_ratio", "polygon_kept",
+                    "reason_no_polygon", "ocha_name_at_gen1_code"])
+        for lvl, code, name, parent, pick, method, ratio, why in review:
+            o = ocha_by_id.get(pick, {})
+            op = o.get("parent_level_value_id", "")
+            # OCHA's own unit that carries this Gen 1 code, so a reader sees what the
+            # code means over there even when the names disagree and no polygon was used.
+            same_code_unit = ocha_by_id.get(code, {}).get("level_value_mnemonic", "")
+            w.writerow([lvl, code, name, parent, by_id[parent]["level_value_mnemonic"] if parent in by_id else "",
+                        pick, o.get("level_value_mnemonic", ""), op,
+                        ocha_by_id.get(op, {}).get("level_value_mnemonic", ""),
+                        ("yes" if pick == code else "no") if pick else "",
+                        ("yes" if op == parent else "no") if pick else "",
+                        method, ratio, "yes" if pick and not why else "no", why,
+                        same_code_unit if not (pick and not why) else ""])
 
     counts = {m: sum(1 for v in values if v["level_id"] == level_ids[m]) for m in LEVELS}
     base_manifest = read_json(os.path.join(args.polygons, "manifest.json"))
@@ -304,7 +359,7 @@ def main():
         "boundary_coverage": coverage,
     })
     print(f"ETH-GEN1: units {counts}; polygons {coverage}")
-    print(f"  review list: {os.path.join(args.out, 'migration', 'polygon_match.csv')}")
+    print(f"  review list: {os.path.join(args.out, 'review', 'polygon_match.csv')}")
 
 
 if __name__ == "__main__":

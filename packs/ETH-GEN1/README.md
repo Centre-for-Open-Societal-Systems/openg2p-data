@@ -28,11 +28,24 @@ Code lists, domains and `address.json` are copied from `ETH-OAN`; rebuild those 
 ## Boundaries
 
 Gen 1 has no link to OCHA, so each polygon is matched by code and name, or by name under an
-already-matched parent, and the choice is written to `migration/polygon_match.csv`
-(method, name ratio, and why a unit has none). **That list has not been reviewed by a person.**
-Review the `name+region` rows first: they are the weakest (the OCHA woreda may sit in a
-different zone than the Gen 1 one). A region or zone keeps its polygon only when every unit
-under it has one, so today no region and 10 zones are drawn. Kebeles have none: OCHA has no kebele level.
+already-matched parent, and the choice is written to `review/polygon_match.csv`. **That list has not
+been reviewed by a person.** Review the `name+region` rows first: they are the weakest (the OCHA
+woreda may sit in a different zone than the Gen 1 one). When two Gen 1 units want the same OCHA
+polygon, the stronger match gets it (method, then urban/rural wording, then exact name, then the
+same parent code); if they tie neither gets it. Every matched polygon is kept, so 14 regions, 52 zones
+and 613 woredas are drawn (the manifest's `boundary_coverage`). Kebeles have none: OCHA has no kebele level.
+
+`review/polygon_match.csv` has one row per region, zone and woreda:
+
+| Column | Meaning |
+|---|---|
+| `gen1_code`, `gen1_name`, `gen1_parent`, `gen1_parent_name` | the Gen 1 unit and its parent |
+| `ocha_pcode`, `ocha_name`, `ocha_parent`, `ocha_parent_name` | the OCHA unit it was matched to and that unit's parent |
+| `same_code`, `same_parent_code` | whether the Gen 1 and OCHA codes, and their parent codes, are equal |
+| `method`, `name_ratio` | `code+name`, `name` or `name+region`, and how alike the names are |
+| `polygon_kept` | `yes` if the unit has a polygon in the pack |
+| `reason_no_polygon` | why not, when there is no polygon (including a lost tie) |
+| `ocha_name_at_gen1_code` | with no polygon: the name OCHA gives to the unit that carries the same code, if any |
 
 ## Selecting it
 
