@@ -1,0 +1,311 @@
+#!/usr/bin/env python3
+"""Build the ETH-GEN1 pack: Ethiopia's geography with the Gen 1 codes unchanged.
+
+    python build_eth_gen1_pack.py --source sources/gen1_geography \\
+        --polygons ../../packs/ETH --lists-from ../../packs/ETH-OAN \\
+        --out ../../packs/ETH-GEN1
+
+Why a third Ethiopia pack
+-------------------------
+`ETH-OAN` re-minted Gen 1's location codes into OCHA-style P-codes (ET + two
+digits per level, a child's code starting with its parent's). Gen 1 never
+worked that way: its codes are labels, and the hierarchy is held by the parent
+links. Re-minting collided codes and put some units under the wrong parent.
+`ETH-GEN1` loads Gen 1 as it is:
+
+- `level_value_id` is the Gen 1 `code`, character for character. Nothing is
+  padded, prefixed or re-numbered. The parent is the Gen 1 parent link
+  (`region_code`, `zone_code`, `woreda_code`).
+- The only unit not in Gen 1 is the country root, `ET`, which MDS needs as a
+  single root. No Gen 1 code is `ET`; the build stops if one ever is.
+- `pcode` is kept equal to the id, as the pack contract (validate_pack.py)
+  requires, but here it is a Gen 1 code, not an OCHA P-code. `pcode_source`
+  says `Gen 1` so nobody reads it as one. Gen 1's own `pcode` column is empty.
+- Codes are not required to nest. validate_pack.py skips the "child extends
+  parent" rule for a pack whose manifest sets `"code_nesting": false`; every
+  other check stays.
+
+What is taken from where
+------------------------
+- Hierarchy, names and codes: the four Gen 1 CSVs in --source (a PROD export,
+  01_regions.csv .. 04_kebeles.csv). The manifest records their SHA-256.
+- Code lists, domains and address.json: copied from --lists-from (ETH-OAN),
+  which already carries the Gen 1 values. Rebuild ETH-OAN's lists first
+  (`build_eth_oan_pack.py --lists-only`) if they have changed.
+- Samples are NOT built: the sample people sit on ETH-OAN kebele ids, which do
+  not exist here. Registries that seed sample data need them re-pointed.
+- boundaries/: OCHA polygons (--polygons, the ETH pack) re-keyed to the Gen 1
+  id of the unit they were matched to. Gen 1 has no link to OCHA, so the match
+  is made here, conservatively (see "Polygon matching"), and written to
+  migration/polygon_match.csv for a person to review. Units with no match have
+  no polygon; kebeles never do (OCHA has none).
+
+Polygon matching
+----------------
+A polygon is attached only when the OCHA unit's parent is the OCHA unit already
+matched to the Gen 1 parent, so a child can never be drawn under the wrong
+parent. Within that, a unit is matched by:
+  1. `code+name`: the Gen 1 code equals the OCHA P-code (compared as written,
+     no padding) AND the names are close (see NAME_RATIO). The code alone is not
+     enough: reused codes are what put units under the wrong parent before.
+  2. `name`: exactly one child of the matched OCHA parent has the same
+     normalised name.
+  3. `name+region` (woredas only, when the zone found no match): exactly one
+     woreda anywhere in the matched OCHA region has the same normalised name.
+     Weaker than 1 and 2, so review these first: the OCHA woreda may sit in a
+     different zone than the Gen 1 one.
+Anything else is left without a polygon and listed with the reason.
+
+Duplicate names
+---------------
+Master Data rejects two units with the same mnemonic under one parent. Gen 1
+has such groups (mostly kebeles). The second and later get the code appended to
+their mnemonic, as ETH-OAN does; `display_name` is unchanged.
+
+Output is deterministic: the same inputs give a byte-identical pack.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import difflib
+import hashlib
+import json
+import os
+import re
+import shutil
+from collections import defaultdict
+
+LEVELS = ["country", "region", "zone", "woreda", "kebele"]
+COUNTRY = {"id": "ET", "name": "Ethiopia"}
+OWN_SOURCE = "Gen 1"
+# Close enough to call two names the same place when the codes also agree.
+NAME_RATIO = 0.75
+# Words that vary between Gen 1 and OCHA without naming a different place.
+NOISE = ("subcity", "zone", "ketema", "astedader", "astedadar", "town", "city",
+         "special", "woreda", "wereda", "administration", "people", "peoples")
+REGION_ALIASES = {"oromiya": "oromia", "ethiopiasomali": "somali", "hareri": "harari",
+                  "direawa": "diredawa", "diredawaastedadar": "diredawa",
+                  "benishangulgumuz": "benishangulgumuz", "southwestethiopiapeople": "southwestethiopia"}
+SOURCE_FILES = ("01_regions.csv", "02_zones.csv", "03_woredas.csv", "04_kebeles.csv")
+
+
+def read_json(path):
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def write_json(path, data):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        json.dump(data, fh, indent=2, ensure_ascii=False)
+        fh.write("\n")
+
+
+def norm(name):
+    s = re.sub(r"[^a-z0-9]", "", name.lower())
+    for w in NOISE:
+        s = s.replace(w, "")
+    return REGION_ALIASES.get(s, s)
+
+
+def read_source(source):
+    rows = {}
+    digest = hashlib.sha256()
+    for fname in SOURCE_FILES:
+        path = os.path.join(source, fname)
+        with open(path, "rb") as fh:
+            digest.update(fh.read())
+        with open(path, encoding="utf-8", newline="") as fh:
+            rows[fname[3:-4]] = list(csv.DictReader(fh))
+    return rows, digest.hexdigest()
+
+
+def gen1_units(rows):
+    """[(level, code, name, parent code)] straight from the CSVs; stops on any break in the hierarchy."""
+    units = []
+    for r in rows["regions"]:
+        units.append(("region", r["code"], r["name"], COUNTRY["id"]))
+    for r in rows["zones"]:
+        units.append(("zone", r["code"], r["name"], r["region_code"]))
+    for r in rows["woredas"]:
+        units.append(("woreda", r["code"], r["name"], r["zone_code"]))
+    for r in rows["kebeles"]:
+        units.append(("kebele", r["code"], r["name"], r["woreda_code"]))
+    seen, level_of = set(), {COUNTRY["id"]: "country"}
+    for lvl, code, _, _ in units:
+        if not code or code != code.strip():
+            raise SystemExit(f"{lvl} has an empty or padded code {code!r}")
+        if code in seen or code == COUNTRY["id"]:
+            raise SystemExit(f"code {code!r} is used twice (ids are unique across every level)")
+        seen.add(code)
+        level_of[code] = lvl
+    for lvl, code, _, parent in units:
+        want = LEVELS[LEVELS.index(lvl) - 1]
+        if level_of.get(parent) != want:
+            raise SystemExit(f"{lvl} {code}: parent {parent!r} is not a {want}")
+    return units
+
+
+def match_polygons(units, base_values, base_features):
+    """{gen1 code: (ocha pcode, method, ratio)} and review rows for every region/zone/woreda."""
+    ocha = {v["level_value_id"]: v for v in base_values}
+    has_poly = {m: {f["properties"]["pcode"] for f in fs} for m, fs in base_features.items()}
+    kids = defaultdict(list)
+    for v in base_values:
+        if v.get("parent_level_value_id"):
+            kids[v["parent_level_value_id"]].append(v["level_value_id"])
+    matched = {COUNTRY["id"]: ("ET", "root", 1.0)}
+    review = []
+    for lvl, code, name, parent in units:
+        if lvl == "kebele":
+            continue
+        pm = matched.get(parent)
+        via_region = False
+        if not pm and lvl == "woreda":
+            # The zone did not match (zone names differ most between Gen 1 and OCHA):
+            # fall back to the matched region, by name only, and say so.
+            zone_parent = next(u[3] for u in units if u[1] == parent)
+            pm = matched.get(zone_parent)
+            via_region = bool(pm)
+        if not pm:
+            review.append((lvl, code, name, parent, "", "", "", "parent has no polygon"))
+            continue
+        pcode_parent = pm[0]
+        if via_region:
+            cand = [w for z in kids.get(pcode_parent, []) for w in kids.get(z, []) if w in has_poly[lvl]]
+        else:
+            cand = [c for c in kids.get(pcode_parent, []) if c in has_poly[lvl]]
+        pick, method, ratio = None, "", 0.0
+        if code in cand and not via_region:
+            ratio = difflib.SequenceMatcher(None, norm(name), norm(ocha[code]["level_value_mnemonic"])).ratio()
+            same = norm(name) in norm(ocha[code]["level_value_mnemonic"]) or norm(ocha[code]["level_value_mnemonic"]) in norm(name)
+            if ratio >= NAME_RATIO or (same and norm(name)):
+                pick, method = code, "code+name"
+        if pick is None:
+            same_name = [c for c in cand if norm(ocha[c]["level_value_mnemonic"]) == norm(name) and norm(name)]
+            if len(same_name) == 1:
+                pick, method = same_name[0], "name+region" if via_region else "name"
+                ratio = 1.0
+        if pick is None:
+            why = "code matches an OCHA unit with a different name" if code in cand else "no unique match under the matched parent"
+            review.append((lvl, code, name, parent, "", "", "", why))
+            continue
+        if any(m[0] == pick for m in matched.values()):
+            review.append((lvl, code, name, parent, pick, method, f"{ratio:.2f}", "OCHA unit already used by another Gen 1 unit"))
+            continue
+        matched[code] = (pick, method, ratio)
+        review.append((lvl, code, name, parent, pick, method, f"{ratio:.2f}", ""))
+    return matched, review
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--source", required=True, help="folder with the four Gen 1 CSVs")
+    ap.add_argument("--polygons", required=True, help="OCHA pack to take polygons from (packs/ETH)")
+    ap.add_argument("--lists-from", required=True, help="pack whose codelists/domains/address.json to copy (packs/ETH-OAN)")
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--version", default="2026-12-04")
+    args = ap.parse_args()
+
+    rows, source_sha = read_source(args.source)
+    units = gen1_units(rows)
+    level_ids = {m: f"l{i}" for i, m in enumerate(LEVELS)}
+
+    values = [{
+        "level_value_id": COUNTRY["id"], "level_id": "l0", "level_value_mnemonic": COUNTRY["name"],
+        "parent_level_value_id": None, "pcode": COUNTRY["id"], "pcode_source": OWN_SOURCE,
+        "display_name": COUNTRY["name"],
+    }]
+    for lvl, code, name, parent in units:
+        values.append({
+            "level_value_id": code, "level_id": level_ids[lvl], "level_value_mnemonic": name,
+            "parent_level_value_id": parent, "pcode": code, "pcode_source": OWN_SOURCE, "display_name": name,
+        })
+    seen = set()
+    for v in values:
+        key = (v["level_id"], v["parent_level_value_id"], v["level_value_mnemonic"])
+        if key in seen:
+            v["level_value_mnemonic"] = f"{v['level_value_mnemonic']} ({v['level_value_id']})"
+        seen.add(key)
+    by_id = {v["level_value_id"]: v for v in values}
+
+    base_values = read_json(os.path.join(args.polygons, "values.json"))
+    base_features = {m: read_json(os.path.join(args.polygons, "boundaries", f"{m}.geojson"))["features"]
+                     for m in LEVELS[:4]}
+    matched, review = match_polygons(units, base_values, base_features)
+    # Every matched polygon is kept at every level. The manifest declares
+    # boundary_coverage, so the validator accepts a parent whose children are
+    # only partly drawn and still flags a parent the children overshoot.
+    ocha_geom = {(m, f["properties"]["pcode"]): f for m, fs in base_features.items() for f in fs}
+
+    if os.path.isdir(args.out):
+        keep = os.path.join(args.out, "README.md")
+        readme = open(keep, encoding="utf-8").read() if os.path.exists(keep) else None
+        shutil.rmtree(args.out)
+        if readme is not None:
+            os.makedirs(args.out)
+            with open(keep, "w", encoding="utf-8", newline="\n") as fh:
+                fh.write(readme)
+
+    write_json(os.path.join(args.out, "levels.json"), [
+        {"level_id": level_ids[m], "level_mnemonic": m,
+         "parent_level_id": level_ids[LEVELS[i - 1]] if i else None} for i, m in enumerate(LEVELS)])
+    write_json(os.path.join(args.out, "values.json"), values)
+
+    coverage = {m: 0 for m in LEVELS}
+    os.makedirs(os.path.join(args.out, "boundaries"))
+    for m in LEVELS[:4]:
+        feats = []
+        for code, (pick, _, _) in matched.items():
+            if by_id[code]["level_id"] != level_ids[m] or (m, pick) not in ocha_geom:
+                continue
+            f = ocha_geom[(m, pick)]
+            feats.append({**f, "properties": {
+                "pcode": code, "area_name": by_id[code]["display_name"],
+                "parent_pcode": by_id[code]["parent_level_value_id"], "level": m}})
+        feats.sort(key=lambda f: f["properties"]["pcode"])
+        coverage[m] = len(feats)
+        with open(os.path.join(args.out, "boundaries", f"{m}.geojson"), "w", encoding="utf-8", newline="\n") as fh:
+            json.dump({"type": "FeatureCollection", "features": feats}, fh, ensure_ascii=False)
+            fh.write("\n")
+
+    for sub in ("codelists", "domains"):
+        src = os.path.join(args.lists_from, sub)
+        if os.path.isdir(src):
+            shutil.copytree(src, os.path.join(args.out, sub))
+    address = read_json(os.path.join(args.lists_from, "address.json"))
+    write_json(os.path.join(args.out, "address.json"), address)
+
+    review.sort(key=lambda r: (LEVELS.index(r[0]), r[1]))
+    os.makedirs(os.path.join(args.out, "migration"), exist_ok=True)
+    with open(os.path.join(args.out, "migration", "polygon_match.csv"), "w", encoding="utf-8", newline="") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(["level", "gen1_code", "gen1_name", "gen1_parent", "ocha_pcode", "method", "name_ratio", "reason_no_polygon"])
+        w.writerows(review)
+
+    counts = {m: sum(1 for v in values if v["level_id"] == level_ids[m]) for m in LEVELS}
+    base_manifest = read_json(os.path.join(args.polygons, "manifest.json"))
+    write_json(os.path.join(args.out, "manifest.json"), {
+        "country": "ETH",
+        "synthetic": False,
+        "source": "Gen 1 (ATI Odoo) PROD location lists, codes unchanged; polygons from OCHA COD-AB matched by name under a matched parent",
+        "source_sha256": source_sha,
+        "base_pack": "ETH-OAN (lists) / ETH (polygons)",
+        "polygon_pack_version": base_manifest.get("version"),
+        "license": base_manifest["license"],
+        "license_note": base_manifest.get("license_note"),
+        "version": args.version,
+        "identifier": "Gen 1 location code used as level_value_id (not an OCHA P-code; codes do not nest)",
+        "code_nesting": False,
+        "levels": LEVELS,
+        "unit_counts": counts,
+        "boundary_coverage": coverage,
+    })
+    print(f"ETH-GEN1: units {counts}; polygons {coverage}")
+    print(f"  review list: {os.path.join(args.out, 'migration', 'polygon_match.csv')}")
+
+
+if __name__ == "__main__":
+    main()

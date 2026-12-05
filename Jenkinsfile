@@ -94,7 +94,7 @@ pipeline {
         // pass for these. Other packs are validated and reported, not gated:
         // upstream's ETH and XKM fail today (no head_of_household value since
         // OpenG2P/openg2p-data e043ffc), and PR checks stop new errors in them.
-        GATED_PACKS      = 'ETH-OAN'
+        GATED_PACKS      = 'ETH-OAN ETH-GEN1'
 
         // Image: eoan/<repository>/<image>, the OAN standard (oan-helm
         // docs/release/naming-standard.md, section 6): repository openg2p-data,
