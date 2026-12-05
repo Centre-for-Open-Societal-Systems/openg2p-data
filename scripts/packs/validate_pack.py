@@ -1477,7 +1477,9 @@ def validate(pack_dir):
         pd = depth_of.get(vals[parent].get("level_id"))
         if d is not None and pd is not None and pd != d - 1:
             r.error(f"unit {vid} (depth {d}) has a parent at depth {pd}")
-        if not str(vid).startswith(str(parent)):
+        # A pack that mirrors another system's codes (ETH-GEN1) says so in its
+        # manifest: its ids are labels and the parent link is the hierarchy.
+        if manifest.get("code_nesting", True) and not str(vid).startswith(str(parent)):
             r.error(f"P-code {vid} does not extend its parent {parent}")
     if n_roots != 1:
         r.error(f"expected exactly 1 root unit, found {n_roots}")
@@ -1590,6 +1592,13 @@ def validate(pack_dir):
         # share means the generator's nesting is broken.
         (r.error if pct > 2.0 else r.warn)(msg)
 
+    # A pack that declares boundary_coverage draws only some units. For a parent
+    # with an undrawn child the drawn children can legitimately cover less than
+    # the parent, so only an overshoot is checked there.
+    all_kids = {}
+    for v in values:
+        if v.get("parent_level_value_id"):
+            all_kids.setdefault(v["parent_level_value_id"], []).append(v["level_value_id"])
     kids_area = {}
     for v in values:
         parent = v.get("parent_level_value_id")
@@ -1604,7 +1613,8 @@ def validate(pack_dir):
             r.error(f"{parent} has zero area")
             continue
         ratio = area / pa
-        if abs(ratio - 1.0) > AREA_TOLERANCE:
+        partial = coverage is not None and not all(c in geoms for c in all_kids.get(parent, []))
+        if (ratio - 1.0 > AREA_TOLERANCE) if partial else (abs(ratio - 1.0) > AREA_TOLERANCE):
             bad.append((parent, ratio))
     if bad:
         worst = sorted(bad, key=lambda t: abs(t[1] - 1))[-3:]

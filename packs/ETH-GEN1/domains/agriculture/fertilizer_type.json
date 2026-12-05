@@ -1,0 +1,78 @@
+{
+  "attribute_id": "FERTILIZER_TYPE",
+  "attribute_code": "FERTILIZER_TYPE",
+  "attribute_display": "Fertiliser type",
+  "is_hierarchical": false,
+  "values": [
+    {
+      "value_id": "FERT_UREA",
+      "value_code": "FERT_UREA",
+      "value_display": "Urea",
+      "sort_order": 1,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FERT_DAP",
+      "value_code": "FERT_DAP",
+      "value_display": "DAP (diammonium phosphate)",
+      "sort_order": 2,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FERT_NPS",
+      "value_code": "FERT_NPS",
+      "value_display": "NPS (nitrogen, phosphorus and sulphur)",
+      "sort_order": 3,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FERT_NPSB",
+      "value_code": "FERT_NPSB",
+      "value_display": "NPSB (nitrogen, phosphorus, sulphur and boron)",
+      "sort_order": 4,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FERT_NPSZNB",
+      "value_code": "FERT_NPSZNB",
+      "value_display": "NPSZnB (nitrogen, phosphorus, sulphur, zinc and boron)",
+      "sort_order": 5,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FERT_COMPOST",
+      "value_code": "FERT_COMPOST",
+      "value_display": "Compost",
+      "sort_order": 6,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FERT_MANURE",
+      "value_code": "FERT_MANURE",
+      "value_display": "Manure",
+      "sort_order": 7,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FERT_BIO_RHIZO",
+      "value_code": "FERT_BIO_RHIZO",
+      "value_display": "Bio-rhizobium",
+      "sort_order": 8,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FERT_ZINC_BORON",
+      "value_code": "FERT_ZINC_BORON",
+      "value_display": "Zinc and boron micronutrients",
+      "sort_order": 9,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "FERT_LIME",
+      "value_code": "FERT_LIME",
+      "value_display": "Agricultural lime",
+      "sort_order": 10,
+      "display_i18n": {}
+    }
+  ]
+}
