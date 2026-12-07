@@ -6,6 +6,22 @@
 Exits non-zero on the first pack that fails, so this works as a CI gate and as a
 pre-commit check after regenerating a pack.
 
+Local changes to upstream rules
+-------------------------------
+This file began as OpenG2P/openg2p-data scripts/packs/validate_pack.py (upstream
+commit b67bdc8) and COSS has extended it since (samples, code lists, declared
+boundary coverage). Two upstream RULES are loosened here, each marked
+"COSS CHANGE" in the code so they are not mistaken for upstream behaviour or
+lost when upstream changes are merged in:
+
+  1. P-codes must nest ("a child's code extends its parent's"). Skipped for a
+     pack whose manifest sets "code_nesting": false (ETH-OAN, whose ids are Gen 1
+     codes and whose hierarchy is the parent link).
+  2. Children must tile their parent (area within AREA_TOLERANCE). For a pack
+     that declares "boundary_coverage", a parent with at least one undrawn child
+     is checked for overshoot only, because its drawn children cannot be
+     expected to cover it. Upstream flags undershoot too.
+
 Why this exists
 ---------------
 A pack is a contract between three things that never run together: a generator
@@ -1494,8 +1510,9 @@ def validate(pack_dir):
         pd = depth_of.get(vals[parent].get("level_id"))
         if d is not None and pd is not None and pd != d - 1:
             r.error(f"unit {vid} (depth {d}) has a parent at depth {pd}")
-        # A pack that mirrors another system's codes (ETH-OAN, from Gen 1) says so in its
-        # manifest: its ids are labels and the parent link is the hierarchy.
+        # COSS CHANGE (upstream always requires nesting): a pack that mirrors another
+        # system's codes (ETH-OAN, from Gen 1) says so in its manifest with
+        # "code_nesting": false: its ids are labels and the parent link is the hierarchy.
         if manifest.get("code_nesting", True) and not str(vid).startswith(str(parent)):
             r.error(f"P-code {vid} does not extend its parent {parent}")
     if n_roots != 1:
@@ -1609,9 +1626,11 @@ def validate(pack_dir):
         # share means the generator's nesting is broken.
         (r.error if pct > 2.0 else r.warn)(msg)
 
-    # A pack that declares boundary_coverage draws only some units. For a parent
-    # with an undrawn child the drawn children can legitimately cover less than
-    # the parent, so only an overshoot is checked there.
+    # COSS CHANGE (upstream flags any difference beyond AREA_TOLERANCE): a pack that
+    # declares boundary_coverage draws only some units. For a parent with an undrawn
+    # child the drawn children can legitimately cover less than the parent, so only
+    # an overshoot is checked there. Parents whose children are all drawn, and every
+    # pack without boundary_coverage, are checked both ways as before.
     all_kids = {}
     for v in values:
         if v.get("parent_level_value_id"):
