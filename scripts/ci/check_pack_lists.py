@@ -12,6 +12,7 @@ looks for in every packs/*/codelists/*.json and packs/*/domains/*/*.json:
   - a display name cut off by its source ("Deka (ETBW …")
   - unbalanced brackets, usually the same truncation
   - Ethiopic script in value_display: a translation belongs in display_i18n
+    (except a name the pack's manifest keeps from its source: list_checks.names_kept_from_gen1)
   - two values that read the same in one dropdown. Values are compared within
     their scope: the same parent, and the same value of every attribute that
     points at another list (x-list-ref), so "Afar" may be both a cattle and a
@@ -49,6 +50,9 @@ BUILT = "packs/ETH-OAN"
 ETHIOPIC = re.compile(r"[ሀ-᎟ⶀ-⷟꬀-꬯]")
 # A display ending in a separator lost whatever followed it.
 DANGLING = re.compile(r"[–—\-:/,(]\s*$")
+# A pack may keep some shown names exactly as its source has them (ETH-OAN: Gen1's), in its
+# manifest: "list_checks": {"names_kept_from_gen1": {LIST: {value_id: name}}}. Such a name is not
+# reported as Ethiopic or as ending in a separator while it is still exactly that name.
 
 
 def tracked(root, *patterns):
@@ -78,6 +82,7 @@ def scope(doc, value):
 def findings(root):
     """{key: message}; the key is stable across checkouts, so two runs can be compared."""
     out = {}
+    kept_names = {}
     for rel in list_files(root):
         doc = read_json(root, rel)
         pack = rel.split("/")[1]
@@ -87,18 +92,24 @@ def findings(root):
         def add(value_id, kind, detail, rel=rel, pack=pack, list_id=list_id):
             out[f"{pack}/{list_id}/{value_id}/{kind}"] = (rel, f"{pack} {list_id} {value_id}: {detail}")
 
+        if pack not in kept_names:
+            manifest = f"packs/{pack}/manifest.json"
+            checks = read_json(root, manifest).get("list_checks", {}) if os.path.exists(os.path.join(root, manifest)) else {}
+            kept_names[pack] = checks.get("names_kept_from_gen1", {})
+        kept = kept_names[pack].get(list_id, {})
         for v in values:
             vid, shown = v.get("value_id"), (v.get("value_display") or "").strip()
             if not shown:
                 add(vid, "empty", "no display name")
                 continue
+            gen1 = kept.get(vid) == v.get("value_display")
             if "…" in shown or "..." in shown:
                 add(vid, "truncated", f"display name cut off: {shown!r}")
-            elif DANGLING.search(shown):
+            elif DANGLING.search(shown) and not gen1:
                 add(vid, "dangling", f"display name ends in a separator, the rest is missing: {shown!r}")
             if shown.count("(") != shown.count(")"):
                 add(vid, "brackets", f"unbalanced brackets: {shown!r}")
-            if ETHIOPIC.search(shown):
+            if ETHIOPIC.search(shown) and not gen1:
                 add(vid, "script", f"Ethiopic in value_display, move it to display_i18n.am: {shown!r}")
 
         same = collections.defaultdict(list)

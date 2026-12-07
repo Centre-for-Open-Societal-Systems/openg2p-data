@@ -29,5 +29,39 @@
     "zone": 85,
     "woreda": 1063,
     "kebele": 0
+  },
+  "list_checks": {
+    "description": "Shown names kept exactly as Gen1 (the OpenAgriNet farmer registry) has them, by decision (Gen1 review, 4 Dec 2026). check_pack_lists.py does not report them as Ethiopic or as ending in a separator while each is still exactly this name.",
+    "names_kept_from_gen1": {
+      "PRIMARY_COOPERATIVE": {
+        "Hara Wazu T/D/B/B/D-": "Hara Wazu T/D/B/B/D-",
+        "ሃ/ትሁን ደራ": "ሃ/ትሁን ደራ",
+        "ላ/ማርያም": "ላ/ማርያም",
+        "መልንየም": "መልንየም",
+        "ሰገን": "ሰገን",
+        "ሸዊት": "ሸዊት",
+        "ተከዘ": "ተከዘ",
+        "ካ/ኣለሙ/": "ካ/ኣለሙ/",
+        "ፍተሓዊት": "ፍተሓዊት",
+        "ሃ/ሰላም": "ሃ/ሰላም",
+        "ላ/አደባባይ": "ላ/አደባባይ",
+        "ሓድነት": "ሓድነት",
+        "ሕውነት": "ሕውነት",
+        "መሰረት": "መሰረት",
+        "ማዕበል": "ማዕበል",
+        "ምዕባለ": "ምዕባለ",
+        "ረዊና": "ረዊና",
+        "ራህዋ": "ራህዋ",
+        "ባ/ቱ/ዓለም": "ባ/ቱ/ዓለም",
+        "ዓወት": "ዓወት",
+        "ዕምበባ": "ዕምበባ",
+        "ዳ/ምሽላም": "ዳ/ምሽላም",
+        "ገ/ጥርቐ": "ገ/ጥርቐ",
+        "ፍ/ሂወት": "ፍ/ሂወት",
+        "ፍ/ልምዓት": "ፍ/ልምዓት",
+        "ፍ/ሰላም": "ፍ/ሰላም",
+        "ፍ/ጀጋኑ": "ፍ/ጀጋኑ"
+      }
+    }
   }
 }

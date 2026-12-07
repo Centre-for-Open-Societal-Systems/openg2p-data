@@ -656,7 +656,7 @@
     {
       "value_id": "ዳ/ምሽላም",
       "value_code": "ዳ/ምሽላም",
-      "value_display": "Da/Mshlam",
+      "value_display": "ዳ/ምሽላም",
       "sort_order": 109,
       "display_i18n": {
         "am": "ዳ/ምሽላም"
@@ -713,7 +713,7 @@
     {
       "value_id": "ሕውነት",
       "value_code": "ሕውነት",
-      "value_display": "Hwnet",
+      "value_display": "ሕውነት",
       "sort_order": 118,
       "display_i18n": {
         "am": "ሕውነት"
@@ -722,7 +722,7 @@
     {
       "value_id": "ሰገን",
       "value_code": "ሰገን",
-      "value_display": "Segen (Gen1 119)",
+      "value_display": "ሰገን",
       "sort_order": 119,
       "display_i18n": {
         "am": "ሰገን"
@@ -731,7 +731,7 @@
     {
       "value_id": "መሰረት",
       "value_code": "መሰረት",
-      "value_display": "Meseret (Gen1 120)",
+      "value_display": "መሰረት",
       "sort_order": 120,
       "display_i18n": {
         "am": "መሰረት"
@@ -740,7 +740,7 @@
     {
       "value_id": "ፍተሓዊት",
       "value_code": "ፍተሓዊት",
-      "value_display": "Ftehawit",
+      "value_display": "ፍተሓዊት",
       "sort_order": 121,
       "display_i18n": {
         "am": "ፍተሓዊት"
@@ -749,7 +749,7 @@
     {
       "value_id": "ምዕባለ",
       "value_code": "ምዕባለ",
-      "value_display": "Mibale (Gen1 122)",
+      "value_display": "ምዕባለ",
       "sort_order": 122,
       "display_i18n": {
         "am": "ምዕባለ"
@@ -758,7 +758,7 @@
     {
       "value_id": "ዓወት",
       "value_code": "ዓወት",
-      "value_display": "Awet (Gen1 123)",
+      "value_display": "ዓወት",
       "sort_order": 123,
       "display_i18n": {
         "am": "ዓወት"
@@ -767,7 +767,7 @@
     {
       "value_id": "ሓድነት",
       "value_code": "ሓድነት",
-      "value_display": "Hadnet (Gen1 124)",
+      "value_display": "ሓድነት",
       "sort_order": 124,
       "display_i18n": {
         "am": "ሓድነት"
@@ -776,7 +776,7 @@
     {
       "value_id": "ማዕበል",
       "value_code": "ማዕበል",
-      "value_display": "Maibel (Gen1 125)",
+      "value_display": "ማዕበል",
       "sort_order": 125,
       "display_i18n": {
         "am": "ማዕበል"
@@ -785,7 +785,7 @@
     {
       "value_id": "ፍ/ሰላም",
       "value_code": "ፍ/ሰላም",
-      "value_display": "F/Selam",
+      "value_display": "ፍ/ሰላም",
       "sort_order": 126,
       "display_i18n": {
         "am": "ፍ/ሰላም"
@@ -794,7 +794,7 @@
     {
       "value_id": "ፍ/ጀጋኑ",
       "value_code": "ፍ/ጀጋኑ",
-      "value_display": "F/Jeganu",
+      "value_display": "ፍ/ጀጋኑ",
       "sort_order": 127,
       "display_i18n": {
         "am": "ፍ/ጀጋኑ"
@@ -803,7 +803,7 @@
     {
       "value_id": "ሸዊት",
       "value_code": "ሸዊት",
-      "value_display": "Shewit (Gen1 128)",
+      "value_display": "ሸዊት",
       "sort_order": 128,
       "display_i18n": {
         "am": "ሸዊት"
@@ -812,7 +812,7 @@
     {
       "value_id": "ፍ/ልምዓት",
       "value_code": "ፍ/ልምዓት",
-      "value_display": "F/Lmat",
+      "value_display": "ፍ/ልምዓት",
       "sort_order": 129,
       "display_i18n": {
         "am": "ፍ/ልምዓት"
@@ -821,7 +821,7 @@
     {
       "value_id": "ተከዘ",
       "value_code": "ተከዘ",
-      "value_display": "Tekeze",
+      "value_display": "ተከዘ",
       "sort_order": 130,
       "display_i18n": {
         "am": "ተከዘ"
@@ -830,7 +830,7 @@
     {
       "value_id": "ራህዋ",
       "value_code": "ራህዋ",
-      "value_display": "Rahwa (Gen1 131)",
+      "value_display": "ራህዋ",
       "sort_order": 131,
       "display_i18n": {
         "am": "ራህዋ"
@@ -839,7 +839,7 @@
     {
       "value_id": "ፍ/ሂወት",
       "value_code": "ፍ/ሂወት",
-      "value_display": "F/Hiwet",
+      "value_display": "ፍ/ሂወት",
       "sort_order": 132,
       "display_i18n": {
         "am": "ፍ/ሂወት"
@@ -848,7 +848,7 @@
     {
       "value_id": "መልንየም",
       "value_code": "መልንየም",
-      "value_display": "Melnyem",
+      "value_display": "መልንየም",
       "sort_order": 133,
       "display_i18n": {
         "am": "መልንየም"
@@ -857,7 +857,7 @@
     {
       "value_id": "ረዊና",
       "value_code": "ረዊና",
-      "value_display": "Rewina",
+      "value_display": "ረዊና",
       "sort_order": 134,
       "display_i18n": {
         "am": "ረዊና"
@@ -1478,7 +1478,7 @@
     {
       "value_id": "ሃ/ሰላም",
       "value_code": "ሃ/ሰላም",
-      "value_display": "Ha/Selam",
+      "value_display": "ሃ/ሰላም",
       "sort_order": 237,
       "display_i18n": {
         "am": "ሃ/ሰላም"
@@ -1709,7 +1709,7 @@
     {
       "value_id": "ዕምበባ",
       "value_code": "ዕምበባ",
-      "value_display": "Imbeba",
+      "value_display": "ዕምበባ",
       "sort_order": 275,
       "display_i18n": {
         "am": "ዕምበባ"
@@ -1958,7 +1958,7 @@
     {
       "value_id": "ባ/ቱ/ዓለም",
       "value_code": "ባ/ቱ/ዓለም",
-      "value_display": "Ba/Tu/Alem",
+      "value_display": "ባ/ቱ/ዓለም",
       "sort_order": 316,
       "display_i18n": {
         "am": "ባ/ቱ/ዓለም"
@@ -1979,7 +1979,7 @@
     {
       "value_id": "ላ/ማርያም",
       "value_code": "ላ/ማርያም",
-      "value_display": "La/Maryam",
+      "value_display": "ላ/ማርያም",
       "sort_order": 319,
       "display_i18n": {
         "am": "ላ/ማርያም"
@@ -1994,7 +1994,7 @@
     {
       "value_id": "ላ/አደባባይ",
       "value_code": "ላ/አደባባይ",
-      "value_display": "La/Edebabay",
+      "value_display": "ላ/አደባባይ",
       "sort_order": 321,
       "display_i18n": {
         "am": "ላ/አደባባይ"
@@ -2003,7 +2003,7 @@
     {
       "value_id": "ሃ/ትሁን ደራ",
       "value_code": "ሃ/ትሁን ደራ",
-      "value_display": "Ha/Thun Dera",
+      "value_display": "ሃ/ትሁን ደራ",
       "sort_order": 322,
       "display_i18n": {
         "am": "ሃ/ትሁን ደራ"
@@ -2066,7 +2066,7 @@
     {
       "value_id": "ካ/ኣለሙ/",
       "value_code": "ካ/ኣለሙ/",
-      "value_display": "Ka/Alemu",
+      "value_display": "ካ/ኣለሙ/",
       "sort_order": 332,
       "display_i18n": {
         "am": "ካ/ኣለሙ"
@@ -2189,7 +2189,7 @@
     {
       "value_id": "ገ/ጥርቐ",
       "value_code": "ገ/ጥርቐ",
-      "value_display": "Ge/Trqe",
+      "value_display": "ገ/ጥርቐ",
       "sort_order": 352,
       "display_i18n": {
         "am": "ገ/ጥርቐ"
@@ -58508,7 +58508,7 @@
     {
       "value_id": "Hara Wazu T/D/B/B/D-",
       "value_code": "Hara Wazu T/D/B/B/D-",
-      "value_display": "Hara Wazu T/D/B/B/D",
+      "value_display": "Hara Wazu T/D/B/B/D-",
       "sort_order": 9738
     },
     {

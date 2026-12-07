@@ -6,8 +6,8 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "CROPCAT_CEREAL",
-      "value_code": "CROPCAT_CEREAL",
+      "value_id": "cereals",
+      "value_code": "cereals",
       "value_display": "Cereals",
       "sort_order": 1,
       "display_i18n": {},
@@ -26,9 +26,9 @@
       }
     },
     {
-      "value_id": "CROPCAT_OILSEED",
-      "value_code": "CROPCAT_OILSEED",
-      "value_display": "Oilseeds",
+      "value_id": "oil_seeds",
+      "value_code": "oil_seeds",
+      "value_display": "Oil Seeds",
       "sort_order": 3,
       "display_i18n": {},
       "attributes": {
@@ -111,6 +111,12 @@
       "attributes": {
         "description": "Forage grasses, legumes, and pasture crops (MOA Crop Category ID 7)"
       }
+    },
+    {
+      "value_id": "pulses",
+      "value_code": "pulses",
+      "value_display": "Pulses",
+      "sort_order": 17
     }
   ],
   "attribute_schema": {

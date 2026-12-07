@@ -398,12 +398,19 @@ def check_samples(pack_dir, r, geo_ids):
     if not os.path.isdir(d):
         return
     lists = {}
+    # The head's relationship is the value with the head_of_household role (ETH-OAN: Head);
+    # a pack whose list carries no role names the head SELF.
+    head_values = set()
     cl = os.path.join(pack_dir, "codelists")
     if os.path.isdir(cl):
         for fn in os.listdir(cl):
             if fn.endswith(".json"):
                 doc = read_json(os.path.join(cl, fn))
                 lists[doc.get("attribute_id")] = {v.get("value_id") for v in doc.get("values", [])}
+                if doc.get("attribute_id") == "RELATIONSHIP_TO_HEAD":
+                    head_values = {v.get("value_id") for v in doc.get("values", [])
+                                   if "head_of_household" in (v.get("roles") or [])}
+    head_values = head_values or {"SELF"}
 
     data = {}
     for kind in ("individuals", "households"):
@@ -496,12 +503,13 @@ def check_samples(pack_dir, r, geo_ids):
         if head.get("household_id") != h.get("household_id"):
             r.error(f"household {h.get('household_id')} is headed by someone in "
                     f"another household")
-        if head.get("relationship_to_head") != "SELF":
+        if head.get("relationship_to_head") not in head_values:
             r.error(f"the head of {h.get('household_id')} is recorded as "
-                    f"{head.get('relationship_to_head')}, not SELF")
+                    f"{head.get('relationship_to_head')}, not {' or '.join(sorted(head_values))}")
         # headship_type must agree with the head's gender, or every gender
         # breakdown of headship disagrees with the underlying people
-        want = {"MALE": "MALE_HEADED", "FEMALE": "FEMALE_HEADED"}.get(head.get("gender"))
+        # A pack's GENDER codes differ in letter case only (MALE, Male).
+        want = {"MALE": "MALE_HEADED", "FEMALE": "FEMALE_HEADED"}.get(str(head.get("gender") or "").upper())
         if want and h.get("headship_type") not in (want, "CHILD_HEADED",
                                                    "ELDERLY_HEADED", "DISABLED_HEADED"):
             r.error(f"household {h.get('household_id')} is {h.get('headship_type')} "
@@ -604,7 +612,8 @@ PERSON_NAME = re.compile(r"^[A-Za-z]+(?:[ '][A-Za-z]+)*$")
 EAR_TAG = re.compile(r"^ET[0-9]{10}$")
 
 # farms.json names a species by its LIVESTOCK_TYPE code; the registries use
-# LIVESTOCK_SPECIES. This is the one place the two are joined.
+# LIVESTOCK_SPECIES. A pack whose LIVESTOCK_TYPE values carry a `species`
+# attribute says it itself (ETH-OAN); this table is the join for the others.
 LIVESTOCK_SPECIES_OF_TYPE = {
     "LSTK_CATTLE": "CATTLE", "LSTK_GOAT": "GOATS", "LSTK_SHEEP": "SHEEP", "LSTK_CHICKEN": "POULTRY",
     "LSTK_DONKEY": "EQUINES", "LSTK_HORSE": "EQUINES", "LSTK_MULE": "EQUINES", "LSTK_CAMEL": "CAMELS",
@@ -866,6 +875,11 @@ def check_crop_sown_samples(pack_dir, r):
             for field, attr in CROP_LEFT_OUT.items():
                 if field in row and attr not in lists:
                     r.error(f"{label}: {field} is set but the pack has no {attr} list; leave the field out")
+                elif field in row and row[field] is not None:
+                    # The pack ships the list now: the value must be one of its codes.
+                    for val in row[field] if isinstance(row[field], list) else [row[field]]:
+                        if val not in lists[attr]:
+                            r.error(f"{label}: {field}={val!r} is not a value of {attr}")
             # Sowing and Harvest: a Clustered row is saved under Land ID (cluster), which the form
             # requires while Clustered is ticked (97g_sowing_harvest_land_rows.sql in cropsown-regsitry).
             if section in ("sowing", "harvest") and "CLUSTERED" in (row.get("cluster_status") or [])                     and row.get("cluster_land_id") != land_id:
@@ -1077,6 +1091,9 @@ def check_livestock_samples(pack_dir, r):
     sick one, a birth or a breeding a female, and a vaccine belongs to the
     animal's species.
     """
+    types = _agriculture_lists(pack_dir).get("LIVESTOCK_TYPE") or {}
+    species_of_type = {code: (v.get("attributes") or {}).get("species") for code, v in types.items()
+                       if (v.get("attributes") or {}).get("species")} or LIVESTOCK_SPECIES_OF_TYPE
     path = os.path.join(pack_dir, "samples", "livestock.json")
     if not os.path.exists(path):
         return
@@ -1163,7 +1180,7 @@ def check_livestock_samples(pack_dir, r):
         # heads per species and breed are the farms.json head_count
         expected = {}
         for stock in farm.get("livestock", []):
-            key = (LIVESTOCK_SPECIES_OF_TYPE.get(stock.get("livestock_type")), stock.get("breed"))
+            key = (species_of_type.get(stock.get("livestock_type")), stock.get("breed"))
             expected[key] = expected.get(key, 0) + (stock.get("head_count") or 0)
         for key in sorted(set(expected) | set(heads), key=str):
             if expected.get(key, 0) != heads.get(key, 0):

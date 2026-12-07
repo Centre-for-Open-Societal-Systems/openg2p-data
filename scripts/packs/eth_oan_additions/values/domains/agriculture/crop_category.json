@@ -22,6 +22,12 @@
       "attributes": {
         "description": "Forage grasses, legumes, and pasture crops (MOA Crop Category ID 7)"
       }
+    },
+    {
+      "value_id": "pulses",
+      "value_code": "pulses",
+      "value_display": "Pulses",
+      "sort_order": 17
     }
   ]
 }
