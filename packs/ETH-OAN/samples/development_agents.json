@@ -15,7 +15,7 @@
       "position": "SENIOR_DA",
       "joined_date": "2012-09-11",
       "source": "CSV_IMPORT",
-      "geo_pcode": "ET01010102"
+      "geo_pcode": "10101888001"
     },
     {
       "da_id": "DA-3700000002",
@@ -31,7 +31,7 @@
       "position": "DEVELOPMENT_AGENT",
       "joined_date": "2016-02-01",
       "source": "CSV_IMPORT",
-      "geo_pcode": "ET01010102"
+      "geo_pcode": "10101888001"
     },
     {
       "da_id": "DA-3700000003",
@@ -47,7 +47,7 @@
       "position": "DEVELOPMENT_AGENT",
       "joined_date": "2014-10-05",
       "source": "CSV_IMPORT",
-      "geo_pcode": "ET01010102"
+      "geo_pcode": "10101888001"
     },
     {
       "da_id": "DA-3700000004",
@@ -63,7 +63,7 @@
       "position": "DEVELOPMENT_AGENT",
       "joined_date": "2018-01-15",
       "source": "CSV_IMPORT",
-      "geo_pcode": "ET01010401"
+      "geo_pcode": "10104101001"
     },
     {
       "da_id": "DA-3700000005",
@@ -79,7 +79,7 @@
       "position": "DEVELOPMENT_AGENT",
       "joined_date": "2019-07-20",
       "source": "CSV_IMPORT",
-      "geo_pcode": "ET01010401"
+      "geo_pcode": "10104101001"
     },
     {
       "da_id": "DA-3700000006",
@@ -95,7 +95,7 @@
       "position": "SENIOR_DA",
       "joined_date": "2013-03-03",
       "source": "CSV_IMPORT",
-      "geo_pcode": "ET01010401"
+      "geo_pcode": "10104101001"
     },
     {
       "da_id": "DA-3700000007",
@@ -111,7 +111,7 @@
       "position": "SENIOR_DA",
       "joined_date": "2005-09-01",
       "source": "CSV_IMPORT",
-      "geo_pcode": "ET01010805"
+      "geo_pcode": "10107101005"
     },
     {
       "da_id": "DA-3700000008",
@@ -127,7 +127,7 @@
       "position": "DEVELOPMENT_AGENT",
       "joined_date": "2010-11-11",
       "source": "CSV_IMPORT",
-      "geo_pcode": "ET01010805"
+      "geo_pcode": "10107101005"
     },
     {
       "da_id": "DA-3700000009",
@@ -143,7 +143,7 @@
       "position": "DEVELOPMENT_AGENT",
       "joined_date": "2017-05-09",
       "source": "CSV_IMPORT",
-      "geo_pcode": "ET01010805"
+      "geo_pcode": "10107101005"
     }
   ]
 }
