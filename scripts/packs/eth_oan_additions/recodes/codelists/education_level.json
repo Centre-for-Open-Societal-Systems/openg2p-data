@@ -2,15 +2,18 @@
   "values": {
     "BASIC": {
       "value_id": "basic",
-      "value_code": "basic"
+      "value_code": "basic",
+      "value_display": "Basic(1-8)"
     },
     "CAN_READ_AND_WRITE": {
       "value_id": "read_write",
-      "value_code": "read_write"
+      "value_code": "read_write",
+      "value_display": "Can Read and Write"
     },
     "HIGHER_EDUCATION": {
       "value_id": "higher_education",
-      "value_code": "higher_education"
+      "value_code": "higher_education",
+      "value_display": "Higher Education(University and College)"
     },
     "ILLITERATE": {
       "value_id": "illiterate",
@@ -18,7 +21,8 @@
     },
     "INTERMEDIARY": {
       "value_id": "intermediary",
-      "value_code": "intermediary"
+      "value_code": "intermediary",
+      "value_display": "Intermediary(9-12)"
     }
   }
 }

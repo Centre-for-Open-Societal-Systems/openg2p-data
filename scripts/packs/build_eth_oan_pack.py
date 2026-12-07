@@ -42,8 +42,8 @@ What is taken from where
   An attributes/ schema may extend the base list's (more fields), never drop
   one of its fields.
   eth_oan_additions/displays/ sets the shown name of base-list values where
-  OpenAgriNet's wording differs (EDUCATION_LEVEL basic reads "Basic
-  education"). Each file is {"values": {value_id:
+  OpenAgriNet's wording differs (LIVESTOCK_SPECIES GOATS reads "Goat"). Each
+  file is {"values": {value_id:
   value_display}}; the build stops if a named value is missing. `ETH` keeps its
   own wording. Kebele moves out of address.json's sub_levels, because here it
   is a level.

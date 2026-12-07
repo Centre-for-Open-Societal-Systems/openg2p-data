@@ -10473,10 +10473,10 @@ YES_NO,21 Fixed choices,38,no,,no,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,39,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,40,no,,no,SAME CODE ALREADY PLANNED
 EDUCATION_LEVEL,21 Fixed choices,41,illiterate,ILLITERATE,illiterate,RENAME CODE (Gen2 takes the Gen1 code)
-EDUCATION_LEVEL,21 Fixed choices,42,read_write,CAN_READ_AND_WRITE,read_write,RENAME CODE (Gen2 takes the Gen1 code)
-EDUCATION_LEVEL,21 Fixed choices,43,basic,BASIC,basic,RENAME CODE (Gen2 takes the Gen1 code)
-EDUCATION_LEVEL,21 Fixed choices,44,intermediary,INTERMEDIARY,intermediary,RENAME CODE (Gen2 takes the Gen1 code)
-EDUCATION_LEVEL,21 Fixed choices,45,higher_education,HIGHER_EDUCATION,higher_education,RENAME CODE (Gen2 takes the Gen1 code)
+EDUCATION_LEVEL,21 Fixed choices,42,read_write,CAN_READ_AND_WRITE,read_write,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+EDUCATION_LEVEL,21 Fixed choices,43,basic,BASIC,basic,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+EDUCATION_LEVEL,21 Fixed choices,44,intermediary,INTERMEDIARY,intermediary,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+EDUCATION_LEVEL,21 Fixed choices,45,higher_education,HIGHER_EDUCATION,higher_education,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 FARMING_TYPE,21 Fixed choices,46,crop_farming,CROP,crop_farming,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 FARMING_TYPE,21 Fixed choices,47,livestock_farming,LIVESTOCK,livestock_farming,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 FARMING_TYPE,21 Fixed choices,48,mixed_farming,MIXED,mixed_farming,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)

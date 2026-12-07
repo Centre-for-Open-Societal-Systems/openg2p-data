@@ -43,7 +43,7 @@ Gen1 rule (the OpenAgriNet farmer registry's code lists), list by list:
   that value its Gen1 code and its Gen1 name, so the list has one value, not two (reviewed
   value by value, 4 Dec 2026): Irrigation (ground water) `WS_IRRIGATION_GROUND` is
   Irrigation - Ground Water `irrigation_ground`, Noug `CROP_NOUG` is Nug `nug`, Crop
-  `CROP` is Crop Farming `crop_farming`. Education levels take the Gen1 code and keep their name.
+  `CROP` is Crop Farming `crop_farming`, `BASIC` is Basic(1-8) `basic`.
 - any other Gen1 value with no exact name in Gen2 is added with its Gen1 code and name
   (Pulses `pulses` next to Food legumes).
 - a merged value keeps its place, translations and attributes. No Gen2 value is removed, except
@@ -53,8 +53,8 @@ Gen1 rule (the OpenAgriNet farmer registry's code lists), list by list:
 - Subject ID type `FAYDA_FAN` is Gen1's `FAN`; Land ownership `CROP_SHARE` is `crop_share`
   (Crop Sharing).
 - "Gen1 name" means the name exactly as Gen1 has it, letter case and punctuation included:
-  Maize (Corn), Faba Bean, canal. Nine primary cooperatives keep their Gen1 name in Ethiopic
-  script or ending in a separator (ሰገን, Hara Wazu T/D/B/B/D-, ...); they are listed in
+  Maize (Corn), Faba Bean, canal. 27 primary cooperatives keep their Gen1 (Amharic) name in
+  Ethiopic script or ending in a separator (ሰገን, Hara Wazu T/D/B/B/D-, ...); they are listed in
   `manifest.json` (`list_checks`) so the list check accepts exactly those names.
 
 `sources/gen1_alignment/crosswalk.csv` records, per Gen1 value, the Gen2 code before and after.
@@ -146,8 +146,7 @@ overrides it. Values without `interval_days` get no default due date.
 ## Names that differ from `ETH`
 
 A few base values are shown under OpenAgriNet's wording, so the dropdown matches the registries'
-field labels and reads as plain text in a farmer form: `EDUCATION_LEVEL` `basic` "Basic education"
-and `intermediary` "Intermediate (middle school)", `MOBILE_PHONE_TYPE` `BASIC` "Basic phone (calls
+field labels and reads as plain text in a farmer form: `MOBILE_PHONE_TYPE` `BASIC` "Basic phone (calls
 and SMS)", `LIVESTOCK_SPECIES` `GOATS` "Goat" and `CAMELS` "Camel" (as the other species, and
 the livestock ODK form, read). The names come from
 [`eth_oan_additions/displays/`](../../scripts/packs/eth_oan_additions/displays), one file per list

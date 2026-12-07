@@ -14,7 +14,7 @@
     {
       "value_id": "read_write",
       "value_code": "read_write",
-      "value_display": "Can read and write",
+      "value_display": "Can Read and Write",
       "sort_order": 2,
       "display_i18n": {}
     },
@@ -35,7 +35,7 @@
     {
       "value_id": "basic",
       "value_code": "basic",
-      "value_display": "Basic education",
+      "value_display": "Basic(1-8)",
       "sort_order": 5,
       "display_i18n": {}
     },
@@ -49,7 +49,7 @@
     {
       "value_id": "intermediary",
       "value_code": "intermediary",
-      "value_display": "Intermediate (middle school)",
+      "value_display": "Intermediary(9-12)",
       "sort_order": 7,
       "display_i18n": {}
     },
@@ -70,7 +70,7 @@
     {
       "value_id": "higher_education",
       "value_code": "higher_education",
-      "value_display": "Higher education",
+      "value_display": "Higher Education(University and College)",
       "sort_order": 10,
       "display_i18n": {}
     }
