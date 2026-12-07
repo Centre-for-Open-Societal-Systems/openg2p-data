@@ -9,56 +9,92 @@
       "value_code": "cattle",
       "value_display": "Cattle",
       "sort_order": 1,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "species": "CATTLE"
+      }
     },
     {
       "value_id": "camel",
       "value_code": "camel",
       "value_display": "Camel",
       "sort_order": 2,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "species": "CAMELS"
+      }
     },
     {
       "value_id": "sheep",
       "value_code": "sheep",
       "value_display": "Sheep",
       "sort_order": 3,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "species": "SHEEP"
+      }
     },
     {
       "value_id": "goat",
       "value_code": "goat",
       "value_display": "Goat",
       "sort_order": 4,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "species": "GOATS"
+      }
     },
     {
       "value_id": "chicken",
       "value_code": "chicken",
       "value_display": "Chicken",
       "sort_order": 5,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "species": "POULTRY"
+      }
     },
     {
       "value_id": "donkey",
       "value_code": "donkey",
       "value_display": "Donkey",
       "sort_order": 6,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "species": "EQUINES"
+      }
     },
     {
       "value_id": "horse",
       "value_code": "horse",
       "value_display": "Horse",
       "sort_order": 7,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "species": "EQUINES"
+      }
     },
     {
       "value_id": "mule",
       "value_code": "mule",
       "value_display": "Mule",
       "sort_order": 8,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "species": "EQUINES"
+      }
     }
-  ]
+  ],
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "species": {
+        "type": "string",
+        "title": "Species",
+        "x-list-ref": "LIVESTOCK_SPECIES",
+        "description": "The LIVESTOCK_SPECIES of animals of this type, as the Livestock registry records them"
+      }
+    },
+    "additionalProperties": false
+  }
 }

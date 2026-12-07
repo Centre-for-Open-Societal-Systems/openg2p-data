@@ -55,7 +55,7 @@ Gen1 rule (the OpenAgriNet farmer registry's code lists), list by list:
 - "Gen1 name" means the name exactly as Gen1 has it, letter case and punctuation included:
   Maize (Corn), Faba Bean, canal. Nine primary cooperatives keep their Gen1 name in Ethiopic
   script or ending in a separator (ሰገን, Hara Wazu T/D/B/B/D-, ...); they are listed in
-  `scripts/ci/gen1_names.json` so the list check accepts exactly those names.
+  `manifest.json` (`list_checks`) so the list check accepts exactly those names.
 
 `sources/gen1_alignment/crosswalk.csv` records, per Gen1 value, the Gen2 code before and after.
 Gen1 has two codes for Malt Barley (`malt_barley`, `malt`); the value takes `malt_barley`.

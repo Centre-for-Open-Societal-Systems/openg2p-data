@@ -472,6 +472,9 @@ def main():
                 v["level_value_mnemonic"] = f"{v['level_value_mnemonic']} ({v['level_value_id']})"
             seen.add(key)
 
+        # The manifest's hand-kept list checks (names kept from Gen1) survive a rebuild.
+        old_manifest = os.path.join(args.out, "manifest.json")
+        list_checks = read_json(old_manifest).get("list_checks") if os.path.exists(old_manifest) else None
         readme = os.path.join(args.out, "README.md")  # hand-written, survives a rebuild
         readme_text = open(readme, encoding="utf-8").read() if os.path.exists(readme) else None
         if os.path.isdir(args.out):
@@ -510,6 +513,7 @@ def main():
             "unit_counts": counts,
             # Units with a polygon, per level; the rest have none (see the docstring).
             "boundary_coverage": {m: len(boundaries.get(m, [])) for m in LEVELS},
+            **({"list_checks": list_checks} if list_checks else {}),
         })
 
 

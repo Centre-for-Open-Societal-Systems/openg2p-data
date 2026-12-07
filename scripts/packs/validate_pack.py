@@ -508,9 +508,8 @@ def check_samples(pack_dir, r, geo_ids):
                     f"{head.get('relationship_to_head')}, not {' or '.join(sorted(head_values))}")
         # headship_type must agree with the head's gender, or every gender
         # breakdown of headship disagrees with the underlying people
-        # ETH-OAN keeps Gen1's gender codes (Male, Female); the other packs use MALE, FEMALE.
-        want = {"MALE": "MALE_HEADED", "FEMALE": "FEMALE_HEADED",
-                "Male": "MALE_HEADED", "Female": "FEMALE_HEADED"}.get(head.get("gender"))
+        # A pack's GENDER codes differ in letter case only (MALE, Male).
+        want = {"MALE": "MALE_HEADED", "FEMALE": "FEMALE_HEADED"}.get(str(head.get("gender") or "").upper())
         if want and h.get("headship_type") not in (want, "CHILD_HEADED",
                                                    "ELDERLY_HEADED", "DISABLED_HEADED"):
             r.error(f"household {h.get('household_id')} is {h.get('headship_type')} "
@@ -613,11 +612,9 @@ PERSON_NAME = re.compile(r"^[A-Za-z]+(?:[ '][A-Za-z]+)*$")
 EAR_TAG = re.compile(r"^ET[0-9]{10}$")
 
 # farms.json names a species by its LIVESTOCK_TYPE code; the registries use
-# LIVESTOCK_SPECIES. This is the one place the two are joined. ETH-OAN keeps
-# Gen1's codes (cattle); the ETH pack's are LSTK_CATTLE.
+# LIVESTOCK_SPECIES. A pack whose LIVESTOCK_TYPE values carry a `species`
+# attribute says it itself (ETH-OAN); this table is the join for the others.
 LIVESTOCK_SPECIES_OF_TYPE = {
-    "cattle": "CATTLE", "goat": "GOATS", "sheep": "SHEEP", "chicken": "POULTRY",
-    "donkey": "EQUINES", "horse": "EQUINES", "mule": "EQUINES", "camel": "CAMELS",
     "LSTK_CATTLE": "CATTLE", "LSTK_GOAT": "GOATS", "LSTK_SHEEP": "SHEEP", "LSTK_CHICKEN": "POULTRY",
     "LSTK_DONKEY": "EQUINES", "LSTK_HORSE": "EQUINES", "LSTK_MULE": "EQUINES", "LSTK_CAMEL": "CAMELS",
 }
@@ -1094,6 +1091,9 @@ def check_livestock_samples(pack_dir, r):
     sick one, a birth or a breeding a female, and a vaccine belongs to the
     animal's species.
     """
+    types = _agriculture_lists(pack_dir).get("LIVESTOCK_TYPE") or {}
+    species_of_type = {code: (v.get("attributes") or {}).get("species") for code, v in types.items()
+                       if (v.get("attributes") or {}).get("species")} or LIVESTOCK_SPECIES_OF_TYPE
     path = os.path.join(pack_dir, "samples", "livestock.json")
     if not os.path.exists(path):
         return
@@ -1180,7 +1180,7 @@ def check_livestock_samples(pack_dir, r):
         # heads per species and breed are the farms.json head_count
         expected = {}
         for stock in farm.get("livestock", []):
-            key = (LIVESTOCK_SPECIES_OF_TYPE.get(stock.get("livestock_type")), stock.get("breed"))
+            key = (species_of_type.get(stock.get("livestock_type")), stock.get("breed"))
             expected[key] = expected.get(key, 0) + (stock.get("head_count") or 0)
         for key in sorted(set(expected) | set(heads), key=str):
             if expected.get(key, 0) != heads.get(key, 0):

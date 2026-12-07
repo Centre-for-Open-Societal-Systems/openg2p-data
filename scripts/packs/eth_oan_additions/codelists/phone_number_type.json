@@ -20,17 +20,11 @@
       "display_i18n": {}
     },
     {
-      "value_id": "PHONE_OTHER",
-      "value_code": "OTHER",
+      "value_id": "other",
+      "value_code": "other",
       "value_display": "Other",
       "sort_order": 3,
       "display_i18n": {}
-    },
-    {
-      "value_id": "other",
-      "value_code": "other",
-      "value_display": "Other Address",
-      "sort_order": 4
     }
   ]
 }
