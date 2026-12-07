@@ -5,30 +5,30 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "MACH_TRACTOR",
-      "value_code": "MACH_TRACTOR",
+      "value_id": "tractor",
+      "value_code": "tractor",
       "value_display": "Tractor",
       "sort_order": 1,
       "display_i18n": {}
     },
     {
-      "value_id": "MACH_ROW_PLANTER",
-      "value_code": "MACH_ROW_PLANTER",
-      "value_display": "Row planter",
+      "value_id": "planter",
+      "value_code": "planter",
+      "value_display": "Planter",
       "sort_order": 2,
       "display_i18n": {}
     },
     {
-      "value_id": "MACH_THRESHER",
-      "value_code": "MACH_THRESHER",
-      "value_display": "Thresher",
+      "value_id": "multi_crop_trasher",
+      "value_code": "multi_crop_trasher",
+      "value_display": "Multi-Crop Trasher",
       "sort_order": 3,
       "display_i18n": {}
     },
     {
-      "value_id": "MACH_COMBINE",
-      "value_code": "MACH_COMBINE",
-      "value_display": "Combine harvester",
+      "value_id": "combine_harvester",
+      "value_code": "combine_harvester",
+      "value_display": "Combine Harvester",
       "sort_order": 4,
       "display_i18n": {}
     },

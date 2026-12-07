@@ -8,7 +8,7 @@
       "display_i18n": {},
       "attributes": {
         "es_code": "97",
-        "category": "CROPCAT_CEREAL",
+        "category": "cereals",
         "known_for": "Forage",
         "description": "Avena sativa",
         "scientific_name": "Avena sativa L.",
@@ -75,7 +75,7 @@
       "value_display": "Wheat",
       "sort_order": 126,
       "attributes": {
-        "category": "CROPCAT_CEREAL",
+        "category": "cereals",
         "certification_status": "CERTIFIED"
       }
     },
@@ -111,7 +111,7 @@
       "sort_order": 1008,
       "attributes": {
         "es_code": "8",
-        "category": "CROPCAT_CEREAL",
+        "category": "cereals",
         "known_for": "Soil acidity tolerant",
         "isolation_distance": 0,
         "certification_status": "CERTIFIED",
@@ -125,7 +125,7 @@
       "sort_order": 1018,
       "attributes": {
         "es_code": "18",
-        "category": "CROPCAT_CEREAL",
+        "category": "cereals",
         "known_for": "Food",
         "description": "Avena sativa",
         "scientific_name": "Avena sativa",

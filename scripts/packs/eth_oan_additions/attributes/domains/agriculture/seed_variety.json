@@ -77,7 +77,7 @@
   },
   "values": {
     "VAR_TEFF_QUNCHO": {
-      "crop": "CROP_TEFF",
+      "crop": "teff",
       "release_year": 2006,
       "breeding_code": "DZ-Cr-387 (RIL-355)",
       "official_name": "Quncho",
@@ -87,7 +87,7 @@
       "isolation_distance_meters": 5
     },
     "VAR_TEFF_BOSET": {
-      "crop": "CROP_TEFF",
+      "crop": "teff",
       "source": "Domestic",
       "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/524/",
       "release_date": "2012-05-01",
@@ -128,7 +128,7 @@
       "preferred_ecological_zone": "AEZ_WEYNA_DEGA"
     },
     "VAR_MAIZE_BH661": {
-      "crop": "CROP_MAIZE",
+      "crop": "maize",
       "source": "Domestic",
       "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/580/",
       "release_date": "2011-01-01",
@@ -141,7 +141,7 @@
       "preferred_ecological_zone": "AEZ_WEYNA_DEGA"
     },
     "VAR_MAIZE_BH546": {
-      "crop": "CROP_MAIZE",
+      "crop": "maize",
       "source": "Domestic",
       "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/321/",
       "release_date": "2013-01-01",
@@ -155,7 +155,7 @@
       "preferred_ecological_zone": "AEZ_WEYNA_DEGA"
     },
     "VAR_BARLEY_HB1307": {
-      "crop": "CROP_BARLEY",
+      "crop": "food_barley",
       "release_year": 2006,
       "breeding_code": "EH-1700/F71.B1.63",
       "official_name": "HB-1307",
@@ -163,7 +163,7 @@
       "certification_status": "CERTIFIED"
     },
     "VAR_SORGHUM_MELKAM": {
-      "crop": "CROP_SORGHUM",
+      "crop": "sorghum",
       "source": "Domestic",
       "details_url": "https://ethioseed.moa.gov.et/seed-variety-details/781/",
       "release_date": "2009-01-01",

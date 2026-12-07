@@ -1,7 +1,7 @@
 gen2_list,gen1_table,gen1_id,gen1_code,old_gen2_code,new_gen2_code,action
-CROP_CATEGORY,06 Crop categories,1,cereals,CROPCAT_CEREAL,CROPCAT_CEREAL,MAP TO GEN2 CODE
-CROP_CATEGORY,06 Crop categories,2,pulses,CROPCAT_FOOD_LEGUME,CROPCAT_FOOD_LEGUME,MAP TO GEN2 CODE (name differs)
-CROP_CATEGORY,06 Crop categories,3,oil_seeds,CROPCAT_OILSEED,CROPCAT_OILSEED,MAP TO GEN2 CODE (name differs)
+CROP_CATEGORY,06 Crop categories,1,cereals,CROPCAT_CEREAL,cereals,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_CATEGORY,06 Crop categories,2,pulses,CROPCAT_FOOD_LEGUME,pulses,ADD (no exact name in Gen2)
+CROP_CATEGORY,06 Crop categories,3,oil_seeds,CROPCAT_OILSEED,oil_seeds,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 CROP_CATEGORY,06 Crop categories,4,vegetables,,vegetables,ADD
 CROP_CATEGORY,06 Crop categories,5,fruits,,fruits,ADD
 CROP_CATEGORY,06 Crop categories,,,CROPCAT_FRUIT_VEGETABLE,CROPCAT_FRUIT_VEGETABLE,KEEP (Gen2 only)
@@ -10,68 +10,67 @@ CROP_CATEGORY,06 Crop categories,,,CROPCAT_STIMULANT,CROPCAT_STIMULANT,KEEP (Gen
 CROP_CATEGORY,06 Crop categories,,,CROPCAT_INDUSTRIAL,CROPCAT_INDUSTRIAL,KEEP (Gen2 only)
 CROP_CATEGORY,06 Crop categories,,,CROPCAT_SPICE_MEDICINAL_AROMATIC,CROPCAT_SPICE_MEDICINAL_AROMATIC,KEEP (Gen2 only)
 CROP_CATEGORY,06 Crop categories,,,CROPCAT_OTHER,CROPCAT_OTHER,KEEP (Gen2 only)
-CROP_COMMODITY,07 Crops,1,maize,CROP_MAIZE,CROP_MAIZE,MAP TO GEN2 CODE (name differs)
+CROP_COMMODITY,07 Crops,1,maize,CROP_MAIZE,maize,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,2,wheat,,wheat,ADD
-CROP_COMMODITY,07 Crops,3,teff,CROP_TEFF,CROP_TEFF,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,4,malt_barley,CROP_MALT_BARLEY,CROP_MALT_BARLEY,MAP TO GEN2 CODE (name differs)
-CROP_COMMODITY,07 Crops,5,food_barley,CROP_BARLEY,CROP_BARLEY,MAP TO GEN2 CODE (name differs)
-CROP_COMMODITY,07 Crops,6,sorghum,CROP_SORGHUM,CROP_SORGHUM,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,7,rice,CROP_RICE,CROP_RICE,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,8,finger_millet,CROP_FINGER_MILLET,CROP_FINGER_MILLET,MAP TO GEN2 CODE (name differs)
-CROP_COMMODITY,07 Crops,9,faba_bean,CROP_FABA_BEAN,CROP_FABA_BEAN,MAP TO GEN2 CODE (name differs)
-CROP_COMMODITY,07 Crops,10,field_pea,CROP_FIELD_PEA,CROP_FIELD_PEA,MAP TO GEN2 CODE (name differs)
-CROP_COMMODITY,07 Crops,11,haricot_bean,CROP_HARICOT_BEAN,CROP_HARICOT_BEAN,MAP TO GEN2 CODE (name differs)
-CROP_COMMODITY,07 Crops,12,soybean,CROP_SOYBEAN,CROP_SOYBEAN,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,13,chickpea,CROP_CHICKPEA,CROP_CHICKPEA,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,14,lentil,CROP_LENTIL,CROP_LENTIL,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,15,nug,CROP_NOUG,CROP_NOUG,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,16,sesame,CROP_SESAME,CROP_SESAME,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,17,avocado,CROP_AVOCADO,CROP_AVOCADO,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,18,banana,CROP_BANANA,CROP_BANANA,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,19,mango,CROP_MANGO,CROP_MANGO,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,20,papaya,CROP_PAPAYA,CROP_PAPAYA,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,21,pineapple,CROP_PINEAPPLE,CROP_PINEAPPLE,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,22,tomato,CROP_TOMATO,CROP_TOMATO,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,23,onion,CROP_ONION,CROP_ONION,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,24,cabbage,CROP_CABBAGE,CROP_CABBAGE,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,25,carrot,CROP_CARROT,CROP_CARROT,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,26,garlic,CROP_GARLIC,CROP_GARLIC,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,27,shallot,CROP_SHALLOT,CROP_SHALLOT,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,28,pepper,CROP_PEPPER,CROP_PEPPER,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,29,potato,CROP_POTATO,CROP_POTATO,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,30,sweet_potato,CROP_SWEET_POTATO,CROP_SWEET_POTATO,MAP TO GEN2 CODE (name differs)
-CROP_COMMODITY,07 Crops,31,enset,CROP_ENSET,CROP_ENSET,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,32,taro,CROP_TARO,CROP_TARO,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,33,yam,CROP_YAM,CROP_YAM,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,34,cassava,CROP_CASSAVA,CROP_CASSAVA,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,35,coffee,CROP_COFFEE,CROP_COFFEE,MAP TO GEN2 CODE
+CROP_COMMODITY,07 Crops,3,teff,CROP_TEFF,teff,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,4,malt_barley,CROP_MALT_BARLEY,malt_barley,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+CROP_COMMODITY,07 Crops,5,food_barley,CROP_BARLEY,food_barley,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+CROP_COMMODITY,07 Crops,6,sorghum,CROP_SORGHUM,sorghum,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,7,rice,CROP_RICE,rice,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,8,finger_millet,CROP_FINGER_MILLET,finger_millet,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,9,faba_bean,CROP_FABA_BEAN,faba_bean,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,10,field_pea,CROP_FIELD_PEA,field_pea,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,11,haricot_bean,CROP_HARICOT_BEAN,haricot_bean,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,12,soybean,CROP_SOYBEAN,soybean,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,13,chickpea,CROP_CHICKPEA,chickpea,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,14,lentil,CROP_LENTIL,lentil,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,15,nug,CROP_NOUG,nug,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+CROP_COMMODITY,07 Crops,16,sesame,CROP_SESAME,sesame,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,17,avocado,CROP_AVOCADO,avocado,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,18,banana,CROP_BANANA,banana,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,19,mango,CROP_MANGO,mango,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,20,papaya,CROP_PAPAYA,papaya,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,21,pineapple,CROP_PINEAPPLE,pineapple,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,22,tomato,CROP_TOMATO,tomato,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,23,onion,CROP_ONION,onion,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,24,cabbage,CROP_CABBAGE,cabbage,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,25,carrot,CROP_CARROT,carrot,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,26,garlic,CROP_GARLIC,garlic,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,27,shallot,CROP_SHALLOT,shallot,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,28,pepper,CROP_PEPPER,pepper,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,29,potato,CROP_POTATO,potato,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,30,sweet_potato,CROP_SWEET_POTATO,sweet_potato,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,31,enset,CROP_ENSET,enset,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,32,taro,CROP_TARO,taro,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,33,yam,CROP_YAM,yam,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,34,cassava,CROP_CASSAVA,cassava,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,35,coffee,CROP_COFFEE,coffee,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,36,tea,,tea,ADD
-CROP_COMMODITY,07 Crops,37,ginger,CROP_GINGER,CROP_GINGER,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,38,turmeric,CROP_TURMERIC,CROP_TURMERIC,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,39,cardamom,CROP_CARDAMOM,CROP_CARDAMOM,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,40,korerima,CROP_KORARIMA,CROP_KORARIMA,MAP TO GEN2 CODE (name differs)
+CROP_COMMODITY,07 Crops,37,ginger,CROP_GINGER,ginger,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,38,turmeric,CROP_TURMERIC,turmeric,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,39,cardamom,CROP_CARDAMOM,cardamom,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,40,korerima,CROP_KORARIMA,korerima,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 CROP_COMMODITY,07 Crops,41,cumin,,cumin,ADD
-CROP_COMMODITY,07 Crops,42,fenugreek,CROP_FENUGREEK,CROP_FENUGREEK,MAP TO GEN2 CODE
-CROP_COMMODITY,07 Crops,43,black_pepper,CROP_BLACK_PEPPER,CROP_BLACK_PEPPER,MAP TO GEN2 CODE (name differs)
-CROP_COMMODITY,07 Crops,44,sunflower,CROP_SUNFLOWER,CROP_SUNFLOWER,MAP TO GEN2 CODE
+CROP_COMMODITY,07 Crops,42,fenugreek,CROP_FENUGREEK,fenugreek,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,43,black_pepper,CROP_BLACK_PEPPER,black_pepper,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,07 Crops,44,sunflower,CROP_SUNFLOWER,sunflower,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,15 Primary commodities,1,wheat,,wheat,SAME CODE ALREADY PLANNED
-CROP_COMMODITY,15 Primary commodities,2,teff,CROP_TEFF,CROP_TEFF,MAP TO GEN2 CODE
-CROP_COMMODITY,15 Primary commodities,3,maize,CROP_MAIZE,CROP_MAIZE,MAP TO GEN2 CODE
-CROP_COMMODITY,15 Primary commodities,4,sesame,CROP_SESAME,CROP_SESAME,MAP TO GEN2 CODE
-CROP_COMMODITY,15 Primary commodities,5,malt,CROP_MALT_BARLEY,CROP_MALT_BARLEY,MAP TO GEN2 CODE (name differs)
-CROP_COMMODITY,15 Primary commodities,6,tomato,CROP_TOMATO,CROP_TOMATO,MAP TO GEN2 CODE
-CROP_COMMODITY,15 Primary commodities,7,onion,CROP_ONION,CROP_ONION,MAP TO GEN2 CODE
-CROP_COMMODITY,15 Primary commodities,8,avocado,CROP_AVOCADO,CROP_AVOCADO,MAP TO GEN2 CODE
-CROP_COMMODITY,15 Primary commodities,9,banana,CROP_BANANA,CROP_BANANA,MAP TO GEN2 CODE
-CROP_COMMODITY,15 Primary commodities,10,mango,CROP_MANGO,CROP_MANGO,MAP TO GEN2 CODE
-CROP_COMMODITY,15 Primary commodities,11,soybean,CROP_SOYBEAN,CROP_SOYBEAN,MAP TO GEN2 CODE
+CROP_COMMODITY,15 Primary commodities,2,teff,CROP_TEFF,teff,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,15 Primary commodities,3,maize,CROP_MAIZE,maize,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,15 Primary commodities,4,sesame,CROP_SESAME,sesame,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,15 Primary commodities,5,malt,CROP_MALT_BARLEY,malt_barley,MAP TO malt_barley (Gen1 has two codes for Malt Barley)
+CROP_COMMODITY,15 Primary commodities,6,tomato,CROP_TOMATO,tomato,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,15 Primary commodities,7,onion,CROP_ONION,onion,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,15 Primary commodities,8,avocado,CROP_AVOCADO,avocado,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,15 Primary commodities,9,banana,CROP_BANANA,banana,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,15 Primary commodities,10,mango,CROP_MANGO,mango,RENAME CODE (Gen2 takes the Gen1 code)
+CROP_COMMODITY,15 Primary commodities,11,soybean,CROP_SOYBEAN,soybean,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_COMMODITY,07 Crops,,,CROP_QUINOA,CROP_QUINOA,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_BREAD_WHEAT,CROP_BREAD_WHEAT,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_DURUM_WHEAT,CROP_DURUM_WHEAT,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_TRITICALE,CROP_TRITICALE,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_EMMER_WHEAT,CROP_EMMER_WHEAT,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_BUCKWHEAT,CROP_BUCKWHEAT,KEEP (Gen2 only)
-CROP_COMMODITY,07 Crops,,,CROP_BARLEY,CROP_BARLEY,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_PEARL_MILLET,CROP_PEARL_MILLET,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_FOXTAIL_MILLET,CROP_FOXTAIL_MILLET,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_DEKOKO,CROP_DEKOKO,KEEP (Gen2 only)
@@ -81,7 +80,6 @@ CROP_COMMODITY,07 Crops,,,CROP_MUNG_BEAN,CROP_MUNG_BEAN,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_ADZUKI_BEAN,CROP_ADZUKI_BEAN,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_LIMA_BEAN,CROP_LIMA_BEAN,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_COMMON_BEAN,CROP_COMMON_BEAN,KEEP (Gen2 only)
-CROP_COMMODITY,07 Crops,,,CROP_NOUG,CROP_NOUG,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_LINSEED,CROP_LINSEED,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_RAPESEED,CROP_RAPESEED,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_ETHIOPIAN_MUSTARD,CROP_ETHIOPIAN_MUSTARD,KEEP (Gen2 only)
@@ -151,29 +149,29 @@ CROP_COMMODITY,07 Crops,,,CROP_OAT,CROP_OAT,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_PIGEON_PEA,CROP_PIGEON_PEA,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_ALFALFA,CROP_ALFALFA,KEEP (Gen2 only)
 CROP_COMMODITY,07 Crops,,,CROP_BRACHIARIA,CROP_BRACHIARIA,KEEP (Gen2 only)
-LIVESTOCK_DISEASE,08 Illness types,69,fmd,LIVESTOCK_DISEASE_FMD,LIVESTOCK_DISEASE_FMD,MAP TO GEN2 CODE (name differs)
-LIVESTOCK_DISEASE,08 Illness types,70,cbpp,LIVESTOCK_DISEASE_CBPP,LIVESTOCK_DISEASE_CBPP,MAP TO GEN2 CODE (name differs)
-LIVESTOCK_DISEASE,08 Illness types,71,lsd,LIVESTOCK_DISEASE_LSD,LIVESTOCK_DISEASE_LSD,MAP TO GEN2 CODE (name differs)
-LIVESTOCK_DISEASE,08 Illness types,72,anthrax,LIVESTOCK_DISEASE_ANTHRAX,LIVESTOCK_DISEASE_ANTHRAX,MAP TO GEN2 CODE
-LIVESTOCK_DISEASE,08 Illness types,73,blackleg,LIVESTOCK_DISEASE_BLACKLEG,LIVESTOCK_DISEASE_BLACKLEG,MAP TO GEN2 CODE
+LIVESTOCK_DISEASE,08 Illness types,69,fmd,LIVESTOCK_DISEASE_FMD,fmd,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,70,cbpp,LIVESTOCK_DISEASE_CBPP,cbpp,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,71,lsd,LIVESTOCK_DISEASE_LSD,lsd,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,72,anthrax,LIVESTOCK_DISEASE_ANTHRAX,anthrax,RENAME CODE (Gen2 takes the Gen1 code)
+LIVESTOCK_DISEASE,08 Illness types,73,blackleg,LIVESTOCK_DISEASE_BLACKLEG,blackleg,RENAME CODE (Gen2 takes the Gen1 code)
 LIVESTOCK_DISEASE,08 Illness types,74,bovine_pasteurellosis,,bovine_pasteurellosis,ADD
-LIVESTOCK_DISEASE,08 Illness types,75,bovine_tuberculosis,LIVESTOCK_DISEASE_BOVINE_TB,LIVESTOCK_DISEASE_BOVINE_TB,MAP TO GEN2 CODE (name differs)
-LIVESTOCK_DISEASE,08 Illness types,76,mastitis,LIVESTOCK_DISEASE_MASTITIS,LIVESTOCK_DISEASE_MASTITIS,MAP TO GEN2 CODE
+LIVESTOCK_DISEASE,08 Illness types,75,bovine_tuberculosis,LIVESTOCK_DISEASE_BOVINE_TB,bovine_tuberculosis,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,76,mastitis,LIVESTOCK_DISEASE_MASTITIS,mastitis,RENAME CODE (Gen2 takes the Gen1 code)
 LIVESTOCK_DISEASE,08 Illness types,77,heart_water,,heart_water,ADD
-LIVESTOCK_DISEASE,08 Illness types,78,endoparasitosis,LIVESTOCK_DISEASE_INTERNAL_PARASITES,LIVESTOCK_DISEASE_INTERNAL_PARASITES,MAP TO GEN2 CODE (name differs)
-LIVESTOCK_DISEASE,08 Illness types,79,ectoparasitosis,LIVESTOCK_DISEASE_EXTERNAL_PARASITES,LIVESTOCK_DISEASE_EXTERNAL_PARASITES,MAP TO GEN2 CODE (name differs)
-LIVESTOCK_DISEASE,08 Illness types,80,ppr,LIVESTOCK_DISEASE_PPR,LIVESTOCK_DISEASE_PPR,MAP TO GEN2 CODE (name differs)
-LIVESTOCK_DISEASE,08 Illness types,81,sgp,LIVESTOCK_DISEASE_SHEEP_GOAT_POX,LIVESTOCK_DISEASE_SHEEP_GOAT_POX,MAP TO GEN2 CODE (name differs)
-LIVESTOCK_DISEASE,08 Illness types,82,ccpp,LIVESTOCK_DISEASE_CCPP,LIVESTOCK_DISEASE_CCPP,MAP TO GEN2 CODE (name differs)
+LIVESTOCK_DISEASE,08 Illness types,78,endoparasitosis,LIVESTOCK_DISEASE_INTERNAL_PARASITES,endoparasitosis,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,79,ectoparasitosis,LIVESTOCK_DISEASE_EXTERNAL_PARASITES,ectoparasitosis,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,80,ppr,LIVESTOCK_DISEASE_PPR,ppr,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,81,sgp,LIVESTOCK_DISEASE_SHEEP_GOAT_POX,sgp,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LIVESTOCK_DISEASE,08 Illness types,82,ccpp,LIVESTOCK_DISEASE_CCPP,ccpp,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LIVESTOCK_DISEASE,08 Illness types,83,orf,,orf,ADD
-LIVESTOCK_DISEASE,08 Illness types,84,foot_rot,LIVESTOCK_DISEASE_FOOT_ROT,LIVESTOCK_DISEASE_FOOT_ROT,MAP TO GEN2 CODE (name differs)
+LIVESTOCK_DISEASE,08 Illness types,84,foot_rot,LIVESTOCK_DISEASE_FOOT_ROT,foot_rot,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LIVESTOCK_DISEASE,08 Illness types,85,ovine_pasteurellosis,,ovine_pasteurellosis,ADD
-LIVESTOCK_DISEASE,08 Illness types,86,brucellosis,LIVESTOCK_DISEASE_BRUCELLOSIS,LIVESTOCK_DISEASE_BRUCELLOSIS,MAP TO GEN2 CODE
+LIVESTOCK_DISEASE,08 Illness types,86,brucellosis,LIVESTOCK_DISEASE_BRUCELLOSIS,brucellosis,RENAME CODE (Gen2 takes the Gen1 code)
 LIVESTOCK_DISEASE,08 Illness types,87,fasciolosis,,fasciolosis,ADD
-LIVESTOCK_DISEASE,08 Illness types,88,trypanosomiasis,LIVESTOCK_DISEASE_TRYPANOSOMIASIS,LIVESTOCK_DISEASE_TRYPANOSOMIASIS,MAP TO GEN2 CODE
-LIVESTOCK_DISEASE,08 Illness types,89,camel_pox,LIVESTOCK_DISEASE_CAMEL_POX,LIVESTOCK_DISEASE_CAMEL_POX,MAP TO GEN2 CODE
+LIVESTOCK_DISEASE,08 Illness types,88,trypanosomiasis,LIVESTOCK_DISEASE_TRYPANOSOMIASIS,trypanosomiasis,RENAME CODE (Gen2 takes the Gen1 code)
+LIVESTOCK_DISEASE,08 Illness types,89,camel_pox,LIVESTOCK_DISEASE_CAMEL_POX,camel_pox,RENAME CODE (Gen2 takes the Gen1 code)
 LIVESTOCK_DISEASE,08 Illness types,90,camel_mange,,camel_mange,ADD
-LIVESTOCK_DISEASE,08 Illness types,91,african_horse_sickness,LIVESTOCK_DISEASE_AFRICAN_HORSE_SICKNESS,LIVESTOCK_DISEASE_AFRICAN_HORSE_SICKNESS,MAP TO GEN2 CODE (name differs)
+LIVESTOCK_DISEASE,08 Illness types,91,african_horse_sickness,LIVESTOCK_DISEASE_AFRICAN_HORSE_SICKNESS,african_horse_sickness,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LIVESTOCK_DISEASE,08 Illness types,92,strangles,,strangles,ADD
 LIVESTOCK_DISEASE,08 Illness types,93,epizootic_lymphangitis,,epizootic_lymphangitis,ADD
 LIVESTOCK_DISEASE,08 Illness types,94,colic,,colic,ADD
@@ -195,7 +193,7 @@ CROP_DISEASE,08 Illness types,14,smudge,,smudge,ADD
 CROP_DISEASE,08 Illness types,15,net_blotch,,net_blotch,ADD
 CROP_DISEASE,08 Illness types,16,scald,,scald,ADD
 CROP_DISEASE,08 Illness types,17,spot_blotch,,spot_blotch,ADD
-CROP_DISEASE,08 Illness types,18,anthracnose,ANTHRACNOSE,ANTHRACNOSE,MAP TO GEN2 CODE
+CROP_DISEASE,08 Illness types,18,anthracnose,ANTHRACNOSE,anthracnose,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_DISEASE,08 Illness types,19,mold,,mold,ADD
 CROP_DISEASE,08 Illness types,20,head_smut,,head_smut,ADD
 CROP_DISEASE,08 Illness types,21,sooty_blight,,sooty_blight,ADD
@@ -209,9 +207,9 @@ CROP_DISEASE,08 Illness types,28,finger_blast,,finger_blast,ADD
 CROP_DISEASE,08 Illness types,29,chocolate_spot,,chocolate_spot,ADD
 CROP_DISEASE,08 Illness types,30,faba_bean_gall,,faba_bean_gall,ADD
 CROP_DISEASE,08 Illness types,31,rot_rot,,rot_rot,ADD
-CROP_DISEASE,08 Illness types,32,rust,RUST,RUST,MAP TO GEN2 CODE
+CROP_DISEASE,08 Illness types,32,rust,RUST,rust,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_DISEASE,08 Illness types,33,ascochyta_blight,,ascochyta_blight,ADD
-CROP_DISEASE,08 Illness types,34,powdery_mildew,POWDERY_MILDEW,POWDERY_MILDEW,MAP TO GEN2 CODE (name differs)
+CROP_DISEASE,08 Illness types,34,powdery_mildew,POWDERY_MILDEW,powdery_mildew,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 CROP_DISEASE,08 Illness types,35,common_bacterial_blight,,common_bacterial_blight,ADD
 CROP_DISEASE,08 Illness types,36,angular_leafspot,,angular_leafspot,ADD
 CROP_DISEASE,08 Illness types,37,cercospora_leaf_spot,,cercospora_leaf_spot,ADD
@@ -220,8 +218,8 @@ CROP_DISEASE,08 Illness types,39,leaf_blotch,,leaf_blotch,ADD
 CROP_DISEASE,08 Illness types,40,bacterial_blight,,bacterial_blight,ADD
 CROP_DISEASE,08 Illness types,41,frog_eye_leaf_spot,,frog_eye_leaf_spot,ADD
 CROP_DISEASE,08 Illness types,42,fusarium_wilt,,fusarium_wilt,ADD
-CROP_DISEASE,08 Illness types,43,root_rot,ROOT_ROT,ROOT_ROT,MAP TO GEN2 CODE (name differs)
-CROP_DISEASE,08 Illness types,44,wilt,WILT,WILT,MAP TO GEN2 CODE
+CROP_DISEASE,08 Illness types,43,root_rot,ROOT_ROT,root_rot,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+CROP_DISEASE,08 Illness types,44,wilt,WILT,wilt,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_DISEASE,08 Illness types,45,sesame_bacterial_blight,,sesame_bacterial_blight,ADD
 CROP_DISEASE,08 Illness types,46,head_and_stalk_rot,,head_and_stalk_rot,ADD
 CROP_DISEASE,08 Illness types,47,leaf_drop,,leaf_drop,ADD
@@ -241,7 +239,7 @@ CROP_DISEASE,08 Illness types,60,alternaria_leaf_blight,,alternaria_leaf_blight,
 CROP_DISEASE,08 Illness types,61,root_knot_nematode,,root_knot_nematode,ADD
 CROP_DISEASE,08 Illness types,62,white_rot,,white_rot,ADD
 CROP_DISEASE,08 Illness types,63,garlic_rust,,garlic_rust,ADD
-CROP_DISEASE,08 Illness types,64,downy_mildew,DOWNY_MILDEW,DOWNY_MILDEW,MAP TO GEN2 CODE (name differs)
+CROP_DISEASE,08 Illness types,64,downy_mildew,DOWNY_MILDEW,downy_mildew,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 CROP_DISEASE,08 Illness types,65,purple_blotch,,purple_blotch,ADD
 CROP_DISEASE,08 Illness types,66,coffee_berry_disease,,coffee_berry_disease,ADD
 CROP_DISEASE,08 Illness types,67,coffee_wilt_disease,,coffee_wilt_disease,ADD
@@ -262,54 +260,54 @@ CROP_DISEASE,08 Illness types,,,BLIGHT,BLIGHT,KEEP (Gen2 only)
 CROP_DISEASE,08 Illness types,,,LEAF_SPOT,LEAF_SPOT,KEEP (Gen2 only)
 CROP_DISEASE,08 Illness types,,,MOSAIC_VIRUS,MOSAIC_VIRUS,KEEP (Gen2 only)
 CROP_DISEASE,08 Illness types,,,SMUT,SMUT,KEEP (Gen2 only)
-LIVESTOCK_TYPE,09 Livestock types,1,cattle,LSTK_CATTLE,LSTK_CATTLE,MAP TO GEN2 CODE
-LIVESTOCK_TYPE,09 Livestock types,2,camel,LSTK_CAMEL,LSTK_CAMEL,MAP TO GEN2 CODE
-LIVESTOCK_TYPE,09 Livestock types,3,sheep,LSTK_SHEEP,LSTK_SHEEP,MAP TO GEN2 CODE
-LIVESTOCK_TYPE,09 Livestock types,4,goat,LSTK_GOAT,LSTK_GOAT,MAP TO GEN2 CODE
-LIVESTOCK_TYPE,09 Livestock types,5,chicken,LSTK_CHICKEN,LSTK_CHICKEN,MAP TO GEN2 CODE
-LIVESTOCK_TYPE,09 Livestock types,6,donkey,LSTK_DONKEY,LSTK_DONKEY,MAP TO GEN2 CODE
-LIVESTOCK_TYPE,09 Livestock types,7,horse,LSTK_HORSE,LSTK_HORSE,MAP TO GEN2 CODE
-LIVESTOCK_TYPE,09 Livestock types,8,mule,LSTK_MULE,LSTK_MULE,MAP TO GEN2 CODE
-FARM_MACHINERY,10 Machinery,1,tractor,MACH_TRACTOR,MACH_TRACTOR,MAP TO GEN2 CODE
-FARM_MACHINERY,10 Machinery,2,combine_harvester,MACH_COMBINE,MACH_COMBINE,MAP TO GEN2 CODE (name differs)
-FARM_MACHINERY,10 Machinery,3,planter,MACH_ROW_PLANTER,MACH_ROW_PLANTER,MAP TO GEN2 CODE (name differs)
+LIVESTOCK_TYPE,09 Livestock types,1,cattle,LSTK_CATTLE,cattle,RENAME CODE (Gen2 takes the Gen1 code)
+LIVESTOCK_TYPE,09 Livestock types,2,camel,LSTK_CAMEL,camel,RENAME CODE (Gen2 takes the Gen1 code)
+LIVESTOCK_TYPE,09 Livestock types,3,sheep,LSTK_SHEEP,sheep,RENAME CODE (Gen2 takes the Gen1 code)
+LIVESTOCK_TYPE,09 Livestock types,4,goat,LSTK_GOAT,goat,RENAME CODE (Gen2 takes the Gen1 code)
+LIVESTOCK_TYPE,09 Livestock types,5,chicken,LSTK_CHICKEN,chicken,RENAME CODE (Gen2 takes the Gen1 code)
+LIVESTOCK_TYPE,09 Livestock types,6,donkey,LSTK_DONKEY,donkey,RENAME CODE (Gen2 takes the Gen1 code)
+LIVESTOCK_TYPE,09 Livestock types,7,horse,LSTK_HORSE,horse,RENAME CODE (Gen2 takes the Gen1 code)
+LIVESTOCK_TYPE,09 Livestock types,8,mule,LSTK_MULE,mule,RENAME CODE (Gen2 takes the Gen1 code)
+FARM_MACHINERY,10 Machinery,1,tractor,MACH_TRACTOR,tractor,RENAME CODE (Gen2 takes the Gen1 code)
+FARM_MACHINERY,10 Machinery,2,combine_harvester,MACH_COMBINE,combine_harvester,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+FARM_MACHINERY,10 Machinery,3,planter,MACH_ROW_PLANTER,planter,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 FARM_MACHINERY,10 Machinery,4,other,,other,ADD
 FARM_MACHINERY,10 Machinery,5,harvester,,harvester,ADD
 FARM_MACHINERY,10 Machinery,6,combiner,,combiner,ADD
-FARM_MACHINERY,10 Machinery,7,multi_crop_trasher,MACH_THRESHER,MACH_THRESHER,MAP TO GEN2 CODE (name differs)
+FARM_MACHINERY,10 Machinery,7,multi_crop_trasher,MACH_THRESHER,multi_crop_trasher,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 FARM_MACHINERY,10 Machinery,8,maize_sheller,,maize_sheller,ADD
 FARM_MACHINERY,10 Machinery,9,rice_polisher,,rice_polisher,ADD
 FARM_MACHINERY,10 Machinery,,,MACH_SPRAYER,MACH_SPRAYER,KEEP (Gen2 only)
 FARM_MACHINERY,10 Machinery,,,MACH_WATER_PUMP,MACH_WATER_PUMP,KEEP (Gen2 only)
-FINANCE_ACCESS_TYPE,11 Finance access,1,loan,LOAN,LOAN,MAP TO GEN2 CODE (name differs)
-FINANCE_ACCESS_TYPE,11 Finance access,2,insurance,INSURANCE,INSURANCE,MAP TO GEN2 CODE
-FINANCE_ACCESS_TYPE,11 Finance access,3,saving,SAVING,SAVING,MAP TO GEN2 CODE
-FINANCE_ACCESS_TYPE,11 Finance access,4,digital_banking,DIGITAL_BANKING,DIGITAL_BANKING,MAP TO GEN2 CODE (name differs)
-SOURCE_OF_INCOME,12 Household income,1,crop,SOI_CROP_PRODUCTION,SOI_CROP_PRODUCTION,MAP TO GEN2 CODE (name differs)
-SOURCE_OF_INCOME,12 Household income,2,livestock,SOI_LIVESTOCK_PRODUCTION,SOI_LIVESTOCK_PRODUCTION,MAP TO GEN2 CODE (name differs)
-SOURCE_OF_INCOME,12 Household income,3,gov_ngo,SOI_GOVERNMENT_NGO_SUPPORT,SOI_GOVERNMENT_NGO_SUPPORT,MAP TO GEN2 CODE (name differs)
-SOURCE_OF_INCOME,12 Household income,4,other,SOI_OTHERS,SOI_OTHERS,MAP TO GEN2 CODE (name differs)
+FINANCE_ACCESS_TYPE,11 Finance access,1,loan,LOAN,loan,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+FINANCE_ACCESS_TYPE,11 Finance access,2,insurance,INSURANCE,insurance,RENAME CODE (Gen2 takes the Gen1 code)
+FINANCE_ACCESS_TYPE,11 Finance access,3,saving,SAVING,saving,RENAME CODE (Gen2 takes the Gen1 code)
+FINANCE_ACCESS_TYPE,11 Finance access,4,digital_banking,DIGITAL_BANKING,digital_banking,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+SOURCE_OF_INCOME,12 Household income,1,crop,SOI_CROP_PRODUCTION,crop,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+SOURCE_OF_INCOME,12 Household income,2,livestock,SOI_LIVESTOCK_PRODUCTION,livestock,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+SOURCE_OF_INCOME,12 Household income,3,gov_ngo,SOI_GOVERNMENT_NGO_SUPPORT,gov_ngo,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+SOURCE_OF_INCOME,12 Household income,4,other,SOI_OTHERS,other,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 SOURCE_OF_INCOME,12 Household income,5,shop,,shop,ADD
-WATER_SOURCE,13 Water sources,1,rainfall,WS_RAINFED,WS_RAINFED,MAP TO GEN2 CODE
-WATER_SOURCE,13 Water sources,2,irrigation_ground,WS_IRRIGATION_GROUND,WS_IRRIGATION_GROUND,MAP TO GEN2 CODE (name differs)
-WATER_SOURCE,13 Water sources,3,irrigation_surface,WS_IRRIGATION_SURFACE,WS_IRRIGATION_SURFACE,MAP TO GEN2 CODE (name differs)
-WATER_SOURCE,13 Water sources,4,well_water,WS_WELL_GROUND,WS_WELL_GROUND,MAP TO GEN2 CODE (name differs)
-WATER_SOURCE,13 Water sources,5,water_harvesting,WS_WATER_HARVESTING,WS_WATER_HARVESTING,MAP TO GEN2 CODE (name differs)
-WATER_SOURCE,13 Water sources,6,surface_water,WS_SURFACE_WATER,WS_SURFACE_WATER,MAP TO GEN2 CODE (name differs)
-LANGUAGE,14 Languages,1,Amharic,AMHARIC,AMHARIC,MAP TO GEN2 CODE
-LANGUAGE,14 Languages,2,Afaan Oromoo,AFAAN_OROMO,AFAAN_OROMO,MAP TO GEN2 CODE
-LANGUAGE,14 Languages,3,Tigrinya,TIGRINYA,TIGRINYA,MAP TO GEN2 CODE
-LANGUAGE,14 Languages,4,Sidamo,SIDAAMU_AFOO,SIDAAMU_AFOO,MAP TO GEN2 CODE (name differs)
-LANGUAGE,14 Languages,5,Afar,AFAR,AFAR,MAP TO GEN2 CODE
-LANGUAGE,14 Languages,6,Somali,SOMALI,SOMALI,MAP TO GEN2 CODE
-LANGUAGE,14 Languages,7,Gurage,GURAGIGNA,GURAGIGNA,MAP TO GEN2 CODE (name differs)
-LANGUAGE,14 Languages,8,Wolaytta,WOLAYTTA,WOLAYTTA,MAP TO GEN2 CODE
-LANGUAGE,14 Languages,9,Hadiyya,HADIYYISA,HADIYYISA,MAP TO GEN2 CODE (name differs)
-LANGUAGE,14 Languages,10,Gedeo,GEDEO,GEDEO,MAP TO GEN2 CODE
-LANGUAGE,14 Languages,11,Gamo,GAMO,GAMO,MAP TO GEN2 CODE
-LANGUAGE,14 Languages,12,Silte,SILTE,SILTE,MAP TO GEN2 CODE
-LANGUAGE,14 Languages,13,Kafa,KAFI_NOONOO,KAFI_NOONOO,MAP TO GEN2 CODE (name differs)
-LANGUAGE,14 Languages,14,Other,OTHER,OTHER,MAP TO GEN2 CODE (name differs)
+WATER_SOURCE,13 Water sources,1,rainfall,WS_RAINFED,rainfall,RENAME CODE (Gen2 takes the Gen1 code)
+WATER_SOURCE,13 Water sources,2,irrigation_ground,WS_IRRIGATION_GROUND,irrigation_ground,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+WATER_SOURCE,13 Water sources,3,irrigation_surface,WS_IRRIGATION_SURFACE,irrigation_surface,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+WATER_SOURCE,13 Water sources,4,well_water,WS_WELL_GROUND,well_water,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+WATER_SOURCE,13 Water sources,5,water_harvesting,WS_WATER_HARVESTING,water_harvesting,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+WATER_SOURCE,13 Water sources,6,surface_water,WS_SURFACE_WATER,surface_water,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LANGUAGE,14 Languages,1,Amharic,AMHARIC,Amharic,RENAME CODE (Gen2 takes the Gen1 code)
+LANGUAGE,14 Languages,2,Afaan Oromoo,AFAAN_OROMO,Afaan Oromoo,RENAME CODE (Gen2 takes the Gen1 code)
+LANGUAGE,14 Languages,3,Tigrinya,TIGRINYA,Tigrinya,RENAME CODE (Gen2 takes the Gen1 code)
+LANGUAGE,14 Languages,4,Sidamo,SIDAAMU_AFOO,Sidamo,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LANGUAGE,14 Languages,5,Afar,AFAR,Afar,RENAME CODE (Gen2 takes the Gen1 code)
+LANGUAGE,14 Languages,6,Somali,SOMALI,Somali,RENAME CODE (Gen2 takes the Gen1 code)
+LANGUAGE,14 Languages,7,Gurage,GURAGIGNA,Gurage,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LANGUAGE,14 Languages,8,Wolaytta,WOLAYTTA,Wolaytta,RENAME CODE (Gen2 takes the Gen1 code)
+LANGUAGE,14 Languages,9,Hadiyya,HADIYYISA,Hadiyya,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LANGUAGE,14 Languages,10,Gedeo,GEDEO,Gedeo,RENAME CODE (Gen2 takes the Gen1 code)
+LANGUAGE,14 Languages,11,Gamo,GAMO,Gamo,RENAME CODE (Gen2 takes the Gen1 code)
+LANGUAGE,14 Languages,12,Silte,SILTE,Silte,RENAME CODE (Gen2 takes the Gen1 code)
+LANGUAGE,14 Languages,13,Kafa,KAFI_NOONOO,Kafa,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+LANGUAGE,14 Languages,14,Other,OTHER,Other,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 PRIMARY_COOPERATIVE,16 Primary cooperatives,1,Wegahita,,Wegahita,ADD
 PRIMARY_COOPERATIVE,16 Primary cooperatives,2,Hiwet,,Hiwet,ADD
 PRIMARY_COOPERATIVE,16 Primary cooperatives,3,H/Genet,,H/Genet,ADD
@@ -10422,27 +10420,26 @@ COOPERATIVE_UNION,17 Cooperative unions,161,Chafi Buluqe,,Chafi Buluqe,ADD
 COOPERATIVE_UNION,17 Cooperative unions,162,Deru Langano,,Deru Langano,ADD
 COOPERATIVE_UNION,17 Cooperative unions,163,Cheqorsa Liban,,Cheqorsa Liban,ADD
 COOPERATIVE_UNION,17 Cooperative unions,164,Other CU,,Other CU,ADD
-GENDER,18 Genders,3,Male,MALE,MALE,MAP TO GEN2 CODE
-GENDER,18 Genders,4,Female,FEMALE,FEMALE,MAP TO GEN2 CODE
+GENDER,18 Genders,3,Male,MALE,Male,RENAME CODE (Gen2 takes the Gen1 code)
+GENDER,18 Genders,4,Female,FEMALE,Female,RENAME CODE (Gen2 takes the Gen1 code)
 GENDER,18 Genders,,,OTHER,OTHER,KEEP (Gen2 only)
 GENDER,18 Genders,,,UNKNOWN,UNKNOWN,KEEP (Gen2 only)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,1,Head,SELF,SELF,MAP TO GEN2 CODE (name differs)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,7,Wife - Head,SPOUSE,SPOUSE,MAP TO GEN2 CODE (name differs)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,8,Husband - Head,SPOUSE,SPOUSE,MAP TO GEN2 CODE (name differs)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,9,Son,CHILD,CHILD,MAP TO GEN2 CODE (name differs)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,10,Daughter,CHILD,CHILD,MAP TO GEN2 CODE (name differs)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,11,Other,OTHER_RELATIVE,OTHER_RELATIVE,MAP TO GEN2 CODE (name differs)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,,,SPOUSE,SPOUSE,KEEP (Gen2 only)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,,,CHILD,CHILD,KEEP (Gen2 only)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,1,Head,SELF,Head,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,7,Wife - Head,SPOUSE,Wife - Head,SPLIT BY GENDER (Gen2 SPOUSE is removed; Gen1 records it by gender)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,8,Husband - Head,SPOUSE,Husband - Head,SPLIT BY GENDER (Gen2 SPOUSE is removed; Gen1 records it by gender)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,9,Son,CHILD,Son,SPLIT BY GENDER (Gen2 CHILD is removed; Gen1 records it by gender)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,10,Daughter,CHILD,Daughter,SPLIT BY GENDER (Gen2 CHILD is removed; Gen1 records it by gender)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,11,Other,OTHER_RELATIVE,Other,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,,,SPOUSE,,REMOVE (split by gender into the Gen1 values)
+RELATIONSHIP_TO_HEAD,19 Membership kinds,,,CHILD,,REMOVE (split by gender into the Gen1 values)
 RELATIONSHIP_TO_HEAD,19 Membership kinds,,,PARENT,PARENT,KEEP (Gen2 only)
 RELATIONSHIP_TO_HEAD,19 Membership kinds,,,SIBLING,SIBLING,KEEP (Gen2 only)
-RELATIONSHIP_TO_HEAD,19 Membership kinds,,,OTHER_RELATIVE,OTHER_RELATIVE,KEEP (Gen2 only)
 RELATIONSHIP_TO_HEAD,19 Membership kinds,,,NON_RELATIVE,NON_RELATIVE,KEEP (Gen2 only)
 SUBJECT_ID_TYPE,20 ID types,5,UID,,UID,ADD
 SUBJECT_ID_TYPE,20 ID types,6,RID,,RID,ADD
 SUBJECT_ID_TYPE,20 ID types,7,Farmer ODK ACK ID,,Farmer ODK ACK ID,ADD
 SUBJECT_ID_TYPE,20 ID types,8,Member ODK ACK ID,,Member ODK ACK ID,ADD
-SUBJECT_ID_TYPE,20 ID types,9,FAN,FAYDA_FAN,FAYDA_FAN,MAP TO GEN2 CODE (name differs)
+SUBJECT_ID_TYPE,20 ID types,9,FAN,FAYDA_FAN,FAN,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 SUBJECT_ID_TYPE,20 ID types,10,Mavuno Farmer ID,,Mavuno Farmer ID,ADD
 SUBJECT_ID_TYPE,20 ID types,11,PSUT,,PSUT,ADD
 SUBJECT_ID_TYPE,20 ID types,,,FARMER_ID,FARMER_ID,KEEP (Gen2 only)
@@ -10454,15 +10451,15 @@ ILLNESS_TYPE,21 Fixed choices,5,crop,,crop,ADD
 ILLNESS_TYPE,21 Fixed choices,6,animal,,animal,ADD
 VERIFICATION_STATUS,21 Fixed choices,14,valid,,valid,ADD
 VERIFICATION_STATUS,21 Fixed choices,15,invalid,,invalid,ADD
-OWNERSHIP_TYPE,21 Fixed choices,16,owner,OWNER,OWNER,MAP TO GEN2 CODE
-OWNERSHIP_TYPE,21 Fixed choices,17,tenant,TENANT,TENANT,MAP TO GEN2 CODE
-OWNERSHIP_TYPE,21 Fixed choices,18,crop_share,CROP_SHARING,CROP_SHARING,MAP TO GEN2 CODE (name differs)
-OWNERSHIP_TYPE,21 Fixed choices,19,family_gift,FAMILY_GIFT,FAMILY_GIFT,MAP TO GEN2 CODE (name differs)
+OWNERSHIP_TYPE,21 Fixed choices,16,owner,OWNER,owner,RENAME CODE (Gen2 takes the Gen1 code)
+OWNERSHIP_TYPE,21 Fixed choices,17,tenant,TENANT,tenant,RENAME CODE (Gen2 takes the Gen1 code)
+OWNERSHIP_TYPE,21 Fixed choices,18,crop_share,CROP_SHARING,crop_share,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+OWNERSHIP_TYPE,21 Fixed choices,19,family_gift,FAMILY_GIFT,family_gift,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 YES_NO,21 Fixed choices,20,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,21,no,,no,SAME CODE ALREADY PLANNED
-PHONE_NUMBER_TYPE,21 Fixed choices,22,primary,PRIMARY,PRIMARY,MAP TO GEN2 CODE
-PHONE_NUMBER_TYPE,21 Fixed choices,23,secondary,SECONDARY,SECONDARY,MAP TO GEN2 CODE
-PHONE_NUMBER_TYPE,21 Fixed choices,24,other,OTHER,OTHER,MAP TO GEN2 CODE
+PHONE_NUMBER_TYPE,21 Fixed choices,22,primary,PRIMARY,primary,RENAME CODE (Gen2 takes the Gen1 code)
+PHONE_NUMBER_TYPE,21 Fixed choices,23,secondary,SECONDARY,secondary,RENAME CODE (Gen2 takes the Gen1 code)
+PHONE_NUMBER_TYPE,21 Fixed choices,24,other,OTHER,other,RENAME CODE (Gen2 takes the Gen1 code)
 VERIFICATION_STATUS,21 Fixed choices,27,invalid,,invalid,SAME CODE ALREADY PLANNED
 VERIFICATION_STATUS,21 Fixed choices,28,valid,,valid,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,29,yes,,yes,SAME CODE ALREADY PLANNED
@@ -10475,14 +10472,14 @@ YES_NO,21 Fixed choices,37,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,38,no,,no,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,39,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,40,no,,no,SAME CODE ALREADY PLANNED
-EDUCATION_LEVEL,21 Fixed choices,41,illiterate,ILLITERATE,ILLITERATE,MAP TO GEN2 CODE
-EDUCATION_LEVEL,21 Fixed choices,42,read_write,CAN_READ_AND_WRITE,CAN_READ_AND_WRITE,MAP TO GEN2 CODE (name differs)
-EDUCATION_LEVEL,21 Fixed choices,43,basic,BASIC,BASIC,MAP TO GEN2 CODE (name differs)
-EDUCATION_LEVEL,21 Fixed choices,44,intermediary,INTERMEDIARY,INTERMEDIARY,MAP TO GEN2 CODE (name differs)
-EDUCATION_LEVEL,21 Fixed choices,45,higher_education,HIGHER_EDUCATION,HIGHER_EDUCATION,MAP TO GEN2 CODE (name differs)
-FARMING_TYPE,21 Fixed choices,46,crop_farming,CROP,CROP,MAP TO GEN2 CODE (name differs)
-FARMING_TYPE,21 Fixed choices,47,livestock_farming,LIVESTOCK,LIVESTOCK,MAP TO GEN2 CODE (name differs)
-FARMING_TYPE,21 Fixed choices,48,mixed_farming,MIXED,MIXED,MAP TO GEN2 CODE (name differs)
+EDUCATION_LEVEL,21 Fixed choices,41,illiterate,ILLITERATE,illiterate,RENAME CODE (Gen2 takes the Gen1 code)
+EDUCATION_LEVEL,21 Fixed choices,42,read_write,CAN_READ_AND_WRITE,read_write,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+EDUCATION_LEVEL,21 Fixed choices,43,basic,BASIC,basic,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+EDUCATION_LEVEL,21 Fixed choices,44,intermediary,INTERMEDIARY,intermediary,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+EDUCATION_LEVEL,21 Fixed choices,45,higher_education,HIGHER_EDUCATION,higher_education,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+FARMING_TYPE,21 Fixed choices,46,crop_farming,CROP,crop_farming,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+FARMING_TYPE,21 Fixed choices,47,livestock_farming,LIVESTOCK,livestock_farming,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
+FARMING_TYPE,21 Fixed choices,48,mixed_farming,MIXED,mixed_farming,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 YES_NO,21 Fixed choices,49,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,50,no,,no,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,51,yes,,yes,SAME CODE ALREADY PLANNED
@@ -10491,12 +10488,12 @@ YES_NO,21 Fixed choices,53,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,54,no,,no,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,55,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,56,no,,no,SAME CODE ALREADY PLANNED
-APPROVAL_STATUS,21 Fixed choices,57,draft,APPROVAL_STATUS_DRAFT,APPROVAL_STATUS_DRAFT,MAP TO GEN2 CODE
-APPROVAL_STATUS,21 Fixed choices,58,submitted,SUBMITTED,SUBMITTED,MAP TO GEN2 CODE
+APPROVAL_STATUS,21 Fixed choices,57,draft,APPROVAL_STATUS_DRAFT,draft,RENAME CODE (Gen2 takes the Gen1 code)
+APPROVAL_STATUS,21 Fixed choices,58,submitted,SUBMITTED,submitted,RENAME CODE (Gen2 takes the Gen1 code)
 APPROVAL_STATUS,21 Fixed choices,59,published,,published,ADD
-APPROVAL_STATUS,21 Fixed choices,60,rejected,REJECTED,REJECTED,MAP TO GEN2 CODE
-DISABILITY_STATUS,21 Fixed choices,66,yes,YES,YES,MAP TO GEN2 CODE
-DISABILITY_STATUS,21 Fixed choices,67,no,NO,NO,MAP TO GEN2 CODE
+APPROVAL_STATUS,21 Fixed choices,60,rejected,REJECTED,rejected,RENAME CODE (Gen2 takes the Gen1 code)
+DISABILITY_STATUS,21 Fixed choices,66,yes,YES,yes,RENAME CODE (Gen2 takes the Gen1 code)
+DISABILITY_STATUS,21 Fixed choices,67,no,NO,no,RENAME CODE (Gen2 takes the Gen1 code)
 YES_NO,21 Fixed choices,68,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,69,no,,no,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,70,yes,,yes,SAME CODE ALREADY PLANNED
@@ -10507,26 +10504,26 @@ YES_NO,21 Fixed choices,74,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,75,no,,no,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,76,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,77,no,,no,SAME CODE ALREADY PLANNED
-LAND_OWNERSHIP_TYPE,21 Fixed choices,78,owner,OWNER,OWNER,MAP TO GEN2 CODE
-LAND_OWNERSHIP_TYPE,21 Fixed choices,79,tenant,TENANT,TENANT,MAP TO GEN2 CODE
-LAND_OWNERSHIP_TYPE,21 Fixed choices,80,hybrid,,,NOT A LIST VALUE (Gen2 works out HYBRID from the lands)
-MARITAL_STATUS,21 Fixed choices,81,single,SINGLE,SINGLE,MAP TO GEN2 CODE
-MARITAL_STATUS,21 Fixed choices,82,married,MARRIED,MARRIED,MAP TO GEN2 CODE
-MARITAL_STATUS,21 Fixed choices,83,divorced,DIVORCED,DIVORCED,MAP TO GEN2 CODE
-MARITAL_STATUS,21 Fixed choices,84,widowed,WIDOWED,WIDOWED,MAP TO GEN2 CODE
+LAND_OWNERSHIP_TYPE,21 Fixed choices,78,owner,OWNER,owner,RENAME CODE (Gen2 takes the Gen1 code)
+LAND_OWNERSHIP_TYPE,21 Fixed choices,79,tenant,TENANT,tenant,RENAME CODE (Gen2 takes the Gen1 code)
+LAND_OWNERSHIP_TYPE,21 Fixed choices,80,hybrid,,hybrid,ADD (no exact name in Gen2)
+MARITAL_STATUS,21 Fixed choices,81,single,SINGLE,single,RENAME CODE (Gen2 takes the Gen1 code)
+MARITAL_STATUS,21 Fixed choices,82,married,MARRIED,married,RENAME CODE (Gen2 takes the Gen1 code)
+MARITAL_STATUS,21 Fixed choices,83,divorced,DIVORCED,divorced,RENAME CODE (Gen2 takes the Gen1 code)
+MARITAL_STATUS,21 Fixed choices,84,widowed,WIDOWED,widowed,RENAME CODE (Gen2 takes the Gen1 code)
 YES_NO,21 Fixed choices,85,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,86,no,,no,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,87,yes,,yes,SAME CODE ALREADY PLANNED
 YES_NO,21 Fixed choices,88,no,,no,SAME CODE ALREADY PLANNED
-FARMER_CLUSTER_ROLE,21 Fixed choices,89,lead,LEAD,LEAD,MAP TO GEN2 CODE
-FARMER_CLUSTER_ROLE,21 Fixed choices,90,deputy,DEPUTY,DEPUTY,MAP TO GEN2 CODE
-FARMER_CLUSTER_ROLE,21 Fixed choices,91,secretary,SECRETARY,SECRETARY,MAP TO GEN2 CODE
-FARMER_CLUSTER_ROLE,21 Fixed choices,92,accountant,ACCOUNTANT,ACCOUNTANT,MAP TO GEN2 CODE
-FARMER_CLUSTER_ROLE,21 Fixed choices,93,member,MEMBER,MEMBER,MAP TO GEN2 CODE
-APPROVAL_STATUS,21 Fixed choices,94,draft,APPROVAL_STATUS_DRAFT,APPROVAL_STATUS_DRAFT,MAP TO GEN2 CODE
-APPROVAL_STATUS,21 Fixed choices,95,rejected,REJECTED,REJECTED,MAP TO GEN2 CODE
-APPROVAL_STATUS,21 Fixed choices,96,update_requested,UPDATE_REQUESTED,UPDATE_REQUESTED,MAP TO GEN2 CODE (name differs)
-APPROVAL_STATUS,21 Fixed choices,97,approved,APPROVED,APPROVED,MAP TO GEN2 CODE
+FARMER_CLUSTER_ROLE,21 Fixed choices,89,lead,LEAD,lead,RENAME CODE (Gen2 takes the Gen1 code)
+FARMER_CLUSTER_ROLE,21 Fixed choices,90,deputy,DEPUTY,deputy,RENAME CODE (Gen2 takes the Gen1 code)
+FARMER_CLUSTER_ROLE,21 Fixed choices,91,secretary,SECRETARY,secretary,RENAME CODE (Gen2 takes the Gen1 code)
+FARMER_CLUSTER_ROLE,21 Fixed choices,92,accountant,ACCOUNTANT,accountant,RENAME CODE (Gen2 takes the Gen1 code)
+FARMER_CLUSTER_ROLE,21 Fixed choices,93,member,MEMBER,member,RENAME CODE (Gen2 takes the Gen1 code)
+APPROVAL_STATUS,21 Fixed choices,94,draft,APPROVAL_STATUS_DRAFT,draft,RENAME CODE (Gen2 takes the Gen1 code)
+APPROVAL_STATUS,21 Fixed choices,95,rejected,REJECTED,rejected,RENAME CODE (Gen2 takes the Gen1 code)
+APPROVAL_STATUS,21 Fixed choices,96,update_requested,UPDATE_REQUESTED,update_requested,RENAME CODE (Gen2 takes the Gen1 code)
+APPROVAL_STATUS,21 Fixed choices,97,approved,APPROVED,approved,RENAME CODE (Gen2 takes the Gen1 code)
 VERIFICATION_STATUS,21 Fixed choices,102,updated_validated,,updated_validated,ADD
 VERIFICATION_STATUS,21 Fixed choices,103,validated,,validated,ADD
 VERIFICATION_STATUS,21 Fixed choices,104,needs_follow_up,,needs_follow_up,ADD
@@ -10546,7 +10543,6 @@ EDUCATION_LEVEL,21 Fixed choices,,,SECONDARY,SECONDARY,KEEP (Gen2 only)
 EDUCATION_LEVEL,21 Fixed choices,,,TERTIARY,TERTIARY,KEEP (Gen2 only)
 FARMING_TYPE,21 Fixed choices,,,AQUACULTURE,AQUACULTURE,KEEP (Gen2 only)
 FARMING_TYPE,21 Fixed choices,,,AGROFORESTRY,AGROFORESTRY,KEEP (Gen2 only)
-LAND_OWNERSHIP_TYPE,21 Fixed choices,,,CROP_SHARE,CROP_SHARE,KEEP (Gen2 only)
 MARITAL_STATUS,21 Fixed choices,,,SEPARATED,SEPARATED,KEEP (Gen2 only)
 MARITAL_STATUS,21 Fixed choices,,,UNKNOWN,UNKNOWN,KEEP (Gen2 only)
 VERIFICATION_STATUS,21 Fixed choices,,,VERIFIED,VERIFIED,KEEP (Gen2 only)
@@ -32103,7 +32099,7 @@ GEOGRAPHY,03 Woredas,,,ET160031,ET160031,KEEP (Gen2 only)
 GEOGRAPHY,03 Woredas,,,ET160035,ET160035,KEEP (Gen2 only)
 GEOGRAPHY,03 Woredas,,,ET160036,ET160036,KEEP (Gen2 only)
 INFESTATION_AGENT,08 Illness types,1,turcicum_leaf_blight,,turcicum_leaf_blight,ADD
-INFESTATION_AGENT,08 Illness types,2,mlnd,AGENT_MAIZE_LETHAL_NECROSIS,AGENT_MAIZE_LETHAL_NECROSIS,MAP TO GEN2 CODE
+INFESTATION_AGENT,08 Illness types,2,mlnd,AGENT_MAIZE_LETHAL_NECROSIS,mlnd,ADD (no exact name in Gen2)
 INFESTATION_AGENT,08 Illness types,3,grey_leaf_spot,,grey_leaf_spot,ADD
 INFESTATION_AGENT,08 Illness types,4,common_smut,,common_smut,ADD
 INFESTATION_AGENT,08 Illness types,5,grain_mold,,grain_mold,ADD
@@ -32111,7 +32107,7 @@ INFESTATION_AGENT,08 Illness types,6,ear_rot,,ear_rot,ADD
 INFESTATION_AGENT,08 Illness types,7,stem_rust,,stem_rust,ADD
 INFESTATION_AGENT,08 Illness types,8,yellow_rust,,yellow_rust,ADD
 INFESTATION_AGENT,08 Illness types,9,leaf_rust,,leaf_rust,ADD
-INFESTATION_AGENT,08 Illness types,10,septoria_leaf_spot,AGENT_SEPTORIA,AGENT_SEPTORIA,MAP TO GEN2 CODE
+INFESTATION_AGENT,08 Illness types,10,septoria_leaf_spot,AGENT_SEPTORIA,septoria_leaf_spot,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 INFESTATION_AGENT,08 Illness types,11,fusarium_head_blight,,fusarium_head_blight,ADD
 INFESTATION_AGENT,08 Illness types,12,loose_smut,,loose_smut,ADD
 INFESTATION_AGENT,08 Illness types,13,take_all,,take_all,ADD
@@ -32170,9 +32166,9 @@ INFESTATION_AGENT,08 Illness types,65,purple_blotch,,purple_blotch,ADD
 INFESTATION_AGENT,08 Illness types,66,coffee_berry_disease,,coffee_berry_disease,ADD
 INFESTATION_AGENT,08 Illness types,67,coffee_wilt_disease,,coffee_wilt_disease,ADD
 INFESTATION_AGENT,08 Illness types,68,birds_eye_spot,,birds_eye_spot,ADD
-LAND_OWNERSHIP_TYPE,21 Fixed choices,16,owner,OWNER,OWNER,MAP TO GEN2 CODE
-LAND_OWNERSHIP_TYPE,21 Fixed choices,17,tenant,TENANT,TENANT,MAP TO GEN2 CODE
-LAND_OWNERSHIP_TYPE,21 Fixed choices,18,crop_share,CROP_SHARE,CROP_SHARE,MAP TO GEN2 CODE
+LAND_OWNERSHIP_TYPE,21 Fixed choices,16,owner,OWNER,owner,RENAME CODE (Gen2 takes the Gen1 code)
+LAND_OWNERSHIP_TYPE,21 Fixed choices,17,tenant,TENANT,tenant,RENAME CODE (Gen2 takes the Gen1 code)
+LAND_OWNERSHIP_TYPE,21 Fixed choices,18,crop_share,CROP_SHARE,crop_share,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
 LAND_OWNERSHIP_TYPE,21 Fixed choices,19,family_gift,,family_gift,ADD
 IRRIGATION_METHOD,21 Fixed choices,64,pump,,pump,ADD
 IRRIGATION_METHOD,21 Fixed choices,65,canal,,canal,ADD

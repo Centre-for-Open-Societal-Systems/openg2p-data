@@ -1,0 +1,20 @@
+{
+  "values": {
+    "DIVORCED": {
+      "value_id": "divorced",
+      "value_code": "divorced"
+    },
+    "MARRIED": {
+      "value_id": "married",
+      "value_code": "married"
+    },
+    "SINGLE": {
+      "value_id": "single",
+      "value_code": "single"
+    },
+    "WIDOWED": {
+      "value_id": "widowed",
+      "value_code": "widowed"
+    }
+  }
+}

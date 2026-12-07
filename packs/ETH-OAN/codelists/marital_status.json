@@ -5,29 +5,29 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "SINGLE",
-      "value_code": "SINGLE",
+      "value_id": "single",
+      "value_code": "single",
       "value_display": "Single",
       "sort_order": 1,
       "display_i18n": {}
     },
     {
-      "value_id": "MARRIED",
-      "value_code": "MARRIED",
+      "value_id": "married",
+      "value_code": "married",
       "value_display": "Married",
       "sort_order": 2,
       "display_i18n": {}
     },
     {
-      "value_id": "WIDOWED",
-      "value_code": "WIDOWED",
+      "value_id": "widowed",
+      "value_code": "widowed",
       "value_display": "Widowed",
       "sort_order": 3,
       "display_i18n": {}
     },
     {
-      "value_id": "DIVORCED",
-      "value_code": "DIVORCED",
+      "value_id": "divorced",
+      "value_code": "divorced",
       "value_display": "Divorced",
       "sort_order": 4,
       "display_i18n": {}

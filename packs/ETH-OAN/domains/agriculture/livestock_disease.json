@@ -6,58 +6,58 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "LIVESTOCK_DISEASE_ANTHRAX",
-      "value_code": "LIVESTOCK_DISEASE_ANTHRAX",
+      "value_id": "anthrax",
+      "value_code": "anthrax",
       "value_display": "Anthrax",
       "sort_order": 1,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_BLACKLEG",
-      "value_code": "LIVESTOCK_DISEASE_BLACKLEG",
+      "value_id": "blackleg",
+      "value_code": "blackleg",
       "value_display": "Blackleg",
       "sort_order": 2,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_CBPP",
-      "value_code": "LIVESTOCK_DISEASE_CBPP",
-      "value_display": "Contagious bovine pleuropneumonia",
+      "value_id": "cbpp",
+      "value_code": "cbpp",
+      "value_display": "Contagious Bovine Pleuropneumonia (CBPP)",
       "sort_order": 3,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_CCPP",
-      "value_code": "LIVESTOCK_DISEASE_CCPP",
-      "value_display": "Contagious caprine pleuropneumonia",
+      "value_id": "ccpp",
+      "value_code": "ccpp",
+      "value_display": "Contagious Caprine Pleuropneumonia (CCPP)",
       "sort_order": 4,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_FMD",
-      "value_code": "LIVESTOCK_DISEASE_FMD",
-      "value_display": "Foot and mouth disease",
+      "value_id": "fmd",
+      "value_code": "fmd",
+      "value_display": "Foot and Mouth Disease (FMD)",
       "sort_order": 5,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_LSD",
-      "value_code": "LIVESTOCK_DISEASE_LSD",
-      "value_display": "Lumpy skin disease",
+      "value_id": "lsd",
+      "value_code": "lsd",
+      "value_display": "Lumpy Skin Disease (LSD)",
       "sort_order": 6,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_PPR",
-      "value_code": "LIVESTOCK_DISEASE_PPR",
-      "value_display": "Peste des petits ruminants",
+      "value_id": "ppr",
+      "value_code": "ppr",
+      "value_display": "Peste des Petits Ruminants (PPR)",
       "sort_order": 7,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_SHEEP_GOAT_POX",
-      "value_code": "LIVESTOCK_DISEASE_SHEEP_GOAT_POX",
-      "value_display": "Sheep and goat pox",
+      "value_id": "sgp",
+      "value_code": "sgp",
+      "value_display": "Sheep and goat Pox (SGP)",
       "sort_order": 8,
       "display_i18n": {}
     },
@@ -97,37 +97,37 @@
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_BRUCELLOSIS",
-      "value_code": "LIVESTOCK_DISEASE_BRUCELLOSIS",
+      "value_id": "brucellosis",
+      "value_code": "brucellosis",
       "value_display": "Brucellosis",
       "sort_order": 14,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_TRYPANOSOMIASIS",
-      "value_code": "LIVESTOCK_DISEASE_TRYPANOSOMIASIS",
+      "value_id": "trypanosomiasis",
+      "value_code": "trypanosomiasis",
       "value_display": "Trypanosomiasis",
       "sort_order": 15,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_MASTITIS",
-      "value_code": "LIVESTOCK_DISEASE_MASTITIS",
+      "value_id": "mastitis",
+      "value_code": "mastitis",
       "value_display": "Mastitis",
       "sort_order": 16,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_INTERNAL_PARASITES",
-      "value_code": "LIVESTOCK_DISEASE_INTERNAL_PARASITES",
-      "value_display": "Internal parasites",
+      "value_id": "endoparasitosis",
+      "value_code": "endoparasitosis",
+      "value_display": "Endoparasitosis",
       "sort_order": 17,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_EXTERNAL_PARASITES",
-      "value_code": "LIVESTOCK_DISEASE_EXTERNAL_PARASITES",
-      "value_display": "External parasites",
+      "value_id": "ectoparasitosis",
+      "value_code": "ectoparasitosis",
+      "value_display": "Ectoparasitosis",
       "sort_order": 18,
       "display_i18n": {}
     },
@@ -139,23 +139,23 @@
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_BOVINE_TB",
-      "value_code": "LIVESTOCK_DISEASE_BOVINE_TB",
-      "value_display": "Bovine tuberculosis",
+      "value_id": "bovine_tuberculosis",
+      "value_code": "bovine_tuberculosis",
+      "value_display": "Bovine Tuberculosis",
       "sort_order": 20,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_CAMEL_POX",
-      "value_code": "LIVESTOCK_DISEASE_CAMEL_POX",
+      "value_id": "camel_pox",
+      "value_code": "camel_pox",
       "value_display": "Camel pox",
       "sort_order": 21,
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_AFRICAN_HORSE_SICKNESS",
-      "value_code": "LIVESTOCK_DISEASE_AFRICAN_HORSE_SICKNESS",
-      "value_display": "African horse sickness",
+      "value_id": "african_horse_sickness",
+      "value_code": "african_horse_sickness",
+      "value_display": "African Horse Sickness (AHS)",
       "sort_order": 22,
       "display_i18n": {}
     },
@@ -174,9 +174,9 @@
       "display_i18n": {}
     },
     {
-      "value_id": "LIVESTOCK_DISEASE_FOOT_ROT",
-      "value_code": "LIVESTOCK_DISEASE_FOOT_ROT",
-      "value_display": "Foot rot",
+      "value_id": "foot_rot",
+      "value_code": "foot_rot",
+      "value_display": "Foot-rot",
       "sort_order": 25,
       "display_i18n": {}
     },

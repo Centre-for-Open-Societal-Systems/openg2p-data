@@ -11,10 +11,10 @@
     "additionalProperties": false
   },
   "values": {
-    "FEMALE": {
+    "Female": {
       "value": "female"
     },
-    "MALE": {
+    "Male": {
       "value": "male"
     }
   }
