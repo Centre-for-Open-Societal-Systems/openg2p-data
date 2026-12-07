@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
-"""Build the ETH-GEN1 pack: Ethiopia's geography with the Gen 1 codes unchanged.
+"""Build the geography of the ETH-OAN pack: Ethiopia with the Gen 1 location codes unchanged.
 
-    python build_eth_gen1_pack.py --source sources/gen1_geography \\
-        --polygons ../../packs/ETH --lists-from ../../packs/ETH-OAN \\
-        --out ../../packs/ETH-GEN1
+    python build_eth_oan_geography.py --source sources/gen1_geography \\
+        --polygons ../../packs/ETH --out ../../packs/ETH-OAN
 
-Why a third Ethiopia pack
--------------------------
-`ETH-OAN` re-minted Gen 1's location codes into OCHA-style P-codes (ET + two
+Why the geography is built from Gen 1
+-------------------------------------
+ETH-OAN first re-minted Gen 1's location codes into OCHA-style P-codes (ET + two
 digits per level, a child's code starting with its parent's). Gen 1 never
 worked that way: its codes are labels, and the hierarchy is held by the parent
-links. Re-minting collided codes and put some units under the wrong parent.
-`ETH-GEN1` loads Gen 1 as it is:
+links. Re-minting collided codes (55 woredas and 10 zones) and put kebeles under
+the wrong woreda, sometimes in another region. The pack now loads Gen 1 as it is:
 
 - `level_value_id` is the Gen 1 `code`, character for character. Nothing is
   padded, prefixed or re-numbered. The parent is the Gen 1 parent link
@@ -25,15 +24,17 @@ links. Re-minting collided codes and put some units under the wrong parent.
   parent" rule for a pack whose manifest sets `"code_nesting": false`; every
   other check stays.
 
+This script writes only the geography (levels.json, values.json, boundaries/,
+review/, manifest.json) into --out, an existing ETH-OAN folder. Code lists,
+domains, address.json, samples and the README are left alone; they come from
+`build_eth_oan_pack.py --lists-only` and from hand edits.
+
 What is taken from where
 ------------------------
 - Hierarchy, names and codes: the four Gen 1 CSVs in --source (a PROD export,
   01_regions.csv .. 04_kebeles.csv). The manifest records their SHA-256.
-- Code lists, domains and address.json: copied from --lists-from (ETH-OAN),
-  which already carries the Gen 1 values. Rebuild ETH-OAN's lists first
-  (`build_eth_oan_pack.py --lists-only`) if they have changed.
-- Samples are NOT built: the sample people sit on ETH-OAN kebele ids, which do
-  not exist here. Registries that seed sample data need them re-pointed.
+- Code lists, domains, address.json and samples: not touched. The samples name
+  three kebeles; their ids were changed to the Gen 1 codes by hand.
 - boundaries/: OCHA polygons (--polygons, the ETH pack) re-keyed to the Gen 1
   id of the unit they were matched to. Gen 1 has no link to OCHA, so the match
   is made here, conservatively (see "Polygon matching"), and written to
@@ -243,9 +244,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--source", required=True, help="folder with the four Gen 1 CSVs")
     ap.add_argument("--polygons", required=True, help="OCHA pack to take polygons from (packs/ETH)")
-    ap.add_argument("--lists-from", required=True, help="pack whose codelists/domains/address.json to copy (packs/ETH-OAN)")
-    ap.add_argument("--out", required=True)
-    ap.add_argument("--version", default="2026-12-04")
+    ap.add_argument("--out", required=True, help="the ETH-OAN pack folder (packs/ETH-OAN); must already exist")
+    ap.add_argument("--version", default="2026-12-07")
     args = ap.parse_args()
 
     rows, source_sha = read_source(args.source)
@@ -280,14 +280,11 @@ def main():
     # only partly drawn and still flags a parent the children overshoot.
     ocha_geom = {(m, f["properties"]["pcode"]): f for m, fs in base_features.items() for f in fs}
 
-    if os.path.isdir(args.out):
-        keep = os.path.join(args.out, "README.md")
-        readme = open(keep, encoding="utf-8").read() if os.path.exists(keep) else None
-        shutil.rmtree(args.out)
-        if readme is not None:
-            os.makedirs(args.out)
-            with open(keep, "w", encoding="utf-8", newline="\n") as fh:
-                fh.write(readme)
+    if not os.path.isfile(os.path.join(args.out, "manifest.json")):
+        raise SystemExit(f"{args.out}: not a pack folder; this script replaces the geography of an existing pack")
+    # Only the geography is rewritten; everything else in the pack stays.
+    for sub in ("boundaries", "review"):
+        shutil.rmtree(os.path.join(args.out, sub), ignore_errors=True)
 
     write_json(os.path.join(args.out, "levels.json"), [
         {"level_id": level_ids[m], "level_mnemonic": m,
@@ -310,13 +307,6 @@ def main():
         with open(os.path.join(args.out, "boundaries", f"{m}.geojson"), "w", encoding="utf-8", newline="\n") as fh:
             json.dump({"type": "FeatureCollection", "features": feats}, fh, ensure_ascii=False)
             fh.write("\n")
-
-    for sub in ("codelists", "domains"):
-        src = os.path.join(args.lists_from, sub)
-        if os.path.isdir(src):
-            shutil.copytree(src, os.path.join(args.out, sub))
-    address = read_json(os.path.join(args.lists_from, "address.json"))
-    write_json(os.path.join(args.out, "address.json"), address)
 
     review.sort(key=lambda r: (LEVELS.index(r[0]), r[1]))
     os.makedirs(os.path.join(args.out, "review"), exist_ok=True)
@@ -342,15 +332,14 @@ def main():
 
     counts = {m: sum(1 for v in values if v["level_id"] == level_ids[m]) for m in LEVELS}
     base_manifest = read_json(os.path.join(args.polygons, "manifest.json"))
-    write_json(os.path.join(args.out, "manifest.json"), {
-        "country": "ETH",
-        "synthetic": False,
+    manifest_path = os.path.join(args.out, "manifest.json")
+    manifest = read_json(manifest_path)
+    # Keep what belongs to the lists (list_checks, licence, ...); replace what describes the geography.
+    manifest.update({
         "source": "Gen 1 (ATI Odoo) PROD location lists, codes unchanged; polygons from OCHA COD-AB matched by name under a matched parent",
         "source_sha256": source_sha,
-        "base_pack": "ETH-OAN (lists) / ETH (polygons)",
-        "polygon_pack_version": base_manifest.get("version"),
-        "license": base_manifest["license"],
-        "license_note": base_manifest.get("license_note"),
+        "base_pack": "ETH",
+        "base_pack_version": base_manifest.get("version"),
         "version": args.version,
         "identifier": "Gen 1 location code used as level_value_id (not an OCHA P-code; codes do not nest)",
         "code_nesting": False,
@@ -358,7 +347,8 @@ def main():
         "unit_counts": counts,
         "boundary_coverage": coverage,
     })
-    print(f"ETH-GEN1: units {counts}; polygons {coverage}")
+    write_json(manifest_path, manifest)
+    print(f"ETH-OAN geography: units {counts}; polygons {coverage}")
     print(f"  review list: {os.path.join(args.out, 'review', 'polygon_match.csv')}")
 
 

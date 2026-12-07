@@ -1494,7 +1494,7 @@ def validate(pack_dir):
         pd = depth_of.get(vals[parent].get("level_id"))
         if d is not None and pd is not None and pd != d - 1:
             r.error(f"unit {vid} (depth {d}) has a parent at depth {pd}")
-        # A pack that mirrors another system's codes (ETH-GEN1) says so in its
+        # A pack that mirrors another system's codes (ETH-OAN, from Gen 1) says so in its
         # manifest: its ids are labels and the parent link is the hierarchy.
         if manifest.get("code_nesting", True) and not str(vid).startswith(str(parent)):
             r.error(f"P-code {vid} does not extend its parent {parent}")

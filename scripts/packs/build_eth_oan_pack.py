@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Build the ETH-OAN pack: Ethiopia's current hierarchy down to kebele.
 
+NOTE: the geography of packs/ETH-OAN is no longer built here. It is Gen 1's own
+codes and parents, written by build_eth_oan_geography.py. Only `--lists-only`
+is used now; a full build would overwrite the geography with the earlier,
+re-minted one and is kept only as a record of how that version was made.
+
     python build_eth_oan_pack.py --source geo_level_values.json \\
         --base ../../packs/ETH --out ../../packs/ETH-OAN
 
