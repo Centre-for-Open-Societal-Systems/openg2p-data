@@ -1,0 +1,473 @@
+{
+  "description": "Gen1's crop illness types (g2p_illness_type), so every Gen1 crop disease has a value in the list the registry's crop disease field reads. MLND and Septoria leaf spot are already AGENT_MAIZE_LETHAL_NECROSIS and AGENT_SEPTORIA.",
+  "values": [
+    {
+      "value_id": "turcicum_leaf_blight",
+      "value_code": "turcicum_leaf_blight",
+      "value_display": "Turcicum Leaf blight",
+      "sort_order": 11,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "grey_leaf_spot",
+      "value_code": "grey_leaf_spot",
+      "value_display": "Grey Leaf spot",
+      "sort_order": 12,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "common_smut",
+      "value_code": "common_smut",
+      "value_display": "Common Smut",
+      "sort_order": 13,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "grain_mold",
+      "value_code": "grain_mold",
+      "value_display": "Grain Mold",
+      "sort_order": 14,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ear_rot",
+      "value_code": "ear_rot",
+      "value_display": "Ear Rot",
+      "sort_order": 15,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "stem_rust",
+      "value_code": "stem_rust",
+      "value_display": "Stem Rust",
+      "sort_order": 16,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "yellow_rust",
+      "value_code": "yellow_rust",
+      "value_display": "Yellow Rust",
+      "sort_order": 17,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "leaf_rust",
+      "value_code": "leaf_rust",
+      "value_display": "Leaf Rust",
+      "sort_order": 18,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "fusarium_head_blight",
+      "value_code": "fusarium_head_blight",
+      "value_display": "Fusarium Head Blight",
+      "sort_order": 19,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "loose_smut",
+      "value_code": "loose_smut",
+      "value_display": "Loose Smut",
+      "sort_order": 20,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "take_all",
+      "value_code": "take_all",
+      "value_display": "Take All",
+      "sort_order": 21,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "smudge",
+      "value_code": "smudge",
+      "value_display": "Smudge",
+      "sort_order": 22,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "net_blotch",
+      "value_code": "net_blotch",
+      "value_display": "Net Blotch",
+      "sort_order": 23,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "scald",
+      "value_code": "scald",
+      "value_display": "Scald",
+      "sort_order": 24,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "spot_blotch",
+      "value_code": "spot_blotch",
+      "value_display": "Spot Blotch",
+      "sort_order": 25,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "anthracnose",
+      "value_code": "anthracnose",
+      "value_display": "Anthracnose",
+      "sort_order": 26,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "mold",
+      "value_code": "mold",
+      "value_display": "Mold",
+      "sort_order": 27,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "head_smut",
+      "value_code": "head_smut",
+      "value_display": "Head Smut",
+      "sort_order": 28,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "sooty_blight",
+      "value_code": "sooty_blight",
+      "value_display": "Sooty Blight",
+      "sort_order": 29,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "turcicum_leaf_spot",
+      "value_code": "turcicum_leaf_spot",
+      "value_display": "Turcicum Leaf Spot",
+      "sort_order": 30,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ergot",
+      "value_code": "ergot",
+      "value_display": "Ergot",
+      "sort_order": 31,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "head_blast",
+      "value_code": "head_blast",
+      "value_display": "Head Blast",
+      "sort_order": 32,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "neck_blast",
+      "value_code": "neck_blast",
+      "value_display": "Neck Blast",
+      "sort_order": 33,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "sheath_blight",
+      "value_code": "sheath_blight",
+      "value_display": "Sheath Blight",
+      "sort_order": 34,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "brown_spot",
+      "value_code": "brown_spot",
+      "value_display": "Brown Spot",
+      "sort_order": 35,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "finger_blast",
+      "value_code": "finger_blast",
+      "value_display": "Finger Blast",
+      "sort_order": 36,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "chocolate_spot",
+      "value_code": "chocolate_spot",
+      "value_display": "Chocolate Spot",
+      "sort_order": 37,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "faba_bean_gall",
+      "value_code": "faba_bean_gall",
+      "value_display": "Faba Bean Gall",
+      "sort_order": 38,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "rot_rot",
+      "value_code": "rot_rot",
+      "value_display": "Rot Rot",
+      "sort_order": 39,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "rust",
+      "value_code": "rust",
+      "value_display": "Rust",
+      "sort_order": 40,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "ascochyta_blight",
+      "value_code": "ascochyta_blight",
+      "value_display": "Ascochyta Blight",
+      "sort_order": 41,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "powdery_mildew",
+      "value_code": "powdery_mildew",
+      "value_display": "Powdery Mildew",
+      "sort_order": 42,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "common_bacterial_blight",
+      "value_code": "common_bacterial_blight",
+      "value_display": "Common Bacterial Blight",
+      "sort_order": 43,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "angular_leafspot",
+      "value_code": "angular_leafspot",
+      "value_display": "Angular Leafspot",
+      "sort_order": 44,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "cercospora_leaf_spot",
+      "value_code": "cercospora_leaf_spot",
+      "value_display": "Cercospora Leaf Spot",
+      "sort_order": 45,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "halo_blight",
+      "value_code": "halo_blight",
+      "value_display": "Halo Blight",
+      "sort_order": 46,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "leaf_blotch",
+      "value_code": "leaf_blotch",
+      "value_display": "Leaf Blotch",
+      "sort_order": 47,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "bacterial_blight",
+      "value_code": "bacterial_blight",
+      "value_display": "Bacterial Blight",
+      "sort_order": 48,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "frog_eye_leaf_spot",
+      "value_code": "frog_eye_leaf_spot",
+      "value_display": "Frog Eye Leaf Spot",
+      "sort_order": 49,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "fusarium_wilt",
+      "value_code": "fusarium_wilt",
+      "value_display": "Fusarium Wilt",
+      "sort_order": 50,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "root_rot",
+      "value_code": "root_rot",
+      "value_display": "Root Rot",
+      "sort_order": 51,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "wilt",
+      "value_code": "wilt",
+      "value_display": "Wilt",
+      "sort_order": 52,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "sesame_bacterial_blight",
+      "value_code": "sesame_bacterial_blight",
+      "value_display": "Sesame Bacterial Blight",
+      "sort_order": 53,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "head_and_stalk_rot",
+      "value_code": "head_and_stalk_rot",
+      "value_display": "Head and Stalk Rot",
+      "sort_order": 54,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "leaf_drop",
+      "value_code": "leaf_drop",
+      "value_display": "Leaf Drop",
+      "sort_order": 55,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "dieback",
+      "value_code": "dieback",
+      "value_display": "Dieback",
+      "sort_order": 56,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "sigatoka",
+      "value_code": "sigatoka",
+      "value_display": "Sigatoka",
+      "sort_order": 57,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "bacterial_wilt",
+      "value_code": "bacterial_wilt",
+      "value_display": "Bacterial Wilt",
+      "sort_order": 58,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "black_rot",
+      "value_code": "black_rot",
+      "value_display": "Black Rot",
+      "sort_order": 59,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "damping_off",
+      "value_code": "damping_off",
+      "value_display": "Damping Off",
+      "sort_order": 60,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "late_blight",
+      "value_code": "late_blight",
+      "value_display": "Late Blight",
+      "sort_order": 61,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "bacterial_canker",
+      "value_code": "bacterial_canker",
+      "value_display": "Bacterial Canker",
+      "sort_order": 62,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "early_blight",
+      "value_code": "early_blight",
+      "value_display": "Early Blight",
+      "sort_order": 63,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "botrytis_leaf_blight",
+      "value_code": "botrytis_leaf_blight",
+      "value_display": "Botrytis Leaf Blight",
+      "sort_order": 64,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "fusarium_basal_rot",
+      "value_code": "fusarium_basal_rot",
+      "value_display": "Fusarium Basal Rot",
+      "sort_order": 65,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "alternaria_leaf_spot",
+      "value_code": "alternaria_leaf_spot",
+      "value_display": "Alternaria Leaf Spot",
+      "sort_order": 66,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "black_leg",
+      "value_code": "black_leg",
+      "value_display": "Black Leg",
+      "sort_order": 67,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "alternaria_leaf_blight",
+      "value_code": "alternaria_leaf_blight",
+      "value_display": "Alternaria Leaf Blight",
+      "sort_order": 68,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "root_knot_nematode",
+      "value_code": "root_knot_nematode",
+      "value_display": "Root Knot Nematode",
+      "sort_order": 69,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "white_rot",
+      "value_code": "white_rot",
+      "value_display": "White Rot",
+      "sort_order": 70,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "garlic_rust",
+      "value_code": "garlic_rust",
+      "value_display": "Garlic Rust",
+      "sort_order": 71,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "downy_mildew",
+      "value_code": "downy_mildew",
+      "value_display": "Downy Mildew",
+      "sort_order": 72,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "purple_blotch",
+      "value_code": "purple_blotch",
+      "value_display": "Purple Blotch",
+      "sort_order": 73,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "coffee_berry_disease",
+      "value_code": "coffee_berry_disease",
+      "value_display": "Coffee Berry Disease",
+      "sort_order": 74,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "coffee_wilt_disease",
+      "value_code": "coffee_wilt_disease",
+      "value_display": "Coffee Wilt Disease",
+      "sort_order": 75,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "birds_eye_spot",
+      "value_code": "birds_eye_spot",
+      "value_display": "Birds Eye Spot",
+      "sort_order": 76,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "mlnd",
+      "value_code": "mlnd",
+      "value_display": "MLND",
+      "sort_order": 77
+    }
+  ]
+}

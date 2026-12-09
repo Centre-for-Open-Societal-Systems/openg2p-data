@@ -4,6 +4,34 @@
   "attribute_display": "Livestock production type",
   "description": "OpenAgriNet farmer registry list, carried over from the previous farmer registry release.",
   "is_hierarchical": false,
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "description": {
+        "type": "string",
+        "title": "Description"
+      },
+      "standard_purpose": {
+        "type": "string",
+        "title": "Standard Purpose"
+      },
+      "applicable_species": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Applicable Species"
+      },
+      "in_etlits_registry": {
+        "type": "boolean",
+        "title": "In ET-LITS Registry"
+      },
+      "in_national_standard": {
+        "type": "boolean",
+        "title": "In National Standard"
+      }
+    }
+  },
   "values": [
     {
       "value_id": "LPTYPE_BREEDING",

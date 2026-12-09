@@ -1,0 +1,993 @@
+{
+  "attribute_id": "COOPERATIVE_UNION",
+  "attribute_code": "COOPERATIVE_UNION",
+  "attribute_display": "Cooperative union",
+  "description": "Cooperative unions from Gen1 (code = Gen1 code, which is the union name).",
+  "is_hierarchical": false,
+  "values": [
+    {
+      "value_id": "Hadnet raya",
+      "value_code": "Hadnet raya",
+      "value_display": "Hadnet raya",
+      "sort_order": 1
+    },
+    {
+      "value_id": "Tinkish raya azebo",
+      "value_code": "Tinkish raya azebo",
+      "value_display": "Tinkish raya azebo",
+      "sort_order": 2
+    },
+    {
+      "value_id": "Firyat ofla",
+      "value_code": "Firyat ofla",
+      "value_display": "Firyat ofla",
+      "sort_order": 3
+    },
+    {
+      "value_id": "Tilahun ygzaw",
+      "value_code": "Tilahun ygzaw",
+      "value_display": "Tilahun ygzaw",
+      "sort_order": 4
+    },
+    {
+      "value_id": "Firyat alaje",
+      "value_code": "Firyat alaje",
+      "value_display": "Firyat alaje",
+      "sort_order": 5
+    },
+    {
+      "value_id": "Simret",
+      "value_code": "Simret",
+      "value_display": "Simret",
+      "sort_order": 6
+    },
+    {
+      "value_id": "Tsilal",
+      "value_code": "Tsilal",
+      "value_display": "Tsilal",
+      "sort_order": 7
+    },
+    {
+      "value_id": "Meles",
+      "value_code": "Meles",
+      "value_display": "Meles",
+      "sort_order": 8
+    },
+    {
+      "value_id": "Enderta",
+      "value_code": "Enderta",
+      "value_display": "Enderta",
+      "sort_order": 9
+    },
+    {
+      "value_id": "Kilte awlailo",
+      "value_code": "Kilte awlailo",
+      "value_display": "Kilte awlailo",
+      "sort_order": 10
+    },
+    {
+      "value_id": "Firyat meles",
+      "value_code": "Firyat meles",
+      "value_display": "Firyat meles",
+      "sort_order": 11
+    },
+    {
+      "value_id": "Agazi",
+      "value_code": "Agazi",
+      "value_display": "Agazi",
+      "sort_order": 12
+    },
+    {
+      "value_id": "Hadinet",
+      "value_code": "Hadinet",
+      "value_display": "Hadinet",
+      "sort_order": 13
+    },
+    {
+      "value_id": "Agame",
+      "value_code": "Agame",
+      "value_display": "Agame",
+      "sort_order": 14
+    },
+    {
+      "value_id": "Nigsti mekeda",
+      "value_code": "Nigsti mekeda",
+      "value_display": "Nigsti mekeda",
+      "sort_order": 15
+    },
+    {
+      "value_id": "Wihdet",
+      "value_code": "Wihdet",
+      "value_display": "Wihdet",
+      "sort_order": 16
+    },
+    {
+      "value_id": "Mibale",
+      "value_code": "Mibale",
+      "value_display": "Mibale",
+      "sort_order": 17
+    },
+    {
+      "value_id": "Soloda",
+      "value_code": "Soloda",
+      "value_display": "Soloda",
+      "sort_order": 18
+    },
+    {
+      "value_id": "Raei yohannes",
+      "value_code": "Raei yohannes",
+      "value_display": "Raei yohannes",
+      "sort_order": 19
+    },
+    {
+      "value_id": "Suhul michael",
+      "value_code": "Suhul michael",
+      "value_display": "Suhul michael",
+      "sort_order": 20
+    },
+    {
+      "value_id": "Temben",
+      "value_code": "Temben",
+      "value_display": "Temben",
+      "sort_order": 21
+    },
+    {
+      "value_id": "Tahtay maichew",
+      "value_code": "Tahtay maichew",
+      "value_display": "Tahtay maichew",
+      "sort_order": 22
+    },
+    {
+      "value_id": "Birshiwa",
+      "value_code": "Birshiwa",
+      "value_display": "Birshiwa",
+      "sort_order": 23
+    },
+    {
+      "value_id": "Niway",
+      "value_code": "Niway",
+      "value_display": "Niway",
+      "sort_order": 24
+    },
+    {
+      "value_id": "Fire semaitat",
+      "value_code": "Fire semaitat",
+      "value_display": "Fire semaitat",
+      "sort_order": 25
+    },
+    {
+      "value_id": "Fire kalsi",
+      "value_code": "Fire kalsi",
+      "value_display": "Fire kalsi",
+      "sort_order": 26
+    },
+    {
+      "value_id": "Yekatit",
+      "value_code": "Yekatit",
+      "value_display": "Yekatit",
+      "sort_order": 27
+    },
+    {
+      "value_id": "Fire kalsi demna",
+      "value_code": "Fire kalsi demna",
+      "value_display": "Fire kalsi demna",
+      "sort_order": 28
+    },
+    {
+      "value_id": "Lemlem sereneta",
+      "value_code": "Lemlem sereneta",
+      "value_display": "Lemlem sereneta",
+      "sort_order": 29
+    },
+    {
+      "value_id": "Sur",
+      "value_code": "Sur",
+      "value_display": "Sur",
+      "sort_order": 30
+    },
+    {
+      "value_id": "Eyasu kaza",
+      "value_code": "Eyasu kaza",
+      "value_display": "Eyasu kaza",
+      "sort_order": 31
+    },
+    {
+      "value_id": "Mulu tegegn",
+      "value_code": "Mulu tegegn",
+      "value_display": "Mulu tegegn",
+      "sort_order": 32
+    },
+    {
+      "value_id": "Chomia",
+      "value_code": "Chomia",
+      "value_display": "Chomia",
+      "sort_order": 33
+    },
+    {
+      "value_id": "Rase gainy",
+      "value_code": "Rase gainy",
+      "value_display": "Rase gainy",
+      "sort_order": 34
+    },
+    {
+      "value_id": "Megenaga",
+      "value_code": "Megenaga",
+      "value_display": "Megenaga",
+      "sort_order": 35
+    },
+    {
+      "value_id": "Guna",
+      "value_code": "Guna",
+      "value_display": "Guna",
+      "sort_order": 36
+    },
+    {
+      "value_id": "Motta",
+      "value_code": "Motta",
+      "value_display": "Motta",
+      "sort_order": 37
+    },
+    {
+      "value_id": "Gion",
+      "value_code": "Gion",
+      "value_display": "Gion",
+      "sort_order": 38
+    },
+    {
+      "value_id": "Gozamin",
+      "value_code": "Gozamin",
+      "value_display": "Gozamin",
+      "sort_order": 39
+    },
+    {
+      "value_id": "Damot",
+      "value_code": "Damot",
+      "value_display": "Damot",
+      "sort_order": 40
+    },
+    {
+      "value_id": "Ademas",
+      "value_code": "Ademas",
+      "value_display": "Ademas",
+      "sort_order": 41
+    },
+    {
+      "value_id": "Merkeb",
+      "value_code": "Merkeb",
+      "value_display": "Merkeb",
+      "sort_order": 42
+    },
+    {
+      "value_id": "Tsehay",
+      "value_code": "Tsehay",
+      "value_display": "Tsehay",
+      "sort_order": 43
+    },
+    {
+      "value_id": "Debark union",
+      "value_code": "Debark union",
+      "value_display": "Debark union",
+      "sort_order": 44
+    },
+    {
+      "value_id": "Jenber hulegeb yegenezeb hiberet sera union",
+      "value_code": "Jenber hulegeb yegenezeb hiberet sera union",
+      "value_display": "Jenber hulegeb yegenezeb hiberet sera union",
+      "sort_order": 45
+    },
+    {
+      "value_id": "Fana hulegeb yegenezeb hiberet sera union",
+      "value_code": "Fana hulegeb yegenezeb hiberet sera union",
+      "value_display": "Fana hulegeb yegenezeb hiberet sera union",
+      "sort_order": 46
+    },
+    {
+      "value_id": "Erikum",
+      "value_code": "Erikum",
+      "value_display": "Erikum",
+      "sort_order": 47
+    },
+    {
+      "value_id": "Yewol",
+      "value_code": "Yewol",
+      "value_display": "Yewol",
+      "sort_order": 48
+    },
+    {
+      "value_id": "Tabor",
+      "value_code": "Tabor",
+      "value_display": "Tabor",
+      "sort_order": 49
+    },
+    {
+      "value_id": "Borekena",
+      "value_code": "Borekena",
+      "value_display": "Borekena",
+      "sort_order": 50
+    },
+    {
+      "value_id": "Wabi",
+      "value_code": "Wabi",
+      "value_display": "Wabi",
+      "sort_order": 51
+    },
+    {
+      "value_id": "Woyera",
+      "value_code": "Woyera",
+      "value_display": "Woyera",
+      "sort_order": 52
+    },
+    {
+      "value_id": "Kesem",
+      "value_code": "Kesem",
+      "value_display": "Kesem",
+      "sort_order": 53
+    },
+    {
+      "value_id": "Yefate",
+      "value_code": "Yefate",
+      "value_display": "Yefate",
+      "sort_order": 54
+    },
+    {
+      "value_id": "Menz",
+      "value_code": "Menz",
+      "value_display": "Menz",
+      "sort_order": 55
+    },
+    {
+      "value_id": "Metema hulegeb yegenezeb hibret sera mahiber",
+      "value_code": "Metema hulegeb yegenezeb hibret sera mahiber",
+      "value_display": "Metema hulegeb yegenezeb hibret sera mahiber",
+      "sort_order": 56
+    },
+    {
+      "value_id": "Selam",
+      "value_code": "Selam",
+      "value_display": "Selam",
+      "sort_order": 57
+    },
+    {
+      "value_id": "Kola",
+      "value_code": "Kola",
+      "value_display": "Kola",
+      "sort_order": 58
+    },
+    {
+      "value_id": "Zengena",
+      "value_code": "Zengena",
+      "value_display": "Zengena",
+      "sort_order": 59
+    },
+    {
+      "value_id": "Zenbaba",
+      "value_code": "Zenbaba",
+      "value_display": "Zenbaba",
+      "sort_order": 60
+    },
+    {
+      "value_id": "Semen wegagen atikiltina firafre gibyit sira union",
+      "value_code": "Semen wegagen atikiltina firafre gibyit sira union",
+      "value_display": "Semen wegagen atikiltina firafre gibyit sira union",
+      "sort_order": 61
+    },
+    {
+      "value_id": "Wello",
+      "value_code": "Wello",
+      "value_display": "Wello",
+      "sort_order": 62
+    },
+    {
+      "value_id": "Gojam wetet",
+      "value_code": "Gojam wetet",
+      "value_display": "Gojam wetet",
+      "sort_order": 63
+    },
+    {
+      "value_id": "Jantekel",
+      "value_code": "Jantekel",
+      "value_display": "Jantekel",
+      "sort_order": 64
+    },
+    {
+      "value_id": "Hiwot",
+      "value_code": "Hiwot",
+      "value_display": "Hiwot",
+      "sort_order": 65
+    },
+    {
+      "value_id": "Amhara amrachochi buna hibret sira mahiber union",
+      "value_code": "Amhara amrachochi buna hibret sira mahiber union",
+      "value_display": "Amhara amrachochi buna hibret sira mahiber union",
+      "sort_order": 66
+    },
+    {
+      "value_id": "Ediget beandinte",
+      "value_code": "Ediget beandinte",
+      "value_display": "Ediget beandinte",
+      "sort_order": 67
+    },
+    {
+      "value_id": "Tegulet",
+      "value_code": "Tegulet",
+      "value_display": "Tegulet",
+      "sort_order": 68
+    },
+    {
+      "value_id": "Tiwodros",
+      "value_code": "Tiwodros",
+      "value_display": "Tiwodros",
+      "sort_order": 69
+    },
+    {
+      "value_id": "Damota wolita farmers cooperative union",
+      "value_code": "Damota wolita farmers cooperative union",
+      "value_display": "Damota wolita farmers cooperative union",
+      "sort_order": 70
+    },
+    {
+      "value_id": "Yirgachefa coffee farmers with limited responsibility cooperative union",
+      "value_code": "Yirgachefa coffee farmers with limited responsibility cooperative union",
+      "value_display": "Yirgachefa coffee farmers with limited responsibility cooperative union",
+      "sort_order": 71
+    },
+    {
+      "value_id": "Bench maji united farmers all-round with limited responsibility cooperative union",
+      "value_code": "Bench maji united farmers all-round with limited responsibility cooperative union",
+      "value_display": "Bench maji united farmers all-round with limited responsibility cooperative union",
+      "sort_order": 72
+    },
+    {
+      "value_id": "Bench maji coffee producer farmers with limited responsibility cooperative union",
+      "value_code": "Bench maji coffee producer farmers with limited responsibility cooperative union",
+      "value_display": "Bench maji coffee producer farmers with limited responsibility cooperative union",
+      "sort_order": 73
+    },
+    {
+      "value_id": "Woisa dawro all-round",
+      "value_code": "Woisa dawro all-round",
+      "value_display": "Woisa dawro all-round",
+      "sort_order": 74
+    },
+    {
+      "value_id": "Omo bee products",
+      "value_code": "Omo bee products",
+      "value_display": "Omo bee products",
+      "sort_order": 75
+    },
+    {
+      "value_id": "Hedota",
+      "value_code": "Hedota",
+      "value_display": "Hedota",
+      "sort_order": 76
+    },
+    {
+      "value_id": "Yehbret fira best seed production and marketing",
+      "value_code": "Yehbret fira best seed production and marketing",
+      "value_display": "Yehbret fira best seed production and marketing",
+      "sort_order": 77
+    },
+    {
+      "value_id": "Gamo zone vegetable and fruits marketing all-round",
+      "value_code": "Gamo zone vegetable and fruits marketing all-round",
+      "value_display": "Gamo zone vegetable and fruits marketing all-round",
+      "sort_order": 78
+    },
+    {
+      "value_id": "Esfe dicha farmers cooperative union",
+      "value_code": "Esfe dicha farmers cooperative union",
+      "value_display": "Esfe dicha farmers cooperative union",
+      "sort_order": 79
+    },
+    {
+      "value_id": "Licha hadiya farmers cooperative union",
+      "value_code": "Licha hadiya farmers cooperative union",
+      "value_display": "Licha hadiya farmers cooperative union",
+      "sort_order": 80
+    },
+    {
+      "value_id": "Metayoma badewacho farmers cooperative union",
+      "value_code": "Metayoma badewacho farmers cooperative union",
+      "value_display": "Metayoma badewacho farmers cooperative union",
+      "sort_order": 81
+    },
+    {
+      "value_id": "Boyo dembla cooperative union",
+      "value_code": "Boyo dembla cooperative union",
+      "value_display": "Boyo dembla cooperative union",
+      "sort_order": 82
+    },
+    {
+      "value_id": "Halabi horisenka",
+      "value_code": "Halabi horisenka",
+      "value_display": "Halabi horisenka",
+      "sort_order": 83
+    },
+    {
+      "value_id": "Mencheno halaba farmers",
+      "value_code": "Mencheno halaba farmers",
+      "value_display": "Mencheno halaba farmers",
+      "sort_order": 84
+    },
+    {
+      "value_id": "Kaffa all-round cooperative union",
+      "value_code": "Kaffa all-round cooperative union",
+      "value_display": "Kaffa all-round cooperative union",
+      "sort_order": 85
+    },
+    {
+      "value_id": "Kaffa forest honey/chaka mar union",
+      "value_code": "Kaffa forest honey/chaka mar union",
+      "value_display": "Kaffa forest honey/chaka mar union",
+      "sort_order": 86
+    },
+    {
+      "value_id": "Kaffa chaka buna/forest coffee farmers cooperative union",
+      "value_code": "Kaffa chaka buna/forest coffee farmers cooperative union",
+      "value_display": "Kaffa chaka buna/forest coffee farmers cooperative union",
+      "sort_order": 87
+    },
+    {
+      "value_id": "Zerita kembata seed production and marketing",
+      "value_code": "Zerita kembata seed production and marketing",
+      "value_display": "Zerita kembata seed production and marketing",
+      "sort_order": 88
+    },
+    {
+      "value_id": "Angacha",
+      "value_code": "Angacha",
+      "value_display": "Angacha",
+      "sort_order": 89
+    },
+    {
+      "value_id": "Ambericho",
+      "value_code": "Ambericho",
+      "value_display": "Ambericho",
+      "sort_order": 90
+    },
+    {
+      "value_id": "Milatan kutisana irregation water",
+      "value_code": "Milatan kutisana irregation water",
+      "value_display": "Milatan kutisana irregation water",
+      "sort_order": 91
+    },
+    {
+      "value_id": "Tetekamiwoch/users all-round cooperative union",
+      "value_code": "Tetekamiwoch/users all-round cooperative union",
+      "value_display": "Tetekamiwoch/users all-round cooperative union",
+      "sort_order": 92
+    },
+    {
+      "value_id": "Grain grower union",
+      "value_code": "Grain grower union",
+      "value_display": "Grain grower union",
+      "sort_order": 93
+    },
+    {
+      "value_id": "Pastoralist union",
+      "value_code": "Pastoralist union",
+      "value_display": "Pastoralist union",
+      "sort_order": 94
+    },
+    {
+      "value_id": "Tapi coffee farmers cooperative union",
+      "value_code": "Tapi coffee farmers cooperative union",
+      "value_display": "Tapi coffee farmers cooperative union",
+      "sort_order": 95
+    },
+    {
+      "value_id": "Sheka bee producta and forestry marketing",
+      "value_code": "Sheka bee producta and forestry marketing",
+      "value_display": "Sheka bee producta and forestry marketing",
+      "sort_order": 96
+    },
+    {
+      "value_id": "Sidama coffee producing farmers cooperative",
+      "value_code": "Sidama coffee producing farmers cooperative",
+      "value_display": "Sidama coffee producing farmers cooperative",
+      "sort_order": 97
+    },
+    {
+      "value_id": "Sidama elto",
+      "value_code": "Sidama elto",
+      "value_display": "Sidama elto",
+      "sort_order": 98
+    },
+    {
+      "value_id": "Dona vegetable and fruit cooperative union",
+      "value_code": "Dona vegetable and fruit cooperative union",
+      "value_display": "Dona vegetable and fruit cooperative union",
+      "sort_order": 99
+    },
+    {
+      "value_id": "Melik silte farmers",
+      "value_code": "Melik silte farmers",
+      "value_display": "Melik silte farmers",
+      "sort_order": 100
+    },
+    {
+      "value_id": "Basketo dechesto farmers all-round cooperative union",
+      "value_code": "Basketo dechesto farmers all-round cooperative union",
+      "value_display": "Basketo dechesto farmers all-round cooperative union",
+      "sort_order": 101
+    },
+    {
+      "value_id": "Gardula all-round cooperative union",
+      "value_code": "Gardula all-round cooperative union",
+      "value_display": "Gardula all-round cooperative union",
+      "sort_order": 102
+    },
+    {
+      "value_id": "Konta farmers all-round  cooperative union",
+      "value_code": "Konta farmers all-round  cooperative union",
+      "value_display": "Konta farmers all-round  cooperative union",
+      "sort_order": 103
+    },
+    {
+      "value_id": "Yem tebaber farmers ciooperative with limited responsibility union",
+      "value_code": "Yem tebaber farmers ciooperative with limited responsibility union",
+      "value_display": "Yem tebaber farmers ciooperative with limited responsibility union",
+      "sort_order": 104
+    },
+    {
+      "value_id": "Admas farmers cooperatives association union",
+      "value_code": "Admas farmers cooperatives association union",
+      "value_display": "Admas farmers cooperatives association union",
+      "sort_order": 105
+    },
+    {
+      "value_id": "Walta farmers cooperatives association union",
+      "value_code": "Walta farmers cooperatives association union",
+      "value_display": "Walta farmers cooperatives association union",
+      "sort_order": 106
+    },
+    {
+      "value_id": "Timret irregation development agriculture cooperatives association union",
+      "value_code": "Timret irregation development agriculture cooperatives association union",
+      "value_display": "Timret irregation development agriculture cooperatives association union",
+      "sort_order": 107
+    },
+    {
+      "value_id": "Edget seed production cooperatives association union",
+      "value_code": "Edget seed production cooperatives association union",
+      "value_display": "Edget seed production cooperatives association union",
+      "sort_order": 108
+    },
+    {
+      "value_id": "Haragu",
+      "value_code": "Haragu",
+      "value_display": "Haragu",
+      "sort_order": 109
+    },
+    {
+      "value_id": "Arsi",
+      "value_code": "Arsi",
+      "value_display": "Arsi",
+      "sort_order": 110
+    },
+    {
+      "value_id": "Arba Gugu",
+      "value_code": "Arba Gugu",
+      "value_display": "Arba Gugu",
+      "sort_order": 111
+    },
+    {
+      "value_id": "Didea",
+      "value_code": "Didea",
+      "value_display": "Didea",
+      "sort_order": 112
+    },
+    {
+      "value_id": "Galama",
+      "value_code": "Galama",
+      "value_display": "Galama",
+      "sort_order": 113
+    },
+    {
+      "value_id": "Awash Alana",
+      "value_code": "Awash Alana",
+      "value_display": "Awash Alana",
+      "sort_order": 114
+    },
+    {
+      "value_id": "Miye Boku",
+      "value_code": "Miye Boku",
+      "value_display": "Miye Boku",
+      "sort_order": 115
+    },
+    {
+      "value_id": "Melka Gudina",
+      "value_code": "Melka Gudina",
+      "value_display": "Melka Gudina",
+      "sort_order": 116
+    },
+    {
+      "value_id": "Moti Tuta Kenesa",
+      "value_code": "Moti Tuta Kenesa",
+      "value_display": "Moti Tuta Kenesa",
+      "sort_order": 117
+    },
+    {
+      "value_id": "Seko Mendo",
+      "value_code": "Seko Mendo",
+      "value_display": "Seko Mendo",
+      "sort_order": 118
+    },
+    {
+      "value_id": "Bule Dire",
+      "value_code": "Bule Dire",
+      "value_display": "Bule Dire",
+      "sort_order": 119
+    },
+    {
+      "value_id": "Bureqa Yadote",
+      "value_code": "Bureqa Yadote",
+      "value_display": "Bureqa Yadote",
+      "sort_order": 120
+    },
+    {
+      "value_id": "Agerefa Kejawa",
+      "value_code": "Agerefa Kejawa",
+      "value_display": "Agerefa Kejawa",
+      "sort_order": 121
+    },
+    {
+      "value_id": "Oda Robe Union",
+      "value_code": "Oda Robe Union",
+      "value_display": "Oda Robe Union",
+      "sort_order": 122
+    },
+    {
+      "value_id": "Becho Woliso",
+      "value_code": "Becho Woliso",
+      "value_display": "Becho Woliso",
+      "sort_order": 123
+    },
+    {
+      "value_id": "Bureqa Haro",
+      "value_code": "Bureqa Haro",
+      "value_display": "Bureqa Haro",
+      "sort_order": 124
+    },
+    {
+      "value_id": "Bureqa Gleta",
+      "value_code": "Bureqa Gleta",
+      "value_display": "Bureqa Gleta",
+      "sort_order": 125
+    },
+    {
+      "value_id": "Bifetu Selale",
+      "value_code": "Bifetu Selale",
+      "value_display": "Bifetu Selale",
+      "sort_order": 126
+    },
+    {
+      "value_id": "Bifitu Ganji",
+      "value_code": "Bifitu Ganji",
+      "value_display": "Bifitu Ganji",
+      "sort_order": 127
+    },
+    {
+      "value_id": "Bareka Aleletu",
+      "value_code": "Bareka Aleletu",
+      "value_display": "Bareka Aleletu",
+      "sort_order": 128
+    },
+    {
+      "value_id": "Bora Dembel",
+      "value_code": "Bora Dembel",
+      "value_display": "Bora Dembel",
+      "sort_order": 129
+    },
+    {
+      "value_id": "Bore Bako",
+      "value_code": "Bore Bako",
+      "value_display": "Bore Bako",
+      "sort_order": 130
+    },
+    {
+      "value_id": "Tulu Lafeto",
+      "value_code": "Tulu Lafeto",
+      "value_display": "Tulu Lafeto",
+      "sort_order": 131
+    },
+    {
+      "value_id": "Torebane Anfilo",
+      "value_code": "Torebane Anfilo",
+      "value_display": "Torebane Anfilo",
+      "sort_order": 132
+    },
+    {
+      "value_id": "Ambo",
+      "value_code": "Ambo",
+      "value_display": "Ambo",
+      "sort_order": 133
+    },
+    {
+      "value_id": "Arefan Jimma",
+      "value_code": "Arefan Jimma",
+      "value_display": "Arefan Jimma",
+      "sort_order": 134
+    },
+    {
+      "value_id": "Abedi Boru Alage",
+      "value_code": "Abedi Boru Alage",
+      "value_display": "Abedi Boru Alage",
+      "sort_order": 135
+    },
+    {
+      "value_id": "Anger Abaya",
+      "value_code": "Anger Abaya",
+      "value_display": "Anger Abaya",
+      "sort_order": 136
+    },
+    {
+      "value_id": "Awash Meleka",
+      "value_code": "Awash Meleka",
+      "value_display": "Awash Meleka",
+      "sort_order": 137
+    },
+    {
+      "value_id": "Erorer",
+      "value_code": "Erorer",
+      "value_display": "Erorer",
+      "sort_order": 138
+    },
+    {
+      "value_id": "Shuger Cane Producers",
+      "value_code": "Shuger Cane Producers",
+      "value_display": "Shuger Cane Producers",
+      "sort_order": 139
+    },
+    {
+      "value_id": "Obora",
+      "value_code": "Obora",
+      "value_display": "Obora",
+      "sort_order": 140
+    },
+    {
+      "value_id": "Oda Roba",
+      "value_code": "Oda Roba",
+      "value_display": "Oda Roba",
+      "sort_order": 141
+    },
+    {
+      "value_id": "Keta Muduga",
+      "value_code": "Keta Muduga",
+      "value_display": "Keta Muduga",
+      "sort_order": 142
+    },
+    {
+      "value_id": "Kobara Berber Dila",
+      "value_code": "Kobara Berber Dila",
+      "value_display": "Kobara Berber Dila",
+      "sort_order": 143
+    },
+    {
+      "value_id": "Haramaya",
+      "value_code": "Haramaya",
+      "value_display": "Haramaya",
+      "sort_order": 144
+    },
+    {
+      "value_id": "Garamuleta",
+      "value_code": "Garamuleta",
+      "value_display": "Garamuleta",
+      "sort_order": 145
+    },
+    {
+      "value_id": "Aferen Qelo",
+      "value_code": "Aferen Qelo",
+      "value_display": "Aferen Qelo",
+      "sort_order": 146
+    },
+    {
+      "value_id": "Coffee Producers",
+      "value_code": "Coffee Producers",
+      "value_display": "Coffee Producers",
+      "sort_order": 147
+    },
+    {
+      "value_id": "Hude Chewaqa",
+      "value_code": "Hude Chewaqa",
+      "value_display": "Hude Chewaqa",
+      "sort_order": 148
+    },
+    {
+      "value_id": "Chora",
+      "value_code": "Chora",
+      "value_display": "Chora",
+      "sort_order": 149
+    },
+    {
+      "value_id": "Bedele",
+      "value_code": "Bedele",
+      "value_display": "Bedele",
+      "sort_order": 150
+    },
+    {
+      "value_id": "Dila Aleletu",
+      "value_code": "Dila Aleletu",
+      "value_display": "Dila Aleletu",
+      "sort_order": 151
+    },
+    {
+      "value_id": "Jimma",
+      "value_code": "Jimma",
+      "value_display": "Jimma",
+      "sort_order": 152
+    },
+    {
+      "value_id": "Juorega Berber",
+      "value_code": "Juorega Berber",
+      "value_display": "Juorega Berber",
+      "sort_order": 153
+    },
+    {
+      "value_id": "Geda",
+      "value_code": "Geda",
+      "value_display": "Geda",
+      "sort_order": 154
+    },
+    {
+      "value_id": "Gudina Uraga",
+      "value_code": "Gudina Uraga",
+      "value_display": "Gudina Uraga",
+      "sort_order": 155
+    },
+    {
+      "value_id": "Gudetu Gidame",
+      "value_code": "Gudetu Gidame",
+      "value_display": "Gudetu Gidame",
+      "sort_order": 156
+    },
+    {
+      "value_id": "Gudina Walala",
+      "value_code": "Gudina Walala",
+      "value_display": "Gudina Walala",
+      "sort_order": 157
+    },
+    {
+      "value_id": "Gawe Dale",
+      "value_code": "Gawe Dale",
+      "value_display": "Gawe Dale",
+      "sort_order": 158
+    },
+    {
+      "value_id": "Gibe Dedessa",
+      "value_code": "Gibe Dedessa",
+      "value_display": "Gibe Dedessa",
+      "sort_order": 159
+    },
+    {
+      "value_id": "Chirchar Oda Bultume",
+      "value_code": "Chirchar Oda Bultume",
+      "value_display": "Chirchar Oda Bultume",
+      "sort_order": 160
+    },
+    {
+      "value_id": "Chafi Buluqe",
+      "value_code": "Chafi Buluqe",
+      "value_display": "Chafi Buluqe",
+      "sort_order": 161
+    },
+    {
+      "value_id": "Deru Langano",
+      "value_code": "Deru Langano",
+      "value_display": "Deru Langano",
+      "sort_order": 162
+    },
+    {
+      "value_id": "Cheqorsa Liban",
+      "value_code": "Cheqorsa Liban",
+      "value_display": "Cheqorsa Liban",
+      "sort_order": 163
+    },
+    {
+      "value_id": "Other CU",
+      "value_code": "Other CU",
+      "value_display": "Other CU",
+      "sort_order": 164
+    }
+  ]
+}

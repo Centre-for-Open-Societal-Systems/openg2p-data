@@ -1,0 +1,40 @@
+{
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "species": {
+        "type": "string",
+        "title": "Species",
+        "x-list-ref": "LIVESTOCK_SPECIES",
+        "description": "The LIVESTOCK_SPECIES of animals of this type, as the Livestock registry records them"
+      }
+    },
+    "additionalProperties": false
+  },
+  "values": {
+    "cattle": {
+      "species": "CATTLE"
+    },
+    "camel": {
+      "species": "CAMELS"
+    },
+    "sheep": {
+      "species": "SHEEP"
+    },
+    "goat": {
+      "species": "GOATS"
+    },
+    "chicken": {
+      "species": "POULTRY"
+    },
+    "donkey": {
+      "species": "EQUINES"
+    },
+    "horse": {
+      "species": "EQUINES"
+    },
+    "mule": {
+      "species": "EQUINES"
+    }
+  }
+}

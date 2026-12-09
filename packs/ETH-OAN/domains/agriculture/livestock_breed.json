@@ -10,7 +10,9 @@
       "value_display": "Improved",
       "sort_order": 1,
       "display_i18n": {},
-      "attributes": {}
+      "attributes": {
+        "certification_status": "CERTIFIED"
+      }
     },
     {
       "value_id": "BREED_LOCAL",
@@ -18,7 +20,9 @@
       "value_display": "Local",
       "sort_order": 2,
       "display_i18n": {},
-      "attributes": {}
+      "attributes": {
+        "certification_status": "CERTIFIED"
+      }
     },
     {
       "value_id": "BREED_HYBRID",
@@ -26,7 +30,9 @@
       "value_display": "Hybrid",
       "sort_order": 3,
       "display_i18n": {},
-      "attributes": {}
+      "attributes": {
+        "certification_status": "CERTIFIED"
+      }
     },
     {
       "value_id": "BREED_CATTLE_BORAN",
@@ -35,7 +41,14 @@
       "sort_order": 4,
       "display_i18n": {},
       "attributes": {
-        "species": "CATTLE"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "CATTLE",
+        "breed_code": "1.01.10",
+        "breed_type": "Indigenous",
+        "abbreviation": "BOR",
+        "in_etlits_registry": true,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -45,7 +58,14 @@
       "sort_order": 5,
       "display_i18n": {},
       "attributes": {
-        "species": "CATTLE"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "CATTLE",
+        "breed_code": "1.01.11",
+        "breed_type": "Indigenous",
+        "abbreviation": "FOG",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -55,7 +75,14 @@
       "sort_order": 6,
       "display_i18n": {},
       "attributes": {
-        "species": "CATTLE"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "CATTLE",
+        "breed_code": "1.01.16",
+        "breed_type": "Indigenous",
+        "abbreviation": "HORc",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -65,7 +92,14 @@
       "sort_order": 7,
       "display_i18n": {},
       "attributes": {
-        "species": "CATTLE"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "CATTLE",
+        "breed_code": "1.01.24",
+        "breed_type": "Indigenous",
+        "abbreviation": "SHE",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -75,7 +109,14 @@
       "sort_order": 8,
       "display_i18n": {},
       "attributes": {
-        "species": "CATTLE"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "CATTLE",
+        "breed_code": "1.01.09",
+        "breed_type": "Indigenous",
+        "abbreviation": "BEGc",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -85,7 +126,14 @@
       "sort_order": 9,
       "display_i18n": {},
       "attributes": {
-        "species": "CATTLE"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "CATTLE",
+        "breed_code": "1.01.07",
+        "breed_type": "Indigenous",
+        "abbreviation": "ARS",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -95,7 +143,8 @@
       "sort_order": 10,
       "display_i18n": {},
       "attributes": {
-        "species": "CATTLE"
+        "species": "CATTLE",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -105,7 +154,8 @@
       "sort_order": 11,
       "display_i18n": {},
       "attributes": {
-        "species": "CATTLE"
+        "species": "CATTLE",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -115,7 +165,8 @@
       "sort_order": 12,
       "display_i18n": {},
       "attributes": {
-        "species": "CATTLE"
+        "species": "CATTLE",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -125,7 +176,8 @@
       "sort_order": 13,
       "display_i18n": {},
       "attributes": {
-        "species": "CATTLE"
+        "species": "CATTLE",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -135,7 +187,14 @@
       "sort_order": 14,
       "display_i18n": {},
       "attributes": {
-        "species": "SHEEP"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "SHEEP",
+        "breed_code": "3.01.12",
+        "breed_type": "Indigenous",
+        "abbreviation": "MEN",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -145,7 +204,14 @@
       "sort_order": 15,
       "display_i18n": {},
       "attributes": {
-        "species": "SHEEP"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "SHEEP",
+        "breed_code": "3.01.02",
+        "breed_type": "Indigenous",
+        "abbreviation": "AFAs",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -155,7 +221,14 @@
       "sort_order": 16,
       "display_i18n": {},
       "attributes": {
-        "species": "SHEEP"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "SHEEP",
+        "breed_code": "3.01.06",
+        "breed_type": "Indigenous",
+        "abbreviation": "BLA-HEA-SOM",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -165,7 +238,14 @@
       "sort_order": 17,
       "display_i18n": {},
       "attributes": {
-        "species": "SHEEP"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "SHEEP",
+        "breed_code": "3.01.10",
+        "breed_type": "Indigenous",
+        "abbreviation": "HORs",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -175,7 +255,14 @@
       "sort_order": 18,
       "display_i18n": {},
       "attributes": {
-        "species": "SHEEP"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "SHEEP",
+        "breed_code": "3.01.07",
+        "breed_type": "Indigenous",
+        "abbreviation": "BON",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -185,7 +272,8 @@
       "sort_order": 19,
       "display_i18n": {},
       "attributes": {
-        "species": "SHEEP"
+        "species": "SHEEP",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -195,7 +283,8 @@
       "sort_order": 20,
       "display_i18n": {},
       "attributes": {
-        "species": "SHEEP"
+        "species": "SHEEP",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -205,7 +294,8 @@
       "sort_order": 21,
       "display_i18n": {},
       "attributes": {
-        "species": "SHEEP"
+        "species": "SHEEP",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -215,7 +305,14 @@
       "sort_order": 22,
       "display_i18n": {},
       "attributes": {
-        "species": "GOATS"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "GOATS",
+        "breed_code": "2.01.02",
+        "breed_type": "Indigenous",
+        "abbreviation": "AFAg",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -225,7 +322,14 @@
       "sort_order": 23,
       "display_i18n": {},
       "attributes": {
-        "species": "GOATS"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "GOATS",
+        "breed_code": "2.01.01",
+        "breed_type": "Indigenous",
+        "abbreviation": "ABEg",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -235,7 +339,14 @@
       "sort_order": 24,
       "display_i18n": {},
       "attributes": {
-        "species": "GOATS"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "GOATS",
+        "breed_code": "2.01.06",
+        "breed_type": "Indigenous",
+        "abbreviation": "BEGg",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -245,7 +356,14 @@
       "sort_order": 25,
       "display_i18n": {},
       "attributes": {
-        "species": "GOATS"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "GOATS",
+        "breed_code": "2.01.07",
+        "breed_type": "Indigenous",
+        "abbreviation": "CEN-HIG",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -255,7 +373,14 @@
       "sort_order": 26,
       "display_i18n": {},
       "attributes": {
-        "species": "GOATS"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "GOATS",
+        "breed_code": "2.01.13",
+        "breed_type": "Indigenous",
+        "abbreviation": "LON-EAR-SOM",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -265,7 +390,13 @@
       "sort_order": 27,
       "display_i18n": {},
       "attributes": {
-        "species": "GOATS"
+        "source": "National Livestock Data Standard (MOA, 2024)",
+        "species": "GOATS",
+        "breed_code": "2.01.19",
+        "breed_type": "Indigenous",
+        "in_etlits_registry": false,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": true
       }
     },
     {
@@ -275,7 +406,8 @@
       "sort_order": 28,
       "display_i18n": {},
       "attributes": {
-        "species": "GOATS"
+        "species": "GOATS",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -285,7 +417,8 @@
       "sort_order": 29,
       "display_i18n": {},
       "attributes": {
-        "species": "GOATS"
+        "species": "GOATS",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -295,7 +428,8 @@
       "sort_order": 30,
       "display_i18n": {},
       "attributes": {
-        "species": "CAMELS"
+        "species": "CAMELS",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -305,7 +439,8 @@
       "sort_order": 31,
       "display_i18n": {},
       "attributes": {
-        "species": "CAMELS"
+        "species": "CAMELS",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -315,7 +450,8 @@
       "sort_order": 32,
       "display_i18n": {},
       "attributes": {
-        "species": "CAMELS"
+        "species": "CAMELS",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -325,7 +461,8 @@
       "sort_order": 33,
       "display_i18n": {},
       "attributes": {
-        "species": "DONKEY"
+        "species": "DONKEY",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -335,7 +472,8 @@
       "sort_order": 34,
       "display_i18n": {},
       "attributes": {
-        "species": "DONKEY"
+        "species": "DONKEY",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -345,7 +483,8 @@
       "sort_order": 35,
       "display_i18n": {},
       "attributes": {
-        "species": "DONKEY"
+        "species": "DONKEY",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -355,7 +494,8 @@
       "sort_order": 36,
       "display_i18n": {},
       "attributes": {
-        "species": "HORSE"
+        "species": "HORSE",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -365,7 +505,8 @@
       "sort_order": 37,
       "display_i18n": {},
       "attributes": {
-        "species": "HORSE"
+        "species": "HORSE",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -375,7 +516,8 @@
       "sort_order": 38,
       "display_i18n": {},
       "attributes": {
-        "species": "HORSE"
+        "species": "HORSE",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -385,7 +527,8 @@
       "sort_order": 39,
       "display_i18n": {},
       "attributes": {
-        "species": "MULE"
+        "species": "MULE",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -395,7 +538,8 @@
       "sort_order": 40,
       "display_i18n": {},
       "attributes": {
-        "species": "POULTRY"
+        "species": "POULTRY",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -405,7 +549,8 @@
       "sort_order": 41,
       "display_i18n": {},
       "attributes": {
-        "species": "POULTRY"
+        "species": "POULTRY",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -415,7 +560,8 @@
       "sort_order": 42,
       "display_i18n": {},
       "attributes": {
-        "species": "POULTRY"
+        "species": "POULTRY",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -425,7 +571,8 @@
       "sort_order": 43,
       "display_i18n": {},
       "attributes": {
-        "species": "POULTRY"
+        "species": "POULTRY",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -435,7 +582,8 @@
       "sort_order": 44,
       "display_i18n": {},
       "attributes": {
-        "species": "POULTRY"
+        "species": "POULTRY",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -445,7 +593,8 @@
       "sort_order": 45,
       "display_i18n": {},
       "attributes": {
-        "species": "POULTRY"
+        "species": "POULTRY",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -455,7 +604,8 @@
       "sort_order": 46,
       "display_i18n": {},
       "attributes": {
-        "species": "PIG"
+        "species": "PIG",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -465,7 +615,8 @@
       "sort_order": 47,
       "display_i18n": {},
       "attributes": {
-        "species": "PIG"
+        "species": "PIG",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -475,7 +626,8 @@
       "sort_order": 48,
       "display_i18n": {},
       "attributes": {
-        "species": "PIG"
+        "species": "PIG",
+        "certification_status": "CERTIFIED"
       }
     },
     {
@@ -485,17 +637,56 @@
       "sort_order": 49,
       "display_i18n": {},
       "attributes": {
-        "species": "BEEHIVE"
+        "source": "ET-LITS registry",
+        "species": "BEEHIVE",
+        "breed_type": "Indigenous",
+        "in_etlits_registry": true,
+        "certification_status": "CERTIFIED",
+        "in_national_standard": false
       }
     }
   ],
   "attribute_schema": {
     "type": "object",
     "properties": {
+      "source": {
+        "type": "string",
+        "title": "Source"
+      },
       "species": {
         "type": "string",
-        "x-list-ref": "LIVESTOCK_SPECIES",
-        "title": "Species"
+        "title": "Species",
+        "x-list-ref": "LIVESTOCK_SPECIES"
+      },
+      "breed_code": {
+        "type": "string",
+        "title": "Breed Code"
+      },
+      "breed_type": {
+        "type": "string",
+        "title": "Breed Type"
+      },
+      "abbreviation": {
+        "type": "string",
+        "title": "Abbreviation"
+      },
+      "in_etlits_registry": {
+        "type": "boolean",
+        "title": "In ET-LITS Registry"
+      },
+      "certification_status": {
+        "enum": [
+          "CERTIFIED",
+          "UNCERTIFIED",
+          "PROVISIONAL"
+        ],
+        "type": "string",
+        "title": "Certification Status",
+        "default": "UNCERTIFIED"
+      },
+      "in_national_standard": {
+        "type": "boolean",
+        "title": "In National Standard"
       }
     },
     "additionalProperties": false

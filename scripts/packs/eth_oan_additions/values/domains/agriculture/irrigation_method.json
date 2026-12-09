@@ -1,0 +1,19 @@
+{
+  "description": "Gen1's irrigation types, so they have a value in the list the registry's irrigation field reads.",
+  "values": [
+    {
+      "value_id": "pump",
+      "value_code": "pump",
+      "value_display": "Pump",
+      "sort_order": 5,
+      "display_i18n": {}
+    },
+    {
+      "value_id": "canal",
+      "value_code": "canal",
+      "value_display": "canal",
+      "sort_order": 6,
+      "display_i18n": {}
+    }
+  ]
+}

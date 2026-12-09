@@ -6,6 +6,22 @@
 Exits non-zero on the first pack that fails, so this works as a CI gate and as a
 pre-commit check after regenerating a pack.
 
+Local changes to upstream rules
+-------------------------------
+This file began as OpenG2P/openg2p-data scripts/packs/validate_pack.py (upstream
+commit b67bdc8) and COSS has extended it since (samples, code lists, declared
+boundary coverage). Two upstream RULES are loosened here, each marked
+"COSS CHANGE" in the code so they are not mistaken for upstream behaviour or
+lost when upstream changes are merged in:
+
+  1. P-codes must nest ("a child's code extends its parent's"). Skipped for a
+     pack whose manifest sets "code_nesting": false (ETH-OAN, whose ids are Gen 1
+     codes and whose hierarchy is the parent link).
+  2. Children must tile their parent (area within AREA_TOLERANCE). For a pack
+     that declares "boundary_coverage", a parent with at least one undrawn child
+     is checked for overshoot only, because its drawn children cannot be
+     expected to cover it. Upstream flags undershoot too.
+
 Why this exists
 ---------------
 A pack is a contract between three things that never run together: a generator
@@ -398,12 +414,19 @@ def check_samples(pack_dir, r, geo_ids):
     if not os.path.isdir(d):
         return
     lists = {}
+    # The head's relationship is the value with the head_of_household role (ETH-OAN: Head);
+    # a pack whose list carries no role names the head SELF.
+    head_values = set()
     cl = os.path.join(pack_dir, "codelists")
     if os.path.isdir(cl):
         for fn in os.listdir(cl):
             if fn.endswith(".json"):
                 doc = read_json(os.path.join(cl, fn))
                 lists[doc.get("attribute_id")] = {v.get("value_id") for v in doc.get("values", [])}
+                if doc.get("attribute_id") == "RELATIONSHIP_TO_HEAD":
+                    head_values = {v.get("value_id") for v in doc.get("values", [])
+                                   if "head_of_household" in (v.get("roles") or [])}
+    head_values = head_values or {"SELF"}
 
     data = {}
     for kind in ("individuals", "households"):
@@ -496,12 +519,13 @@ def check_samples(pack_dir, r, geo_ids):
         if head.get("household_id") != h.get("household_id"):
             r.error(f"household {h.get('household_id')} is headed by someone in "
                     f"another household")
-        if head.get("relationship_to_head") != "SELF":
+        if head.get("relationship_to_head") not in head_values:
             r.error(f"the head of {h.get('household_id')} is recorded as "
-                    f"{head.get('relationship_to_head')}, not SELF")
+                    f"{head.get('relationship_to_head')}, not {' or '.join(sorted(head_values))}")
         # headship_type must agree with the head's gender, or every gender
         # breakdown of headship disagrees with the underlying people
-        want = {"MALE": "MALE_HEADED", "FEMALE": "FEMALE_HEADED"}.get(head.get("gender"))
+        # A pack's GENDER codes differ in letter case only (MALE, Male).
+        want = {"MALE": "MALE_HEADED", "FEMALE": "FEMALE_HEADED"}.get(str(head.get("gender") or "").upper())
         if want and h.get("headship_type") not in (want, "CHILD_HEADED",
                                                    "ELDERLY_HEADED", "DISABLED_HEADED"):
             r.error(f"household {h.get('household_id')} is {h.get('headship_type')} "
@@ -597,14 +621,15 @@ LAST_REGISTRATION = datetime.date(2026, 10, 1)
 # Ethiopia, with a margin: a point outside it is a swapped latitude and longitude.
 ETHIOPIA_BOUNDS = (3.0, 15.5, 32.5, 48.5)  # lat min, lat max, lon min, lon max
 
-FARMER_ID = re.compile(r"FR-[0-9]{12}")
+FARMER_ID = re.compile(r"FR-(?:[0-9]{10}|[0-9]{12})(?![0-9])")
 MOBILE = re.compile(r"^0[79][0-9]{8}$")
 # letters, spaces and apostrophes: what the registries accept as a person's name
 PERSON_NAME = re.compile(r"^[A-Za-z]+(?:[ '][A-Za-z]+)*$")
 EAR_TAG = re.compile(r"^ET[0-9]{10}$")
 
 # farms.json names a species by its LIVESTOCK_TYPE code; the registries use
-# LIVESTOCK_SPECIES. This is the one place the two are joined.
+# LIVESTOCK_SPECIES. A pack whose LIVESTOCK_TYPE values carry a `species`
+# attribute says it itself (ETH-OAN); this table is the join for the others.
 LIVESTOCK_SPECIES_OF_TYPE = {
     "LSTK_CATTLE": "CATTLE", "LSTK_GOAT": "GOATS", "LSTK_SHEEP": "SHEEP", "LSTK_CHICKEN": "POULTRY",
     "LSTK_DONKEY": "EQUINES", "LSTK_HORSE": "EQUINES", "LSTK_MULE": "EQUINES", "LSTK_CAMEL": "CAMELS",
@@ -755,7 +780,7 @@ def check_no_farmer_ids(pack_dir, r):
         if not os.path.exists(path):
             continue
         if FARMER_ID.search(json.dumps(read_json(path))):
-            r.error(f"{name} holds a Farmer ID (FR- and twelve digits); the Farmer Registry generates them")
+            r.error(f"{name} holds a Farmer ID; the Farmer Registry generates them")
         for rec in read_json(path):
             if isinstance(rec, dict) and "farmer_id" in rec:
                 r.error(f"{name}: {rec.get('individual_id')} has a farmer_id; the Farmer Registry generates them")
@@ -866,6 +891,11 @@ def check_crop_sown_samples(pack_dir, r):
             for field, attr in CROP_LEFT_OUT.items():
                 if field in row and attr not in lists:
                     r.error(f"{label}: {field} is set but the pack has no {attr} list; leave the field out")
+                elif field in row and row[field] is not None:
+                    # The pack ships the list now: the value must be one of its codes.
+                    for val in row[field] if isinstance(row[field], list) else [row[field]]:
+                        if val not in lists[attr]:
+                            r.error(f"{label}: {field}={val!r} is not a value of {attr}")
             # Sowing and Harvest: a Clustered row is saved under Land ID (cluster), which the form
             # requires while Clustered is ticked (97g_sowing_harvest_land_rows.sql in cropsown-regsitry).
             if section in ("sowing", "harvest") and "CLUSTERED" in (row.get("cluster_status") or [])                     and row.get("cluster_land_id") != land_id:
@@ -1077,6 +1107,9 @@ def check_livestock_samples(pack_dir, r):
     sick one, a birth or a breeding a female, and a vaccine belongs to the
     animal's species.
     """
+    types = _agriculture_lists(pack_dir).get("LIVESTOCK_TYPE") or {}
+    species_of_type = {code: (v.get("attributes") or {}).get("species") for code, v in types.items()
+                       if (v.get("attributes") or {}).get("species")} or LIVESTOCK_SPECIES_OF_TYPE
     path = os.path.join(pack_dir, "samples", "livestock.json")
     if not os.path.exists(path):
         return
@@ -1163,7 +1196,7 @@ def check_livestock_samples(pack_dir, r):
         # heads per species and breed are the farms.json head_count
         expected = {}
         for stock in farm.get("livestock", []):
-            key = (LIVESTOCK_SPECIES_OF_TYPE.get(stock.get("livestock_type")), stock.get("breed"))
+            key = (species_of_type.get(stock.get("livestock_type")), stock.get("breed"))
             expected[key] = expected.get(key, 0) + (stock.get("head_count") or 0)
         for key in sorted(set(expected) | set(heads), key=str):
             if expected.get(key, 0) != heads.get(key, 0):
@@ -1477,7 +1510,10 @@ def validate(pack_dir):
         pd = depth_of.get(vals[parent].get("level_id"))
         if d is not None and pd is not None and pd != d - 1:
             r.error(f"unit {vid} (depth {d}) has a parent at depth {pd}")
-        if not str(vid).startswith(str(parent)):
+        # COSS CHANGE (upstream always requires nesting): a pack that mirrors another
+        # system's codes (ETH-OAN, from Gen 1) says so in its manifest with
+        # "code_nesting": false: its ids are labels and the parent link is the hierarchy.
+        if manifest.get("code_nesting", True) and not str(vid).startswith(str(parent)):
             r.error(f"P-code {vid} does not extend its parent {parent}")
     if n_roots != 1:
         r.error(f"expected exactly 1 root unit, found {n_roots}")
@@ -1590,6 +1626,15 @@ def validate(pack_dir):
         # share means the generator's nesting is broken.
         (r.error if pct > 2.0 else r.warn)(msg)
 
+    # COSS CHANGE (upstream flags any difference beyond AREA_TOLERANCE): a pack that
+    # declares boundary_coverage draws only some units. For a parent with an undrawn
+    # child the drawn children can legitimately cover less than the parent, so only
+    # an overshoot is checked there. Parents whose children are all drawn, and every
+    # pack without boundary_coverage, are checked both ways as before.
+    all_kids = {}
+    for v in values:
+        if v.get("parent_level_value_id"):
+            all_kids.setdefault(v["parent_level_value_id"], []).append(v["level_value_id"])
     kids_area = {}
     for v in values:
         parent = v.get("parent_level_value_id")
@@ -1604,7 +1649,8 @@ def validate(pack_dir):
             r.error(f"{parent} has zero area")
             continue
         ratio = area / pa
-        if abs(ratio - 1.0) > AREA_TOLERANCE:
+        partial = coverage is not None and not all(c in geoms for c in all_kids.get(parent, []))
+        if (ratio - 1.0 > AREA_TOLERANCE) if partial else (abs(ratio - 1.0) > AREA_TOLERANCE):
             bad.append((parent, ratio))
     if bad:
         worst = sorted(bad, key=lambda t: abs(t[1] - 1))[-3:]

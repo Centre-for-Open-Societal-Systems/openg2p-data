@@ -9,35 +9,60 @@
       "value_code": "AEZ_BEREHA",
       "value_display": "Bereha (hot lowland)",
       "sort_order": 1,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "description": "Hot arid lowland zone (< 500 m)"
+      }
     },
     {
       "value_id": "AEZ_KOLLA",
       "value_code": "AEZ_KOLLA",
       "value_display": "Kolla (lowland)",
       "sort_order": 2,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "description": "Lowland zone, typically below 1,500 m"
+      }
     },
     {
       "value_id": "AEZ_WEYNA_DEGA",
       "value_code": "AEZ_WEYNA_DEGA",
       "value_display": "Weyna Dega (midland)",
       "sort_order": 3,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "description": "Mid-altitude zone, typically 1,500-2,300 m"
+      }
     },
     {
       "value_id": "AEZ_DEGA",
       "value_code": "AEZ_DEGA",
       "value_display": "Dega (highland)",
       "sort_order": 4,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "description": "Highland zone, typically above 2,300 m"
+      }
     },
     {
       "value_id": "AEZ_WURCH",
       "value_code": "AEZ_WURCH",
       "value_display": "Wurch (cold highland)",
       "sort_order": 5,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "description": "Cold alpine highland zone (> 3,200 m)"
+      }
     }
-  ]
+  ],
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "description": {
+        "type": "string",
+        "title": "Description"
+      }
+    },
+    "additionalProperties": false
+  }
 }

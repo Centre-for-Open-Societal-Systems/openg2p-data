@@ -1,0 +1,13 @@
+{
+  "values": {
+    "CROPCAT_CEREAL": {
+      "value_id": "cereals",
+      "value_code": "cereals"
+    },
+    "CROPCAT_OILSEED": {
+      "value_id": "oil_seeds",
+      "value_code": "oil_seeds",
+      "value_display": "Oil Seeds"
+    }
+  }
+}

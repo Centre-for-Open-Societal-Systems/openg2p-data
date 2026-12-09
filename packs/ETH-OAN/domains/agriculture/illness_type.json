@@ -1,0 +1,21 @@
+{
+  "attribute_id": "ILLNESS_TYPE",
+  "attribute_code": "ILLNESS_TYPE",
+  "attribute_display": "Illness type",
+  "description": "Gen1 illness type: whether an illness affects crops or animals.",
+  "is_hierarchical": false,
+  "values": [
+    {
+      "value_id": "crop",
+      "value_code": "crop",
+      "value_display": "Crop",
+      "sort_order": 1
+    },
+    {
+      "value_id": "animal",
+      "value_code": "animal",
+      "value_display": "Livestock",
+      "sort_order": 2
+    }
+  ]
+}

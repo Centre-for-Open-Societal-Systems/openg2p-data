@@ -1,0 +1,33 @@
+{
+  "values": {
+    "WS_IRRIGATION_GROUND": {
+      "value_id": "irrigation_ground",
+      "value_code": "irrigation_ground",
+      "value_display": "Irrigation - Ground Water"
+    },
+    "WS_IRRIGATION_SURFACE": {
+      "value_id": "irrigation_surface",
+      "value_code": "irrigation_surface",
+      "value_display": "Irrigation - Surface Water"
+    },
+    "WS_RAINFED": {
+      "value_id": "rainfall",
+      "value_code": "rainfall"
+    },
+    "WS_SURFACE_WATER": {
+      "value_id": "surface_water",
+      "value_code": "surface_water",
+      "value_display": "Surface Water"
+    },
+    "WS_WATER_HARVESTING": {
+      "value_id": "water_harvesting",
+      "value_code": "water_harvesting",
+      "value_display": "Water Harvesting"
+    },
+    "WS_WELL_GROUND": {
+      "value_id": "well_water",
+      "value_code": "well_water",
+      "value_display": "Well Water(GroundWater)"
+    }
+  }
+}

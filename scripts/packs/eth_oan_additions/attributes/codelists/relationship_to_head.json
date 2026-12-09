@@ -1,0 +1,14 @@
+{
+  "attribute_schema": {
+    "type": "object",
+    "properties": {
+      "is_unique": {
+        "type": "boolean",
+        "title": "Is unique",
+        "description": "From Gen1"
+      }
+    },
+    "additionalProperties": false
+  },
+  "values": {}
+}

@@ -1,5 +1,4 @@
 {
-  "description": "Additional crop commodities from MoA catalogs.",
   "values": [
     {
       "value_id": "CROP_OAT",
@@ -8,8 +7,14 @@
       "sort_order": 122,
       "display_i18n": {},
       "attributes": {
-        "category": "CROPCAT_CEREAL",
-        "scientific_name": "Avena sativa L."
+        "es_code": "97",
+        "category": "cereals",
+        "known_for": "Forage",
+        "description": "Avena sativa",
+        "scientific_name": "Avena sativa L.",
+        "isolation_distance": 2,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     },
     {
@@ -19,8 +24,14 @@
       "sort_order": 123,
       "display_i18n": {},
       "attributes": {
+        "es_code": "96",
         "category": "CROPCAT_FOOD_LEGUME",
-        "scientific_name": "Cajanus cajan (L.) Millsp."
+        "known_for": "Forage",
+        "description": "Cajanus cajan L.)",
+        "scientific_name": "Cajanus cajan (L.) Millsp.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -30,8 +41,15 @@
       "sort_order": 124,
       "display_i18n": {},
       "attributes": {
+        "es_code": "102",
         "category": "CROPCAT_OTHER",
-        "scientific_name": "Medicago sativa L."
+        "known_for": "Forage",
+        "description": "Medicago sativa",
+        "scientific_name": "Medicago sativa L.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "preferred_ecological_zone": "AEZ_WEYNA_DEGA",
+        "num_field_inspection_needed": 0
       }
     },
     {
@@ -41,8 +59,442 @@
       "sort_order": 125,
       "display_i18n": {},
       "attributes": {
+        "es_code": "126",
         "category": "CROPCAT_OTHER",
-        "scientific_name": "Brachiaria brizantha"
+        "known_for": "Forage",
+        "description": "Brachiaria brizantha cv. Xaraes descriptors",
+        "scientific_name": "Brachiaria brizantha",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
+      }
+    },
+    {
+      "value_id": "wheat",
+      "value_code": "wheat",
+      "value_display": "Wheat",
+      "sort_order": 126,
+      "attributes": {
+        "category": "cereals",
+        "certification_status": "CERTIFIED"
+      }
+    },
+    {
+      "value_id": "tea",
+      "value_code": "tea",
+      "value_display": "Tea",
+      "sort_order": 129,
+      "attributes": {
+        "category": "vegetables",
+        "certification_status": "CERTIFIED"
+      }
+    },
+    {
+      "value_id": "cumin",
+      "value_code": "cumin",
+      "value_display": "Cumin",
+      "sort_order": 130,
+      "attributes": {
+        "es_code": "65",
+        "category": "vegetables",
+        "known_for": "Spice",
+        "description": "Nigella sativa",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_MILLET",
+      "value_code": "CROP_MILLET",
+      "value_display": "Millet",
+      "sort_order": 1008,
+      "attributes": {
+        "es_code": "8",
+        "category": "cereals",
+        "known_for": "Soil acidity tolerant",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_FOOD_OAT",
+      "value_code": "CROP_FOOD_OAT",
+      "value_display": "Food oat",
+      "sort_order": 1018,
+      "attributes": {
+        "es_code": "18",
+        "category": "cereals",
+        "known_for": "Food",
+        "description": "Avena sativa",
+        "scientific_name": "Avena sativa",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_SUMMARSQUASH",
+      "value_code": "CROP_SUMMARSQUASH",
+      "value_display": "Summarsquash",
+      "sort_order": 1056,
+      "attributes": {
+        "es_code": "56",
+        "category": "CROPCAT_FRUIT_VEGETABLE",
+        "known_for": "Is a recent introduction and  cultivation to Ethiopia. Summer squash, members of the Cucurbitaceae  family and relatives of both the melon and the cucumber, come in  many different varieties. While each type varies in shape, color, size  and flavor, they all share some common characteristics. The entire  vegetable, including its flesh, seeds and skin, is edible.",
+        "description": "Cucurbita pepo",
+        "scientific_name": "Cucurbita pepo",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_TREE_LUCERNE",
+      "value_code": "CROP_TREE_LUCERNE",
+      "value_display": "Tree lucerne",
+      "sort_order": 1086,
+      "attributes": {
+        "es_code": "86",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Chamaecytius spp",
+        "scientific_name": "Chamaecytius spp",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_ELEPHANT_GRASS",
+      "value_code": "CROP_ELEPHANT_GRASS",
+      "value_display": "Elephant grass",
+      "sort_order": 1087,
+      "attributes": {
+        "es_code": "87",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Pennisetum purpureum",
+        "scientific_name": "Pennisetum purpureum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_RHODE",
+      "value_code": "CROP_RHODE",
+      "value_display": "Rhode",
+      "sort_order": 1088,
+      "attributes": {
+        "es_code": "88",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Chloris gayana",
+        "scientific_name": "Chloris gayana",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_PANICUM",
+      "value_code": "CROP_PANICUM",
+      "value_display": "Panicum",
+      "sort_order": 1089,
+      "attributes": {
+        "es_code": "89",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Panicum colloratum",
+        "scientific_name": "Panicum colloratum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_DOLICOS_LABLAB",
+      "value_code": "CROP_DOLICOS_LABLAB",
+      "value_display": "Dolicos lablab",
+      "sort_order": 1090,
+      "attributes": {
+        "es_code": "90",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Lablab purpureus",
+        "scientific_name": "Lablab purpureus",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_PHALARIES",
+      "value_code": "CROP_PHALARIES",
+      "value_display": "Phalaries",
+      "sort_order": 1091,
+      "attributes": {
+        "es_code": "91",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Phalaries aquatica",
+        "scientific_name": "Phalaries aquatica",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_TRIFOLIUM",
+      "value_code": "CROP_TRIFOLIUM",
+      "value_display": "Trifolium",
+      "sort_order": 1092,
+      "attributes": {
+        "es_code": "92",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Trifolium quartinianum",
+        "scientific_name": "Trifolium quartinianum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_VETCH",
+      "value_code": "CROP_VETCH",
+      "value_display": "Vetch",
+      "sort_order": 1093,
+      "attributes": {
+        "es_code": "93",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Vicia spp",
+        "scientific_name": "Vicia spp",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_COW_PEA_FORAGE",
+      "value_code": "CROP_COW_PEA_FORAGE",
+      "value_display": "Cow pea",
+      "sort_order": 1094,
+      "attributes": {
+        "es_code": "94",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Cowpea unguiculata",
+        "scientific_name": "Cowpea unguiculata",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_ANDROPOGON",
+      "value_code": "CROP_ANDROPOGON",
+      "value_display": "Andropogon",
+      "sort_order": 1095,
+      "attributes": {
+        "es_code": "95",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Andropogon gayanus",
+        "scientific_name": "Andropogon gayanus",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_SESBANIA",
+      "value_code": "CROP_SESBANIA",
+      "value_display": "Sesbania",
+      "sort_order": 1098,
+      "attributes": {
+        "es_code": "98",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Pasture",
+        "description": "Sesbania spp",
+        "scientific_name": "Sesbania spp",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_PENNISETUM_POLYSTACHION",
+      "value_code": "CROP_PENNISETUM_POLYSTACHION",
+      "value_display": "Pennisetum polystachion",
+      "sort_order": 1099,
+      "attributes": {
+        "es_code": "99",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Pasture",
+        "description": "0",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_PANICUM_MAXIMUM",
+      "value_code": "CROP_PANICUM_MAXIMUM",
+      "value_display": "Panicum maximum",
+      "sort_order": 1100,
+      "attributes": {
+        "es_code": "100",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "0",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_LUPIN",
+      "value_code": "CROP_LUPIN",
+      "value_display": "Lupin",
+      "sort_order": 1101,
+      "attributes": {
+        "es_code": "101",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "It is  an ancient traditional multipurpose crop being cultivated particularly in  the North-western part of Ethiopia. In Ethiopia lupin is believed to  have originated and introduced into Ethiopia from Egypt. It is also  believed that the Amharic local name of lupin in Ethiopia, Gibto, has  been derived from the Amharic name of Egypt, Gibtsi.",
+        "description": "Lupinus spp.",
+        "scientific_name": "Lupinus spp.",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_PENNISETUM_SPHACELATUM",
+      "value_code": "CROP_PENNISETUM_SPHACELATUM",
+      "value_display": "Pennisetum sphacelatum",
+      "sort_order": 1103,
+      "attributes": {
+        "es_code": "103",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "0",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_PERENNIAL_GRASS",
+      "value_code": "CROP_PERENNIAL_GRASS",
+      "value_display": "Perennial grass",
+      "sort_order": 1104,
+      "attributes": {
+        "es_code": "104",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "0",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_DESHO_GRASS",
+      "value_code": "CROP_DESHO_GRASS",
+      "value_display": "Desho grass",
+      "sort_order": 1105,
+      "attributes": {
+        "es_code": "105",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Pennisetum glaucifolium",
+        "scientific_name": "Pennisetum glaucifolium",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_NAPIER_GRASS",
+      "value_code": "CROP_NAPIER_GRASS",
+      "value_display": "Napier grass",
+      "sort_order": 1106,
+      "attributes": {
+        "es_code": "106",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Pennisetum purpureum",
+        "scientific_name": "Pennisetum purpureum",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_LOCAL_FORAGE_LEGUME",
+      "value_code": "CROP_LOCAL_FORAGE_LEGUME",
+      "value_display": "Local forage legume",
+      "sort_order": 1107,
+      "attributes": {
+        "es_code": "107",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Local",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_MULBERRY",
+      "value_code": "CROP_MULBERRY",
+      "value_display": "Mulberry",
+      "sort_order": 1108,
+      "attributes": {
+        "es_code": "108",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Morus indica",
+        "scientific_name": "Morus indica",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 0
+      }
+    },
+    {
+      "value_id": "CROP_SORGHUM_FORAGE",
+      "value_code": "CROP_SORGHUM_FORAGE",
+      "value_display": "Sorghum forage",
+      "sort_order": 1127,
+      "attributes": {
+        "es_code": "127",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Sorghum forage",
+        "scientific_name": "Sorghum forage",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
+      }
+    },
+    {
+      "value_id": "CROP_FORAGE_SOYABEAN",
+      "value_code": "CROP_FORAGE_SOYABEAN",
+      "value_display": "Forage Soyabean",
+      "sort_order": 1128,
+      "attributes": {
+        "es_code": "128",
+        "category": "CROPCAT_FORAGE_PASTURE",
+        "known_for": "Forage",
+        "description": "Forage Soyabean",
+        "scientific_name": "Forage Soyabean",
+        "isolation_distance": 0,
+        "certification_status": "CERTIFIED",
+        "num_field_inspection_needed": 2
       }
     }
   ]

@@ -1,15 +1,42 @@
 {
-  "description": "The value that carries the head_of_household role, which the pack contract requires and the base list no longer has. The farmer registry marks the head with Is Head; Self is accepted only for that member.",
+  "description": "The value that carries the head_of_household role, which the pack contract requires and the base list does not have, and Gen1's relationships. Gen1's Head is the head value (code Head); Other relative is Gen1's Other; Spouse and Child are not offered: Gen1 records Wife - Head / Husband - Head and Son / Daughter.",
   "values": [
     {
-      "value_id": "SELF",
-      "value_code": "SELF",
-      "value_display": "Head of household",
+      "value_id": "Head",
+      "value_code": "Head",
+      "value_display": "Head",
       "sort_order": 1,
       "roles": [
         "head_of_household"
       ],
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "is_unique": true
+      }
+    },
+    {
+      "value_id": "Daughter",
+      "value_code": "Daughter",
+      "value_display": "Daughter",
+      "sort_order": 8
+    },
+    {
+      "value_id": "Husband - Head",
+      "value_code": "Husband - Head",
+      "value_display": "Husband - Head",
+      "sort_order": 10
+    },
+    {
+      "value_id": "Son",
+      "value_code": "Son",
+      "value_display": "Son",
+      "sort_order": 12
+    },
+    {
+      "value_id": "Wife - Head",
+      "value_code": "Wife - Head",
+      "value_display": "Wife - Head",
+      "sort_order": 13
     }
   ]
 }
