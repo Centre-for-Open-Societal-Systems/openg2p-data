@@ -10,6 +10,7 @@
   "A2C Term",
   "A2C Term Category",
   "A2C Term Tag",
+  "A2C Administrative Area",
   "OAN IAM Service"
  ],
  "singles": [],
@@ -24,6 +25,7 @@
   "A2C Term": "A2C_Term.json",
   "A2C Term Category": "A2C_Term_Category.json",
   "A2C Term Tag": "A2C_Term_Tag.json",
+  "A2C Administrative Area": "A2C_Administrative_Area.json",
   "OAN IAM Service": "OAN_IAM_Service.json"
  }
 }
