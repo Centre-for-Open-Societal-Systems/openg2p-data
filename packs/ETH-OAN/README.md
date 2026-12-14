@@ -217,6 +217,9 @@ date and gender), and take the generated Farmer ID from it. A person whose refer
 arrived or is not yet approved is left for the next run. `validate_pack.py` rejects a
 `farmer_ids.json` and any Farmer ID in a sample.
 
+Each sample person's `national_id` is a 16-digit Fayda FAN, which the registries require: `6000`
+followed by the base pack's 12-digit number.
+
 ## Sample photos (`samples/photos/`)
 
 One profile photo per sample person, named by `individual_id` (`ETH-IND-0001.webp` …
