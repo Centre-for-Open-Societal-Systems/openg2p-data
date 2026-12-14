@@ -350,6 +350,11 @@ SAMPLE_RELATIONSHIP = {
 }
 
 
+# A Fayda ID is the 16-digit FAN, which the registries require; the base samples carry
+# a 12-digit number. It stays as the FAN's last 12 digits, so loads made with it still match.
+SAMPLE_FAN_PREFIX = "6000"
+
+
 def recode_samples(out, renames):
     """Coded fields of the sample people follow the recodes of their own list."""
     import sys
@@ -381,6 +386,8 @@ def recode_samples(out, renames):
     if os.path.exists(path):
         people = read_json(path)
         for person in people:
+            if len(person.get("national_id") or "") == 12:
+                person["national_id"] = SAMPLE_FAN_PREFIX + person["national_id"]
             moves = SAMPLE_RELATIONSHIP.get(person.get("relationship_to_head"))
             if moves:
                 person["relationship_to_head"] = moves if isinstance(moves, str) else moves[person["gender"]]
