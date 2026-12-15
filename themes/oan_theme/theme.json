@@ -20,6 +20,7 @@
     },
     "da": {
       "image": "images/da.jpg",
+      "logo": "images/da-logo.png",
       "colours": {"primary_color_1": "#009147", "primary_color_2": "#91AC34", "secondary_color_1": "#EEF2E1", "secondary_color_2": "#FFDB00", "secondary_color_3": "#000000", "neutral_color_1": "#000000", "neutral_color_2": "#FFFFFF"}
     }
   }
