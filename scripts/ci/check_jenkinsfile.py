@@ -25,6 +25,11 @@ Checked:
     scripts/ci/publish_gate.sh before any ECR call
   - the push never overwrites a published tag, and records the pushed reference
     (tag@digest) in dist/image.json for whoever deploys it
+  - main builds nothing: its one stage, 'Publish from main', is gated on main
+    (not a pull request) and runs scripts/ci/publish_main.sh, which runs
+    publish_gate.sh main before anything that reaches ECR, requires main's tree
+    to be a staging commit's (check_promotion.sh main), and only tags an image
+    develop built (promote_main.py): no docker build or push
 
 Comments are ignored, so the file can say what it does not do.
 Exits non-zero on any failure.
@@ -165,6 +170,7 @@ def check(path: str) -> list[str]:
     if stages[-2:] != ["Push to ECR", PIN_STAGE]:
         errors.append(f"the last two stages must be 'Push to ECR' then '{PIN_STAGE}'; got {stages[-2:]}")
     errors += _pin_errors(code, stage_body(code, PIN_STAGE))
+    errors += _main_errors(stage_body(code, MAIN_STAGE))
     return errors
 
 
@@ -209,6 +215,36 @@ def _pin_errors(code: str, pin: str | None) -> list[str]:
 
 
 PUBLISH_GATE = "anyOf { allOf { branch 'develop'; not { changeRequest() } }; buildingTag() }"
+MAIN_STAGE = "Publish from main"
+MAIN_GATE = "allOf { branch 'main'; not { changeRequest() } }"
+MAIN_SCRIPT = "scripts/ci/publish_main.sh"
+
+
+def _main_errors(main: str | None) -> list[str]:
+    """main publishes by tagging an image develop built, after its gates; it never builds or pushes one."""
+    if main is None:
+        return [f"no '{MAIN_STAGE}' stage"]
+    errors = []
+    when = re.search(r"when\s*\{(.*?)\n\s*\}\s*\n\s*steps", main, flags=re.S)
+    if " ".join((when.group(1) if when else "").split()) != MAIN_GATE:
+        errors.append(f"'{MAIN_STAGE}' is not gated exactly on `{MAIN_GATE}`")
+    if MAIN_SCRIPT not in main:
+        errors.append(f"'{MAIN_STAGE}' does not run {MAIN_SCRIPT}")
+    path = os.path.join(ROOT, MAIN_SCRIPT)
+    if not os.path.isfile(path):
+        return errors + [f"{MAIN_SCRIPT} is missing"]
+    script = strip_comments(open(path, encoding="utf-8").read())
+    first_ecr = min((m.start() for m in re.finditer(r"\baws\b|promote_main\.py", script)), default=len(script))
+    gate = script.find("publish_gate.sh main")
+    if gate < 0 or gate > first_ecr:
+        errors.append(f"{MAIN_SCRIPT} does not run publish_gate.sh main before reaching ECR")
+    if "check_promotion.sh main" not in script:
+        errors.append(f"{MAIN_SCRIPT} does not require main's tree to be a staging commit's (check_promotion.sh main)")
+    if "promote_main.py" not in script:
+        errors.append(f"{MAIN_SCRIPT} does not tag through promote_main.py")
+    if re.search(r"\bdocker\s+(build|buildx|push|tag)\b", main + script):
+        errors.append(f"'{MAIN_STAGE}' builds or pushes an image; main only tags one develop built")
+    return errors
 
 
 def _gate_errors(stage: str, gate: str) -> list[str]:
