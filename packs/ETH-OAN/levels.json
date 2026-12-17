@@ -12,21 +12,41 @@
   {
     "level_id": "l1",
     "level_mnemonic": "region",
+    "display": "Region",
+    "display_i18n": {
+      "en": "Region",
+      "am": "ክልል"
+    },
     "parent_level_id": "l0"
   },
   {
     "level_id": "l2",
     "level_mnemonic": "zone",
+    "display": "Zone",
+    "display_i18n": {
+      "en": "Zone",
+      "am": "ዞን"
+    },
     "parent_level_id": "l1"
   },
   {
     "level_id": "l3",
     "level_mnemonic": "woreda",
+    "display": "Woreda",
+    "display_i18n": {
+      "en": "Woreda",
+      "am": "ወረዳ"
+    },
     "parent_level_id": "l2"
   },
   {
     "level_id": "l4",
     "level_mnemonic": "kebele",
+    "display": "Kebele",
+    "display_i18n": {
+      "en": "Kebele",
+      "am": "ቀበሌ"
+    },
     "parent_level_id": "l3"
   }
 ]
