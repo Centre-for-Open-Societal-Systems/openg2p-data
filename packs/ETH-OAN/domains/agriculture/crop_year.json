@@ -5,24 +5,17 @@
   "is_hierarchical": false,
   "values": [
     {
-      "value_id": "2025",
-      "value_code": "2025",
-      "value_display": "2018 E.C.",
-      "sort_order": 1,
-      "display_i18n": {}
-    },
-    {
       "value_id": "2026",
       "value_code": "2026",
-      "value_display": "2019 E.C.",
-      "sort_order": 2,
+      "value_display": "2019 EC (2026)",
+      "sort_order": 1,
       "display_i18n": {}
     },
     {
       "value_id": "2027",
       "value_code": "2027",
-      "value_display": "2020 E.C.",
-      "sort_order": 3,
+      "value_display": "2020 EC (2027)",
+      "sort_order": 2,
       "display_i18n": {}
     }
   ]
