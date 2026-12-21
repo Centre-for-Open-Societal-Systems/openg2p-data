@@ -7,21 +7,21 @@
     {
       "value_id": "2025",
       "value_code": "2025",
-      "value_display": "2025",
+      "value_display": "2018 E.C.",
       "sort_order": 1,
       "display_i18n": {}
     },
     {
       "value_id": "2026",
       "value_code": "2026",
-      "value_display": "2026",
+      "value_display": "2019 E.C.",
       "sort_order": 2,
       "display_i18n": {}
     },
     {
       "value_id": "2027",
       "value_code": "2027",
-      "value_display": "2027",
+      "value_display": "2020 E.C.",
       "sort_order": 3,
       "display_i18n": {}
     }
