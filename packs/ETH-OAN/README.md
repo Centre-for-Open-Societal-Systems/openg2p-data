@@ -57,8 +57,8 @@ Gen1 rule (the OpenAgriNet farmer registry's code lists), list by list:
   value by value, 4 Dec 2026): Irrigation (ground water) `WS_IRRIGATION_GROUND` is
   Irrigation - Ground Water `irrigation_ground`, Noug `CROP_NOUG` is Nug `nug`, Crop
   `CROP` is Crop Farming `crop_farming`, `BASIC` is Basic(1-8) `basic`.
-- any other Gen1 value with no exact name in Gen2 is added with its Gen1 code and name
-  (Pulses `pulses` next to Food legumes).
+- any other Gen1 value with no exact name in Gen2 is added with its Gen1 code and name,
+  except where the Gen2 value already holds the same crops (Gen1's Pulses, Vegetables and Fruits are not added: Food legumes and Fruits and vegetables hold them).
 - a merged value keeps its place, translations and attributes. No Gen2 value is removed, except
   Relationship to the head's Spouse and Child: Gen1 records them by gender (Wife - Head /
   Husband - Head, Son / Daughter), so a registry moves a stored Spouse or Child by the member's
