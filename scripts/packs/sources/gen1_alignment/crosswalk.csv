@@ -2,8 +2,8 @@ gen2_list,gen1_table,gen1_id,gen1_code,old_gen2_code,new_gen2_code,action
 CROP_CATEGORY,06 Crop categories,1,cereals,CROPCAT_CEREAL,cereals,RENAME CODE (Gen2 takes the Gen1 code)
 CROP_CATEGORY,06 Crop categories,2,pulses,CROPCAT_FOOD_LEGUME,pulses,ADD (no exact name in Gen2)
 CROP_CATEGORY,06 Crop categories,3,oil_seeds,CROPCAT_OILSEED,oil_seeds,RENAME CODE AND NAME (Gen2 takes the Gen1 code and name)
-CROP_CATEGORY,06 Crop categories,4,vegetables,,vegetables,ADD
-CROP_CATEGORY,06 Crop categories,5,fruits,,fruits,ADD
+CROP_CATEGORY,06 Crop categories,4,vegetables,,CROPCAT_FRUIT_VEGETABLE,NOT IN GEN2 (Gen2 lists Fruits and vegetables once)
+CROP_CATEGORY,06 Crop categories,5,fruits,,CROPCAT_FRUIT_VEGETABLE,NOT IN GEN2 (Gen2 lists Fruits and vegetables once)
 CROP_CATEGORY,06 Crop categories,,,CROPCAT_FRUIT_VEGETABLE,CROPCAT_FRUIT_VEGETABLE,KEEP (Gen2 only)
 CROP_CATEGORY,06 Crop categories,,,CROPCAT_ROOT_TUBER,CROPCAT_ROOT_TUBER,KEEP (Gen2 only)
 CROP_CATEGORY,06 Crop categories,,,CROPCAT_STIMULANT,CROPCAT_STIMULANT,KEEP (Gen2 only)

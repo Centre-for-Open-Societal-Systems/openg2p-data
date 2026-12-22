@@ -2224,7 +2224,7 @@
       "value_display": "Tea",
       "sort_order": 129,
       "attributes": {
-        "category": "vegetables",
+        "category": "CROPCAT_STIMULANT",
         "certification_status": "CERTIFIED"
       }
     },
@@ -2235,7 +2235,7 @@
       "sort_order": 130,
       "attributes": {
         "es_code": "65",
-        "category": "vegetables",
+        "category": "CROPCAT_SPICE_MEDICINAL_AROMATIC",
         "known_for": "Spice",
         "description": "Nigella sativa",
         "isolation_distance": 0,
