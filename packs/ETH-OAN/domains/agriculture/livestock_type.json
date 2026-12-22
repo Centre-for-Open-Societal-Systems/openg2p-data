@@ -83,6 +83,13 @@
       "attributes": {
         "species": "EQUINES"
       }
+    },
+    {
+      "value_id": "other",
+      "value_code": "other",
+      "value_display": "Other",
+      "sort_order": 9,
+      "display_i18n": {}
     }
   ],
   "attribute_schema": {

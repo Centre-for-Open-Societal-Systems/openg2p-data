@@ -32,6 +32,13 @@
       "value_display": "Digital Banking",
       "sort_order": 4,
       "display_i18n": {}
+    },
+    {
+      "value_id": "other",
+      "value_code": "other",
+      "value_display": "Other",
+      "sort_order": 5,
+      "display_i18n": {}
     }
   ]
 }

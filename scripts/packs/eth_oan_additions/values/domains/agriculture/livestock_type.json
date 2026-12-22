@@ -1,0 +1,12 @@
+{
+  "description": "Other, for an answer this list does not have: the registry asks the farmer to specify it (Please specify other).",
+  "values": [
+    {
+      "value_id": "other",
+      "value_code": "other",
+      "value_display": "Other",
+      "sort_order": 9,
+      "display_i18n": {}
+    }
+  ]
+}
