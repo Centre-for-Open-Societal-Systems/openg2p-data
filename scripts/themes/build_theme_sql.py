@@ -8,7 +8,8 @@ The SQL upserts the theme and its values (the background image is stored as the
 theme's `dashboard_image` data URI, the only image attribute the registry
 platform's theme model has) and points the registry's configuration row at it.
 A registry entry with a `logo` also sets the configuration row's
-`registry_logo` to that image's data URI.
+`registry_logo` to that image's data URI, and one with a `favicon` sets
+`registry_favicon` (the browser tab icon) the same way.
 Ids are derived from the theme id, so re-running is idempotent. Pure standard
 library: it runs inside the registry db-seed image.
 """
@@ -74,10 +75,13 @@ def render(theme, registry):
 
 
 def logo(theme, registry):
-    path = theme["registries"][registry].get("logo")
-    if not path:
-        return ""
-    return f'UPDATE "public"."g2p_registry_configuration" SET "registry_logo" = {lit(data_uri(THEME_DIR / path))};\n'
+    entry = theme["registries"][registry]
+    sql = ""
+    for key, column in (("logo", "registry_logo"), ("favicon", "registry_favicon")):
+        path = entry.get(key)
+        if path:
+            sql += f'UPDATE "public"."g2p_registry_configuration" SET "{column}" = {lit(data_uri(THEME_DIR / path))};\n'
+    return sql
 
 
 def main(argv):
