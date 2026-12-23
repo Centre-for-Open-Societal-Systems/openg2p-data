@@ -9,21 +9,76 @@
       "value_code": "SEASON_MEHER",
       "value_display": "Meher (main rains)",
       "sort_order": 1,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "start_month": 6,
+        "start_day": 1,
+        "end_month": 9,
+        "end_day": 30
+      }
     },
     {
       "value_id": "SEASON_BELG",
       "value_code": "SEASON_BELG",
       "value_display": "Belg (short rains)",
       "sort_order": 2,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "start_month": 2,
+        "start_day": 1,
+        "end_month": 5,
+        "end_day": 31
+      }
     },
     {
       "value_id": "SEASON_IRRIGATION",
       "value_code": "SEASON_IRRIGATION",
       "value_display": "Irrigation (dry season)",
       "sort_order": 3,
-      "display_i18n": {}
+      "display_i18n": {},
+      "attributes": {
+        "start_month": 10,
+        "start_day": 1,
+        "end_month": 1,
+        "end_day": 31
+      }
     }
-  ]
+  ],
+  "attribute_schema": {
+    "type": "object",
+    "description": "The season's window, by month and day (the same every year). The registry adds the year from the crop year; a season whose end comes before its start runs past the year end. Placeholder dates from the usual rain calendar until the official dates are confirmed with ATI (G2R-923).",
+    "required": [
+      "start_month",
+      "start_day",
+      "end_month",
+      "end_day"
+    ],
+    "properties": {
+      "start_month": {
+        "type": "integer",
+        "title": "Start month",
+        "minimum": 1,
+        "maximum": 12
+      },
+      "start_day": {
+        "type": "integer",
+        "title": "Start day",
+        "minimum": 1,
+        "maximum": 31
+      },
+      "end_month": {
+        "type": "integer",
+        "title": "End month",
+        "minimum": 1,
+        "maximum": 12
+      },
+      "end_day": {
+        "type": "integer",
+        "title": "End day",
+        "minimum": 1,
+        "maximum": 31
+      }
+    },
+    "additionalProperties": false
+  }
 }

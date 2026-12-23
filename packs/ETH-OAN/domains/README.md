@@ -27,6 +27,12 @@ platform logic ever needs to reason about a domain value's meaning; none do toda
 Seasons follow Ethiopia's CSA Agricultural Sample Survey: Meher (main rains),
 Belg (short rains) and irrigated dry-season production. Each list's codes carry a
 short list prefix (`SEASON_MEHER`, `SEV_HIGH`) so a code names its list on its own.
+`CROP_SEASON` carries each season's window as `start_month`, `start_day`, `end_month` and
+`end_day` (the same every year; the registry adds the year from the crop year, and a
+window whose end comes before its start runs past the year end). These are placeholder
+dates from the usual rain calendar (Meher 1 Jun - 30 Sep, Belg 1 Feb - 31 May,
+Irrigation 1 Oct - 31 Jan) until the official dates are confirmed with ATI. They come
+from `scripts/packs/eth_oan_additions/attributes/domains/agriculture/crop_season.json`.
 
 Crops follow the Ministry of Agriculture's crop variety list: `CROP_COMMODITY` has
 one entry per MoA crop, plus `CROP_MALT_BARLEY` and `CROP_OTHER`. A list may carry
