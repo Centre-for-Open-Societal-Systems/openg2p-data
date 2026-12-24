@@ -79,6 +79,14 @@ import shutil
 from collections import defaultdict
 
 LEVELS = ["country", "region", "zone", "woreda", "kebele"]
+# Shown names of the levels (the mnemonic is a key, not a label), English and Amharic.
+LEVEL_DISPLAY = {
+    "country": {"en": "Country", "am": "አገር"},
+    "region": {"en": "Region", "am": "ክልል"},
+    "zone": {"en": "Zone", "am": "ዞን"},
+    "woreda": {"en": "Woreda", "am": "ወረዳ"},
+    "kebele": {"en": "Kebele", "am": "ቀበሌ"},
+}
 COUNTRY = {"id": "ET", "name": "Ethiopia"}
 OWN_SOURCE = "Gen 1"
 # Close enough to call two names the same place when the codes also agree.
@@ -288,6 +296,7 @@ def main():
 
     write_json(os.path.join(args.out, "levels.json"), [
         {"level_id": level_ids[m], "level_mnemonic": m,
+         "display": LEVEL_DISPLAY[m]["en"], "display_i18n": LEVEL_DISPLAY[m],
          "parent_level_id": level_ids[LEVELS[i - 1]] if i else None} for i, m in enumerate(LEVELS)])
     write_json(os.path.join(args.out, "values.json"), values)
 
