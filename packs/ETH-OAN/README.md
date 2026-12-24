@@ -18,8 +18,8 @@ geography is replaced: **where an id exists in both the old and the new version,
 or parent now is the correction, not a regression.** Gen 1 is the reference.
 
 The only units not in Gen 1 are the root, `ET`, and the "Other" units: one "Other" woreda under
-every zone and one "Other" kebele under every woreda (its own included), with id `<parent>_OTHER`
-and `pcode_source: ETH-OAN`. They let a picker offer "Other", as Gen 1 and its ODK form do for a
+every zone and one "Other" kebele under every woreda (its own included), with ids
+`<zone>_OTHER_WOREDA` and `<woreda>_OTHER_KEBELE` and `pcode_source: ETH-OAN`. They let a picker offer "Other", as Gen 1 and its ODK form do for a
 woreda or kebele that is not in the list; the name the farmer gives is typed beside it. `pcode`
 equals the id, as the pack contract requires, but it is a Gen 1 code, not an OCHA P-code
 (`pcode_source: Gen 1`).
