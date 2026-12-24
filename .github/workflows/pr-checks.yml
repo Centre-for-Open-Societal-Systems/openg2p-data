@@ -1,7 +1,8 @@
 # Checks every pull request (and every push to develop) before review, so a
 # data change that would break a seeded install shows on the PR, not after merge.
 #
-#   lint        the gates Jenkins runs first: ruff on scripts/, and every JSON /
+#   lint        the promotion path (develop -> staging -> main; main only with
+#               a staging commit's tree), and the gates Jenkins runs first: ruff on scripts/, and every JSON /
 #               GeoJSON / CSV readable (scripts/ci/check_data_files.py); and the
 #               Jenkinsfile itself: it builds and publishes the db-seed image and
 #               deploys nothing (scripts/ci/check_jenkinsfile.py), and its push
@@ -27,7 +28,7 @@ name: pr-checks
 on:
   pull_request:
   push:
-    branches: [develop]
+    branches: [develop, main]
 
 permissions:
   contents: read
@@ -79,6 +80,20 @@ jobs:
 
       - name: Pin stage guard (the one non-ECR credential, one plain push, no merge, no API)
         run: python scripts/ci/tests/test_pin_guard.py
+
+      - name: main publishes by tagging the develop image built from its code (fake ECR)
+        run: python scripts/ci/tests/test_promote_main.py
+
+      - name: Promotion path (staging <- develop, main <- staging only)
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.base_ref }}
+          HEAD: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.head_ref || 'fork' }}
+        run: bash scripts/ci/check_promotion.sh pull-request "$BASE" "$HEAD"
+
+      - name: main holds only code staging ran
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: bash scripts/ci/check_promotion.sh main
 
   packs:
     runs-on: ubuntu-latest

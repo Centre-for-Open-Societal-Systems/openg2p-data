@@ -14,9 +14,27 @@
 # `when` skips the stages for every other build; this is the second line, for a
 # build that reaches them anyway. An unknown build (no Jenkins environment) is
 # refused.
+#
+#   publish_gate.sh main   exit 0 only for the main branch build (not a pull request, not a tag): it publishes no
+#                          build of its own, it tags the develop image built from main's code
+#                          (scripts/ci/publish_main.sh). Any other build is refused here.
 set -u
 
 refuse() { echo "FAIL not publishing: $1" >&2; exit 1; }
+
+if [ "${1:-}" = main ]; then
+    if [ -n "${CHANGE_ID:-}" ]; then
+        refuse "pull request build (${BRANCH_NAME:-?}, change ${CHANGE_ID}); only the main branch build publishes from main"
+    elif [ -n "${TAG_NAME:-}" ]; then
+        refuse "tag build ${TAG_NAME}; only the main branch build publishes from main"
+    elif [ "${BRANCH_NAME:-}" != main ]; then
+        refuse "branch build '${BRANCH_NAME:-unknown}'; only the main branch build publishes from main"
+    fi
+    echo "ok   main build may publish main's image (tagged from develop's, never built)"
+    exit 0
+elif [ -n "${1:-}" ]; then
+    refuse "unknown mode '$1'"
+fi
 
 if [ -n "${CHANGE_ID:-}" ]; then
     refuse "pull request build (${BRANCH_NAME:-?}, change ${CHANGE_ID}); a pull request build is never published"

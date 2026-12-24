@@ -25,6 +25,12 @@
 //      Only the develop branch and tag builds publish. A pull request or any
 //      other branch is built and validated, never pushed, and no parameter
 //      changes that (scripts/ci/publish_gate.sh, scripts/ci/check_jenkinsfile.py).
+//   8. main builds no image. 'Publish from main' (scripts/ci/publish_main.sh)
+//      requires main's tree to be a staging commit's tree, then tags the
+//      develop image built from that code (its revision label must say so)
+//      <version>-main.<build>: same digest, never rebuilt, in
+//      dist/image-main.json. A pull request goes develop -> staging -> main
+//      only ('Promotion path', scripts/ci/check_promotion.sh).
 //
 // That is where this pipeline ends. It does not deploy or reseed anything, and
 // no parameter makes it: it binds no cluster credentials and runs no
@@ -294,6 +300,37 @@ EOF
                     (cd "$DIST" && sha256sum *.tar.gz *.tgz build-info.json > SHA256SUMS)
                     ls -l "$DIST"
                 '''
+            }
+        }
+
+        stage('Promotion path') {
+            // develop -> staging -> main only (scripts/ci/check_promotion.sh); a pull request from elsewhere fails here.
+            when { changeRequest() }
+            steps {
+                // A fork's branch may be called staging too: only this repository's branches count.
+                withEnv(["PROMOTION_HEAD=${env.CHANGE_FORK ? 'fork' : env.CHANGE_BRANCH}"]) {
+                    sh 'bash scripts/ci/check_promotion.sh pull-request "$CHANGE_TARGET" "$PROMOTION_HEAD"'
+                }
+            }
+        }
+
+        // main builds nothing: it tags the develop image built from main's code (scripts/ci/publish_main.sh, which
+        // runs scripts/ci/publish_gate.sh main first). Applying it stays a separate, approved deployment.
+        stage('Publish from main') {
+            when {
+                allOf { branch 'main'; not { changeRequest() } }
+            }
+            steps {
+                withCredentials([
+                    string(credentialsId: 'AWS_ACCOUNT_ID', variable: 'AWS_ACCOUNT_ID'),
+                    [$class: 'AmazonWebServicesCredentialsBinding', credentialsId: 'aws-ecr-creds']
+                ]) {
+                    sh '''#!/bin/bash
+                        set -euo pipefail
+                        ECR_REGISTRY="${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com" \
+                            PYTHON="$TOOLS/venv/bin/python" bash scripts/ci/publish_main.sh
+                    '''
+                }
             }
         }
 
