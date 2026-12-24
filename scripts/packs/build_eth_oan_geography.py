@@ -266,7 +266,7 @@ def main():
     ap.add_argument("--source", required=True, help="folder with the four Gen 1 CSVs")
     ap.add_argument("--polygons", required=True, help="OCHA pack to take polygons from (packs/ETH)")
     ap.add_argument("--out", required=True, help="the ETH-OAN pack folder (packs/ETH-OAN); must already exist")
-    ap.add_argument("--version", default="2026-12-07")
+    ap.add_argument("--version", default="2026-12-24")
     args = ap.parse_args()
 
     rows, source_sha = read_source(args.source)
