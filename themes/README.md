@@ -23,9 +23,11 @@ is the one image the theme can carry, and the portal shows it on the home page.
 Provenance: the farmer, crop and livestock images are the backgrounds those
 registries used to bake into their staff-ui images (crop was resized to 1200 px
 wide); the DA image is a generated illustration.
-The DA logo (`images/da-logo.png`) is the OAN logo, and so is the Farmer logo
-(`images/farmer-logo.png`), which replaced the OpenG2P logo. An entry's optional
-`favicon` is the registry's browser tab icon (`registry_favicon`); without one the
-staff portal falls back to the OpenG2P logo. `images/oan-icon.png` is the "o" of
-the OAN logo on a transparent 128 px square, the Farmer and DA tab icon until a
-square OAN icon is supplied.
+Every registry logo (`images/<registry>-logo.png`) is the ARTI (Ethiopian
+Agricultural and Rural Transformation Institute) alternate logo ("Ethiopian
+ARTI", 112 px tall, rendered from the ARTI vector artwork), which replaced the
+OpenG2P and OAN logos until the program and department logos are supplied. An
+entry's optional `favicon` is the registry's browser tab icon
+(`registry_favicon`); without one the staff portal falls back to the OpenG2P
+logo. `images/arti-icon.png` is the ARTI standalone sunrise symbol on a
+transparent 128 px square, the tab icon of every registry.
