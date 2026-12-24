@@ -17,7 +17,7 @@ the wrong woreda, sometimes in another region. The pack now loads Gen 1 as it is
   (`region_code`, `zone_code`, `woreda_code`).
 - The only units not in Gen 1 are the country root, `ET`, which MDS needs as a
   single root, and the "Other" units (see below). No Gen 1 code is `ET` or ends
-  in `_OTHER`; the build stops if one ever does.
+  in an "Other" suffix; the build stops if one ever does.
 - `pcode` is kept equal to the id, as the pack contract (validate_pack.py)
   requires, but here it is a Gen 1 code, not an OCHA P-code. `pcode_source`
   says `Gen 1` so nobody reads it as one. Gen 1's own `pcode` column is empty.
@@ -63,8 +63,9 @@ Anything else is left without a polygon and listed with the reason.
 Gen 1 and its ODK form let a woreda or kebele that is not in the list be typed
 ("other"). A picker can offer only units, so the pack adds one "Other" woreda
 under every zone and one "Other" kebele under every woreda (the "Other" woredas
-included): id `<parent>_OTHER`, mnemonic and display name `Other`,
-`pcode_source` `ETH-OAN`. They have no polygon and are not in review/.
+included): id `<zone>_OTHER_WOREDA` and `<woreda>_OTHER_KEBELE`, so the level is
+in the id; mnemonic and display name `Other`; `pcode_source` `ETH-OAN`. They have
+no polygon and are not in review/.
 
 Duplicate names
 ---------------
@@ -98,8 +99,9 @@ LEVEL_DISPLAY = {
 }
 COUNTRY = {"id": "ET", "name": "Ethiopia"}
 OWN_SOURCE = "Gen 1"
-OTHER = {"suffix": "_OTHER", "name": "Other", "source": "ETH-OAN"}
-OTHER_UNDER = {"zone": "woreda", "woreda": "kebele"}  # parent level -> the level its "Other" child is on
+OTHER = {"name": "Other", "source": "ETH-OAN"}
+# parent level -> (the level of its "Other" child, the child's id suffix)
+OTHER_UNDER = {"zone": ("woreda", "_OTHER_WOREDA"), "woreda": ("kebele", "_OTHER_KEBELE")}
 # Close enough to call two names the same place when the codes also agree.
 NAME_RATIO = 0.75
 # Words that vary between Gen 1 and OCHA without naming a different place.
@@ -168,8 +170,8 @@ def gen1_units(rows):
             raise SystemExit(f"{lvl} has an empty or padded code {code!r}")
         if code in seen or code == COUNTRY["id"]:
             raise SystemExit(f"code {code!r} is used twice (ids are unique across every level)")
-        if code.endswith(OTHER["suffix"]):
-            raise SystemExit(f"{lvl} {code!r}: codes ending in {OTHER['suffix']} are the \"Other\" units this script adds")
+        if any(code.endswith(suffix) for _, suffix in OTHER_UNDER.values()):
+            raise SystemExit(f"{lvl} {code!r}: the code ends like the \"Other\" units this script adds")
         seen.add(code)
         level_of[code] = lvl
     for lvl, code, _, parent in units:
@@ -266,7 +268,7 @@ def main():
     ap.add_argument("--source", required=True, help="folder with the four Gen 1 CSVs")
     ap.add_argument("--polygons", required=True, help="OCHA pack to take polygons from (packs/ETH)")
     ap.add_argument("--out", required=True, help="the ETH-OAN pack folder (packs/ETH-OAN); must already exist")
-    ap.add_argument("--version", default="2026-12-24")
+    ap.add_argument("--version", default="2026-12-24.1")
     args = ap.parse_args()
 
     rows, source_sha = read_source(args.source)
@@ -284,9 +286,9 @@ def main():
             "parent_level_value_id": parent, "pcode": code, "pcode_source": OWN_SOURCE, "display_name": name,
         })
     # An "Other" woreda under every zone, then an "Other" kebele under every woreda, its own included.
-    for parent_level, child_level in OTHER_UNDER.items():
+    for parent_level, (child_level, suffix) in OTHER_UNDER.items():
         for parent in [v["level_value_id"] for v in values if v["level_id"] == level_ids[parent_level]]:
-            code = parent + OTHER["suffix"]
+            code = parent + suffix
             values.append({
                 "level_value_id": code, "level_id": level_ids[child_level], "level_value_mnemonic": OTHER["name"],
                 "parent_level_value_id": parent, "pcode": code, "pcode_source": OTHER["source"],
