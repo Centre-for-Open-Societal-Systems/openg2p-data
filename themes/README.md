@@ -25,8 +25,11 @@ registries used to bake into their staff-ui images (crop was resized to 1200 px
 wide); the DA image is a generated illustration.
 Every registry logo (`images/<registry>-logo.png`) is the ARTI (Ethiopian
 Agricultural and Rural Transformation Institute) alternate logo ("Ethiopian
-ARTI", 112 px tall, rendered from the ARTI vector artwork), which replaced the
-OpenG2P and OAN logos until the program and department logos are supplied. An
+ARTI", 112 px tall, rendered from the ARTI vector artwork, with 112 px of
+transparent padding above and below), which replaced the
+OpenG2P and OAN logos until the program and department logos are supplied. The staff portal header draws a wide logo 96 px tall, so the padding makes
+the artwork show 32 px tall, like the commons Staff Portal. Keep the padding when
+replacing a logo. An
 entry's optional `favicon` is the registry's browser tab icon
 (`registry_favicon`); without one the staff portal falls back to the OpenG2P
 logo. `images/arti-icon.png` is the ARTI standalone sunrise symbol on a
