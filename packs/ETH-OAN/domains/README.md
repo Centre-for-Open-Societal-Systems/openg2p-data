@@ -42,6 +42,19 @@ code; a variety's `crop` is a `CROP_COMMODITY` code). `validate_pack.py` checks
 them. On an existing install, approve the `CROP_COMMODITY` draft before
 `SEED_VARIETY`'s, whose varieties refer to the new crops.
 
+`CROP_CALENDAR` says when each crop is planted, grows, matures and is harvested, by
+zone and season: one value per zone, crop and season (`CAL_ET0313_MAIZE_MEHER`), with
+`crop` (a `CROP_COMMODITY` code), `season` (a `CROP_SEASON` code), `region` and `zone`
+(admin area codes of this pack's geography) and, for each stage (`planting`,
+`vegetative`, `maturity`, `harvest`), a start and end month and day, read like the
+season windows. A stage with no dates in the source is left out, and `note` says what
+was read from the source and how. The dates are ATI's crop calendar for Amhara,
+Benishangul Gumuz and Gambela (shared 24 Dec 2026); the other regions are not in it
+yet. No registry reads the list yet. It comes from
+`scripts/packs/eth_oan_additions/domains/agriculture/crop_calendar.json`.
+`scripts/packs/test_crop_calendar.py` checks that each zone, crop and season has one
+value, that each zone sits in its region, and that every date is a real day.
+
 ETH-OAN also carries the COSS enrichment that used to be applied with SQL: Ethio-Seed / MoA fields
 on `CROP_COMMODITY` (`es_code`, `known_for`, `isolation_distance`, …), `CROP_CATEGORY`,
 `AGRO_ECOLOGICAL_ZONE`, `SEED_TYPE`, `SEED_VARIETY` and the livestock lists, `certification_status`
