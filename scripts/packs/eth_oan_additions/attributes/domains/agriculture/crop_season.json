@@ -1,7 +1,7 @@
 {
   "attribute_schema": {
     "type": "object",
-    "description": "The season's window, by month and day (the same every year). The registry adds the year from the crop year; a season whose end comes before its start runs past the year end. Placeholder dates from the usual rain calendar until the official dates are confirmed with ATI (G2R-923).",
+    "description": "The season's window, by month and day (the same every year). The registry adds the year from the crop year; a season whose end comes before its start runs past the year end. Dates from ATI's crop calendar (Amhara, Benishangul Gumuz and Gambela, shared 24 Dec 2026): the earliest planting start to the latest end of harvest of any crop and zone in that season (G2R-923).",
     "required": ["start_month", "start_day", "end_month", "end_day"],
     "properties": {
       "start_month": {"type": "integer", "title": "Start month", "minimum": 1, "maximum": 12},
@@ -12,8 +12,8 @@
     "additionalProperties": false
   },
   "values": {
-    "SEASON_MEHER": {"start_month": 6, "start_day": 1, "end_month": 9, "end_day": 30},
-    "SEASON_BELG": {"start_month": 2, "start_day": 1, "end_month": 5, "end_day": 31},
-    "SEASON_IRRIGATION": {"start_month": 10, "start_day": 1, "end_month": 1, "end_day": 31}
+    "SEASON_MEHER": {"start_month": 3, "start_day": 15, "end_month": 12, "end_day": 30},
+    "SEASON_BELG": {"start_month": 2, "start_day": 20, "end_month": 7, "end_day": 20},
+    "SEASON_IRRIGATION": {"start_month": 10, "start_day": 10, "end_month": 3, "end_day": 10}
   }
 }

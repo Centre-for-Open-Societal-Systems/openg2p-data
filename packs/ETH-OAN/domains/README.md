@@ -29,9 +29,10 @@ Belg (short rains) and irrigated dry-season production. Each list's codes carry 
 short list prefix (`SEASON_MEHER`, `SEV_HIGH`) so a code names its list on its own.
 `CROP_SEASON` carries each season's window as `start_month`, `start_day`, `end_month` and
 `end_day` (the same every year; the registry adds the year from the crop year, and a
-window whose end comes before its start runs past the year end). These are placeholder
-dates from the usual rain calendar (Meher 1 Jun - 30 Sep, Belg 1 Feb - 31 May,
-Irrigation 1 Oct - 31 Jan) until the official dates are confirmed with ATI. They come
+window whose end comes before its start runs past the year end). The dates come from
+ATI's crop calendar for Amhara, Benishangul Gumuz and Gambela (shared 24 Dec 2026): each
+season runs from the earliest planting start to the latest end of harvest of any crop and
+zone in it (Meher 15 Mar - 30 Dec, Belg 20 Feb - 20 Jul, Irrigation 10 Oct - 10 Mar). They come
 from `scripts/packs/eth_oan_additions/attributes/domains/agriculture/crop_season.json`.
 
 Crops follow the Ministry of Agriculture's crop variety list: `CROP_COMMODITY` has
