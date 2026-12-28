@@ -114,8 +114,8 @@
         "actual_yield": 8.5,
         "cultivation_type": "OXEN_TILLAGE",
         "land_prep_method": [
-          "TRADITIONAL_MARESHA_PLOUGHING",
-          "MANUAL_LEVELING"
+          "LPM_OXEN",
+          "LPM_MANUAL"
         ],
         "actual_seed_class": "SEED_IMPROVED",
         "actual_seed_source": "SEEDSRC_GOVERNMENT",
@@ -153,8 +153,8 @@
         "actual_yield": 19.8,
         "cultivation_type": "OXEN_TILLAGE",
         "land_prep_method": [
-          "TRADITIONAL_MARESHA_PLOUGHING",
-          "MANUAL_LEVELING"
+          "LPM_OXEN",
+          "LPM_MANUAL"
         ],
         "actual_seed_class": "SEED_IMPROVED",
         "actual_seed_source": "SEEDSRC_COOPERATIVE",
@@ -387,8 +387,8 @@
         "actual_yield": 15.4,
         "cultivation_type": "OXEN_TILLAGE",
         "land_prep_method": [
-          "TRADITIONAL_MARESHA_PLOUGHING",
-          "MANUAL_LEVELING"
+          "LPM_OXEN",
+          "LPM_MANUAL"
         ],
         "actual_seed_class": "SEED_IMPROVED",
         "actual_seed_source": "SEEDSRC_COOPERATIVE",
@@ -569,8 +569,8 @@
         "actual_yield": 10.5,
         "cultivation_type": "OXEN_TILLAGE",
         "land_prep_method": [
-          "TRADITIONAL_MARESHA_PLOUGHING",
-          "MANUAL_LEVELING"
+          "LPM_OXEN",
+          "LPM_MANUAL"
         ],
         "actual_seed_class": "SEED_IMPROVED",
         "actual_seed_source": "SEEDSRC_MARKET",
@@ -722,8 +722,8 @@
         "actual_yield": 40.5,
         "cultivation_type": "TRACTOR_PLOUGHING",
         "land_prep_method": [
-          "TRACTOR_DISC_MOLDBOARD_PLOUGHING",
-          "RIDGING_FURROWING"
+          "LPM_TRACTOR",
+          "LPM_OXEN"
         ],
         "actual_seed_class": "SEED_IMPROVED",
         "actual_seed_source": "SEEDSRC_GOVERNMENT",
@@ -919,8 +919,8 @@
         "actual_yield": 11.0,
         "cultivation_type": "OXEN_TILLAGE",
         "land_prep_method": [
-          "TRADITIONAL_MARESHA_PLOUGHING",
-          "MANUAL_LEVELING"
+          "LPM_OXEN",
+          "LPM_MANUAL"
         ],
         "actual_seed_class": "SEED_IMPROVED",
         "actual_seed_source": "SEEDSRC_COOPERATIVE",
@@ -1101,8 +1101,8 @@
         "actual_yield": 25.0,
         "cultivation_type": "OXEN_TILLAGE",
         "land_prep_method": [
-          "TRADITIONAL_MARESHA_PLOUGHING",
-          "MANUAL_LEVELING"
+          "LPM_OXEN",
+          "LPM_MANUAL"
         ],
         "actual_seed_class": "SEED_IMPROVED",
         "actual_seed_source": "SEEDSRC_COOPERATIVE",
@@ -1256,8 +1256,8 @@
         "actual_yield": 28.0,
         "cultivation_type": "TRACTOR_PLOUGHING",
         "land_prep_method": [
-          "TRACTOR_DISC_MOLDBOARD_PLOUGHING",
-          "RIDGING_FURROWING"
+          "LPM_TRACTOR",
+          "LPM_OXEN"
         ],
         "actual_seed_class": "SEED_IMPROVED",
         "actual_seed_source": "SEEDSRC_GOVERNMENT",
@@ -1393,8 +1393,8 @@
         "actual_yield": 33.0,
         "cultivation_type": "OXEN_TILLAGE",
         "land_prep_method": [
-          "TRADITIONAL_MARESHA_PLOUGHING",
-          "MANUAL_LEVELING"
+          "LPM_OXEN",
+          "LPM_MANUAL"
         ],
         "actual_seed_class": "SEED_IMPROVED",
         "actual_seed_source": "SEEDSRC_GOVERNMENT",
@@ -1571,8 +1571,8 @@
         "actual_yield": 72.0,
         "cultivation_type": "OXEN_TILLAGE",
         "land_prep_method": [
-          "TRADITIONAL_MARESHA_PLOUGHING",
-          "MANUAL_LEVELING"
+          "LPM_OXEN",
+          "LPM_MANUAL"
         ],
         "actual_seed_class": "SEED_IMPROVED",
         "actual_seed_source": "SEEDSRC_GOVERNMENT",
@@ -1610,8 +1610,8 @@
         "actual_yield": 18.0,
         "cultivation_type": "OXEN_TILLAGE",
         "land_prep_method": [
-          "TRADITIONAL_MARESHA_PLOUGHING",
-          "MANUAL_LEVELING"
+          "LPM_OXEN",
+          "LPM_MANUAL"
         ],
         "actual_seed_class": "SEED_IMPROVED",
         "actual_seed_source": "SEEDSRC_COOPERATIVE",
