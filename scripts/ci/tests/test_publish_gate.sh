@@ -67,6 +67,40 @@ attempt develop 0 BRANCH_NAME=develop
 attempt develop-push-image-set 0 BRANCH_NAME=develop PUSH_IMAGE=true
 attempt tag-build 0 BRANCH_NAME=v1.2.0 TAG_NAME=v1.2.0
 
+# main mode: only the main branch build may tag main's image, and a refused build makes no aws or docker call
+# (scripts/ci/publish_main.sh runs the gate before anything else that reaches ECR).
+attempt_main() {
+    local name=$1 want=$2; shift 2
+    local dir; dir=$(mktemp -d)
+    make_fakes "$dir"; : > "$dir/calls"
+    local envs=(env -u CHANGE_ID -u TAG_NAME -u BRANCH_NAME "$@")
+    PATH="$dir/bin:$PATH" STATE="$dir" "${envs[@]}" bash "$CI/publish_gate.sh" main > "$dir/gate.out" 2>&1
+    local grc=$?
+    if [ "$want" = 0 ]; then
+        if [ $grc -eq 0 ]; then echo "ok   main $name: gate allows the build"; else
+            echo "FAIL main $name: gate refused (exit $grc): $(cat "$dir/gate.out")"; fails=$((fails + 1)); fi
+        return
+    fi
+    if [ $grc -ne 0 ]; then echo "ok   main $name: gate refuses ($(head -1 "$dir/gate.out"))"; else
+        echo "FAIL main $name: gate allowed a build that must not publish from main"; fails=$((fails + 1)); fi
+    PATH="$dir/bin:$PATH" STATE="$dir" DIST="$dir" BUILD_NUMBER=3 ECR_REGISTRY=1.dkr.ecr.ap-south-1.amazonaws.com \
+        "${envs[@]}" bash "$CI/publish_main.sh" > "$dir/pub.out" 2>&1
+    if [ $? -ne 0 ] && [ ! -s "$dir/calls" ] && [ ! -e "$dir/image-main.json" ]; then
+        echo "ok   main $name: publish_main.sh stops with no aws or docker call"
+    else
+        echo "FAIL main $name: publish_main.sh went on:"; sed 's/^/     /' "$dir/pub.out" "$dir/calls"; fails=$((fails + 1))
+    fi
+}
+attempt_main main-branch 0 BRANCH_NAME=main
+attempt_main develop 1 BRANCH_NAME=develop
+attempt_main staging 1 BRANCH_NAME=staging
+attempt_main pull-request-into-main 1 BRANCH_NAME=PR-9 CHANGE_ID=9 CHANGE_TARGET=main
+attempt_main pull-request-named-main 1 BRANCH_NAME=main CHANGE_ID=9
+attempt_main tag-build 1 BRANCH_NAME=v1.2.0 TAG_NAME=v1.2.0
+attempt_main no-jenkins-environment 1
+if bash "$CI/publish_gate.sh" deploy > /dev/null 2>&1; then
+    echo "FAIL an unknown gate mode is accepted"; fails=$((fails + 1)); else echo "ok   an unknown gate mode is refused"; fi
+
 # The Jenkinsfile gates its build and push stages on develop and tags alone,
 # runs the gate before any ECR call, and offers no PUSH_IMAGE.
 guard=$(python3 "$CI/check_jenkinsfile.py" "$CI/../../Jenkinsfile" 2>&1); grc=$?
@@ -80,6 +114,19 @@ if ! grep -q "PUSH_IMAGE" "$tmp/Jenkinsfile"; then
 elif python3 "$CI/check_jenkinsfile.py" "$tmp/Jenkinsfile" > "$tmp/out" 2>&1 || ! grep -q "widens it" "$tmp/out"; then
     echo "FAIL guard does not reject a PUSH_IMAGE-gated push:"; sed 's/^/     /' "$tmp/out"; fails=$((fails + 1))
 else echo "ok   guard rejects a push gated on PUSH_IMAGE"; fi
+
+# The guard rejects a main stage that is gated on anything but main, or that builds an image.
+main_mutant() {
+    local name=$1 expr=$2 want=$3
+    sed "$expr" "$CI/../../Jenkinsfile" > "$tmp/Jenkinsfile.$name"
+    if cmp -s "$tmp/Jenkinsfile.$name" "$CI/../../Jenkinsfile"; then
+        echo "FAIL test setup: mutation $name changed nothing"; fails=$((fails + 1))
+    elif python3 "$CI/check_jenkinsfile.py" "$tmp/Jenkinsfile.$name" > "$tmp/out" 2>&1 || ! grep -q "$want" "$tmp/out"; then
+        echo "FAIL guard does not reject $name:"; sed 's/^/     /' "$tmp/out"; fails=$((fails + 1))
+    else echo "ok   guard rejects $name"; fi
+}
+main_mutant main-stage-on-develop "s#allOf { branch 'main'; not { changeRequest() } }#allOf { branch 'develop'; not { changeRequest() } }#" "is not gated exactly"
+main_mutant main-stage-builds 's#PYTHON="$TOOLS/venv/bin/python" bash scripts/ci/publish_main.sh#docker build -t x . \&\& bash scripts/ci/publish_main.sh#' "builds or pushes"
 
 [ $fails -eq 0 ] && echo "all publish gate cases pass" || echo "$fails publish gate case(s) failed"
 [ $fails -eq 0 ]

@@ -50,6 +50,14 @@ master-data-service commit (`MDS_REF`) are OCI labels on the image
 and `.source` / `.ref`) and are recorded with the digest in the build's
 `dist/image.json`. A published tag is never overwritten.
 
+**`main` publishes without building.** `main` changes only by a `staging` → `main` merge commit (pull requests into
+`staging` come from `develop` only, into `main` from `staging` only: `scripts/ci/check_promotion.sh`, in Jenkins and
+`pr-checks`). Jenkins' `Publish from main` stage (`scripts/ci/publish_main.sh`) requires `main`'s tree to be a staging
+commit's tree, finds the `<version>-develop.<build>` image whose `org.opencontainers.image.revision` has that tree (its
+packs were proven to be that code when it was built) and tags the same manifest `<version>-main.<build>`: same digest,
+nothing rebuilt, a tag never moved. The reference is in the build's `dist/image-main.json`. The branch `main` does not
+exist yet: an admin creates it from `staging` (and protects it) before the first release.
+
 CI stops there: it deploys and reseeds nothing, whatever its parameters. Seeding
 Master Data, a registry or the services is a separate, approved deployment that
 names the image by `repo:tag@digest` from `dist/image.json`
