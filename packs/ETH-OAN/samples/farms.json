@@ -122,9 +122,9 @@
     ],
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": true,
-      "cooperative_union_name": "Raya Farmers Cooperative Union",
+      "cooperative_union_name": "Hadnet raya",
       "is_farmer_cluster_member": true,
       "farmer_cluster_role": "lead",
       "primary_commodity": "teff"
@@ -206,7 +206,7 @@
     ],
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
@@ -234,7 +234,7 @@
     },
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
@@ -288,9 +288,9 @@
     },
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": true,
-      "cooperative_union_name": "Raya Farmers Cooperative Union",
+      "cooperative_union_name": "Hadnet raya",
       "is_farmer_cluster_member": true,
       "farmer_cluster_role": "member",
       "primary_commodity": "food_barley"
@@ -412,9 +412,9 @@
     ],
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": true,
-      "cooperative_union_name": "Raya Farmers Cooperative Union",
+      "cooperative_union_name": "Hadnet raya",
       "is_farmer_cluster_member": true,
       "farmer_cluster_role": "member",
       "primary_commodity": "sesame"
@@ -500,7 +500,7 @@
     ],
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
@@ -527,7 +527,7 @@
     },
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
@@ -646,9 +646,9 @@
     ],
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": true,
-      "cooperative_union_name": "Raya Farmers Cooperative Union",
+      "cooperative_union_name": "Hadnet raya",
       "is_farmer_cluster_member": true,
       "farmer_cluster_role": "member",
       "primary_commodity": "sorghum"
@@ -733,7 +733,7 @@
     ],
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
@@ -788,9 +788,9 @@
     },
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": true,
-      "cooperative_union_name": "Raya Farmers Cooperative Union",
+      "cooperative_union_name": "Hadnet raya",
       "is_farmer_cluster_member": true,
       "farmer_cluster_role": "member",
       "primary_commodity": "sesame"
@@ -932,9 +932,9 @@
     ],
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": true,
-      "cooperative_union_name": "Raya Farmers Cooperative Union",
+      "cooperative_union_name": "Hadnet raya",
       "is_farmer_cluster_member": true,
       "farmer_cluster_role": "member",
       "primary_commodity": "maize"
@@ -959,7 +959,7 @@
     },
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
@@ -1089,9 +1089,9 @@
     ],
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": true,
-      "cooperative_union_name": "Raya Farmers Cooperative Union",
+      "cooperative_union_name": "Hadnet raya",
       "is_farmer_cluster_member": true,
       "farmer_cluster_role": "member",
       "primary_commodity": "sorghum"
@@ -1233,9 +1233,9 @@
     ],
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": true,
-      "cooperative_union_name": "Raya Farmers Cooperative Union",
+      "cooperative_union_name": "Hadnet raya",
       "is_farmer_cluster_member": true,
       "farmer_cluster_role": "member",
       "primary_commodity": "CROP_BREAD_WHEAT"
@@ -1321,7 +1321,7 @@
     ],
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": false,
       "cooperative_union_name": "",
       "is_farmer_cluster_member": true,
@@ -1348,9 +1348,9 @@
     },
     "membership": {
       "is_primary_cooperative_member": true,
-      "primary_cooperative_name": "Tsehay Primary Cooperative",
+      "primary_cooperative_name": "Wegahita",
       "is_cooperative_union_member": true,
-      "cooperative_union_name": "Raya Farmers Cooperative Union",
+      "cooperative_union_name": "Hadnet raya",
       "is_farmer_cluster_member": true,
       "farmer_cluster_role": "member",
       "primary_commodity": "CROP_BREAD_WHEAT"

@@ -684,7 +684,7 @@ CROP_CODED = {
 CROP_LEFT_OUT = {
     "plot_category": "PLOT_CATEGORY", "ownership_type": "OWNERSHIP_TYPE", "crop_variety": "CROP_VARIETY",
     "water_source_method": "WATER_SOURCE_METHOD", "water_source_frequency": "WATER_SOURCE_FREQUENCY",
-    "land_prep_method": "LAND_PREPARATION_METHOD", "cultivation_type": "MACHINERY", "pest_type": "PEST",
+    "land_prep_method": "LAND_PREPARATION_METHOD", "cultivation_type": "FARM_MACHINERY", "pest_type": "PEST",
     "weed_type": "WEED", "disease_type": "CROP_DISEASE",
 }
 CROP_SECTIONS = ("planning", "clusters", "cultivation", "cultivation_clusters", "sowing", "infestations", "harvest")

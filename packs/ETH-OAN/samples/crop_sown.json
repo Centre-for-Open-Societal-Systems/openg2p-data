@@ -112,7 +112,7 @@
         "crop_latitude": "14.41155",
         "crop_longitude": "37.74388",
         "actual_yield": 8.5,
-        "cultivation_type": "OXEN_TILLAGE",
+        "cultivation_type": "other",
         "land_prep_method": [
           "LPM_OXEN",
           "LPM_MANUAL"
@@ -151,7 +151,7 @@
         "crop_latitude": "14.41355",
         "crop_longitude": "37.74588",
         "actual_yield": 19.8,
-        "cultivation_type": "OXEN_TILLAGE",
+        "cultivation_type": "other",
         "land_prep_method": [
           "LPM_OXEN",
           "LPM_MANUAL"
@@ -385,7 +385,7 @@
         "crop_latitude": "14.40385",
         "crop_longitude": "37.74538",
         "actual_yield": 15.4,
-        "cultivation_type": "OXEN_TILLAGE",
+        "cultivation_type": "other",
         "land_prep_method": [
           "LPM_OXEN",
           "LPM_MANUAL"
@@ -567,7 +567,7 @@
         "crop_latitude": "14.39237",
         "crop_longitude": "37.75106",
         "actual_yield": 10.5,
-        "cultivation_type": "OXEN_TILLAGE",
+        "cultivation_type": "other",
         "land_prep_method": [
           "LPM_OXEN",
           "LPM_MANUAL"
@@ -720,7 +720,7 @@
         "crop_latitude": "14.38527",
         "crop_longitude": "37.75216",
         "actual_yield": 40.5,
-        "cultivation_type": "TRACTOR_PLOUGHING",
+        "cultivation_type": "tractor",
         "land_prep_method": [
           "LPM_TRACTOR",
           "LPM_OXEN"
@@ -917,7 +917,7 @@
         "crop_latitude": "14.03115",
         "crop_longitude": "38.32242",
         "actual_yield": 11.0,
-        "cultivation_type": "OXEN_TILLAGE",
+        "cultivation_type": "other",
         "land_prep_method": [
           "LPM_OXEN",
           "LPM_MANUAL"
@@ -1099,7 +1099,7 @@
         "crop_latitude": "14.02475",
         "crop_longitude": "38.31392",
         "actual_yield": 25.0,
-        "cultivation_type": "OXEN_TILLAGE",
+        "cultivation_type": "other",
         "land_prep_method": [
           "LPM_OXEN",
           "LPM_MANUAL"
@@ -1254,7 +1254,7 @@
         "crop_latitude": "14.36692",
         "crop_longitude": "38.39413",
         "actual_yield": 28.0,
-        "cultivation_type": "TRACTOR_PLOUGHING",
+        "cultivation_type": "tractor",
         "land_prep_method": [
           "LPM_TRACTOR",
           "LPM_OXEN"
@@ -1391,7 +1391,7 @@
         "crop_latitude": "14.09601",
         "crop_longitude": "38.28974",
         "actual_yield": 33.0,
-        "cultivation_type": "OXEN_TILLAGE",
+        "cultivation_type": "other",
         "land_prep_method": [
           "LPM_OXEN",
           "LPM_MANUAL"
@@ -1569,7 +1569,7 @@
         "crop_latitude": "14.10532",
         "crop_longitude": "38.28183",
         "actual_yield": 72.0,
-        "cultivation_type": "OXEN_TILLAGE",
+        "cultivation_type": "other",
         "land_prep_method": [
           "LPM_OXEN",
           "LPM_MANUAL"
@@ -1608,7 +1608,7 @@
         "crop_latitude": "14.10732",
         "crop_longitude": "38.28383",
         "actual_yield": 18.0,
-        "cultivation_type": "OXEN_TILLAGE",
+        "cultivation_type": "other",
         "land_prep_method": [
           "LPM_OXEN",
           "LPM_MANUAL"
