@@ -159,6 +159,17 @@ class SampleCodeValuesTest(unittest.TestCase):
                         errors.append(f"{path.name} {rid} {field}: unmapped field")
         self.assertFalse(errors, "\n".join(errors))
 
+    def test_cluster_established_within_season(self):
+        """The crop registry refuses a cluster whose Establishing date lies outside its Start and End date."""
+        errors = []
+        for rec in _records(SAMPLES / "crop_sown.json"):
+            for sec in ("clusters", "cultivation_clusters"):
+                for row in rec.get(sec) or []:
+                    start, day, end = row.get("start_gc"), row.get("establishing_date"), row.get("end_gc")
+                    if day and ((start and day < start) or (end and day > end)):
+                        errors.append(f"crop_sown.json {rec.get('individual_id')} {sec}: establishing_date {day} not in {start} to {end}")
+        self.assertFalse(errors, "\n".join(errors))
+
     def test_dependent_lists_and_place_hierarchy(self):
         errors, comm, var = [], self.lists["CROP_COMMODITY"], self.lists["SEED_VARIETY"]
         vacc, ltype, breed = self.lists["VACCINE_TYPE"], self.lists["LIVESTOCK_TYPE"], self.lists["LIVESTOCK_BREED"]
