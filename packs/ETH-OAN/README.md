@@ -73,6 +73,8 @@ Gen1 rule (the OpenAgriNet farmer registry's code lists), list by list:
   Maize (Corn), Faba Bean, canal. 27 primary cooperatives keep their Gen1 (Amharic) name in
   Ethiopic script or ending in a separator (ሰገን, Hara Wazu T/D/B/B/D-, ...); they are listed in
   `manifest.json` (`list_checks`) so the list check accepts exactly those names.
+- One exception: 18 primary cooperatives that Gen1 spells with a double quote (No"O) show an
+  apostrophe (No'O), as the Farmer ODK form lists them. Their codes keep Gen1's spelling.
 
 `sources/gen1_alignment/crosswalk.csv` records, per Gen1 value, the Gen2 code before and after.
 Gen1 has two codes for Malt Barley (`malt_barley`, `malt`); the value takes `malt_barley`.
