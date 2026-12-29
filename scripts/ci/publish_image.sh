@@ -16,8 +16,8 @@
 #
 # A published tag names one image for good (OpenG2P's rule: a version is
 # published exactly once). So:
-#   - <tag> already in ECR (a re-run of the same build): keep the
-#     published image, push nothing, and report its digest.
+#   - <tag> already in ECR (a re-run of the same build): verify both commit
+#     labels, keep the published image, push nothing, and report its digest.
 #   - a further tag already in ECR: fine if it names the same digest, a failure
 #     if it names another image.
 # Writes $DIST/image.json: the reference to deploy, repo:tag@digest, for the
@@ -29,6 +29,7 @@ bash "$(dirname "${BASH_SOURCE[0]}")/publish_gate.sh" || exit 1
 local_image=$1 ecr_image=$2 tag=$3
 shift 3
 more_tags=("$@")
+rm -f "$DIST/image.json"
 
 # Digest the tag names in ECR, or nothing when the tag is not there. Any other
 # error (no permission, no repository) fails: an unknown answer must not be
@@ -46,7 +47,20 @@ published_digest() {
 }
 
 digest=$(published_digest "$tag")
+published_ref=
 if [ -n "$digest" ]; then
+    published_ref="$ecr_image@$digest"
+    docker pull "$published_ref" || { echo "FAIL could not pull $ecr_image:$tag@$digest to verify its commit labels" >&2; exit 1; }
+    inspect=$(docker image inspect "$published_ref") || {
+        echo "FAIL $ecr_image:$tag@$digest holds data commit <unreadable> and master-data-service commit <unreadable>; this build is data commit $DATA_SHA and master-data-service commit $MDS_SHA. Could not inspect its labels." >&2
+        exit 1
+    }
+    held_data=$(python3 -c 'import json,sys; print(json.loads(sys.stdin.read())[0].get("Config",{}).get("Labels",{}).get("org.opencontainers.image.revision") or "<missing>")' <<< "$inspect") || held_data='<unreadable>'
+    held_mds=$(python3 -c 'import json,sys; print(json.loads(sys.stdin.read())[0].get("Config",{}).get("Labels",{}).get("org.openg2p.master-data-service.revision") or "<missing>")' <<< "$inspect") || held_mds='<unreadable>'
+    if [ "$held_data" != "$DATA_SHA" ] || [ "$held_mds" != "$MDS_SHA" ]; then
+        echo "FAIL $ecr_image:$tag@$digest holds data commit $held_data and master-data-service commit $held_mds; this build is data commit $DATA_SHA and master-data-service commit $MDS_SHA. Raise the version in init.yaml." >&2
+        exit 1
+    fi
     echo "ok   $ecr_image:$tag is already published as $digest; not overwritten (this build's image is not pushed)"
     pushed=false
 else
@@ -73,8 +87,7 @@ for t in ${more_tags[@]+"${more_tags[@]}"}; do
     if [ "$pushed" = true ]; then
         src=$local_image
     else
-        src="$ecr_image@$digest"
-        docker pull "$src"
+        src=$published_ref
     fi
     docker tag "$src" "$ecr_image:$t"
     docker push "$ecr_image:$t"
