@@ -48,7 +48,8 @@ generates it. The tag holds no commit: the openg2p-data commit and the
 master-data-service commit (`MDS_REF`) are OCI labels on the image
 (`org.opencontainers.image.revision`, `org.openg2p.master-data-service.revision`
 and `.source` / `.ref`) and are recorded with the digest in the build's
-`dist/image.json`. A published tag is never overwritten.
+`dist/image.json`. A published tag is never overwritten: a build whose tag exists
+reuses that image only when both labels name its own commits, and fails otherwise.
 
 CI stops there: it deploys and reseeds nothing, whatever its parameters. Seeding
 Master Data, a registry or the services is a separate, approved deployment that
