@@ -89,7 +89,8 @@ fi
 
 # 2. The tag is already published (a re-run of the same build): labels match.
 if run republish 0 "$TAG=sha256:published"; then
-    expect republish "pulls once and pushes nothing" [ "$(grep -c '^pull ' "$RUN_DIR/log")" -eq 1 ] && ! grep -q '^push ' "$RUN_DIR/log"
+    expect republish "pulls once" [ "$(grep -c '^pull ' "$RUN_DIR/log")" -eq 1 ]
+    expect republish "pushes nothing" bash -c "! grep -q '^push ' '$RUN_DIR/log'"
     expect republish "keeps the published digest" [ "$(cat "$RUN_DIR/tags/$TAG")" = sha256:published ]
     expect republish "reports the published digest" [ "$(json x "['digest']")" = sha256:published ]
     expect republish "says it did not push" [ "$(json x "['pushed_by_this_build']")" = False ]
