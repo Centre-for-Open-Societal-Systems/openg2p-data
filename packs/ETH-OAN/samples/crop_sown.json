@@ -44,9 +44,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Yeshi Kebede",
-        "da_mobile_number": "0912148121",
+        "da_mobile_number": "0910000002",
         "supervisor_name": "Tadesse Berhanu",
-        "supervisor_mobile_number": "0952800638"
+        "supervisor_mobile_number": "0910000006"
       },
       {
         "land_ref": "L2",
@@ -85,9 +85,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Yeshi Kebede",
-        "da_mobile_number": "0912148121",
+        "da_mobile_number": "0910000002",
         "supervisor_name": "Tadesse Berhanu",
-        "supervisor_mobile_number": "0952800638"
+        "supervisor_mobile_number": "0910000006"
       }
     ],
     "clusters": [],
@@ -127,9 +127,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Yeshi Kebede",
-        "da_mobile_number": "0912148121",
+        "da_mobile_number": "0910000002",
         "supervisor_name": "Tadesse Berhanu",
-        "supervisor_mobile_number": "0952800638"
+        "supervisor_mobile_number": "0910000006"
       },
       {
         "is_planning_record_created": true,
@@ -166,9 +166,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Yeshi Kebede",
-        "da_mobile_number": "0912148121",
+        "da_mobile_number": "0910000002",
         "supervisor_name": "Tadesse Berhanu",
-        "supervisor_mobile_number": "0952800638"
+        "supervisor_mobile_number": "0910000006"
       }
     ],
     "cultivation_clusters": [],
@@ -188,9 +188,9 @@
         "fertilizer_qty": 25,
         "has_pest_disease": false,
         "da_name": "Yeshi Kebede",
-        "da_mobile_number": "0912148121",
+        "da_mobile_number": "0910000002",
         "supervisor_name": "Tadesse Berhanu",
-        "supervisor_mobile_number": "0952800638"
+        "supervisor_mobile_number": "0910000006"
       },
       {
         "land_ref": "L2",
@@ -207,9 +207,9 @@
         "fertilizer_qty": 90,
         "has_pest_disease": true,
         "da_name": "Yeshi Kebede",
-        "da_mobile_number": "0912148121",
+        "da_mobile_number": "0910000002",
         "supervisor_name": "Tadesse Berhanu",
-        "supervisor_mobile_number": "0952800638"
+        "supervisor_mobile_number": "0910000006"
       }
     ],
     "infestations": [
@@ -247,9 +247,9 @@
         "qty_stored": 3.0,
         "qty_sold": 5.0,
         "da_name": "Yeshi Kebede",
-        "da_mobile_number": "0912148121",
+        "da_mobile_number": "0910000002",
         "supervisor_name": "Tadesse Berhanu",
-        "supervisor_mobile_number": "0952800638"
+        "supervisor_mobile_number": "0910000006"
       },
       {
         "land_ref": "L2",
@@ -266,9 +266,9 @@
         "qty_stored": 8.0,
         "qty_sold": 11.0,
         "da_name": "Yeshi Kebede",
-        "da_mobile_number": "0912148121",
+        "da_mobile_number": "0910000002",
         "supervisor_name": "Tadesse Berhanu",
-        "supervisor_mobile_number": "0952800638"
+        "supervisor_mobile_number": "0910000006"
       }
     ]
   },
@@ -317,9 +317,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Tadesse Berhanu",
-        "da_mobile_number": "0952800638",
+        "da_mobile_number": "0910000006",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320"
+        "supervisor_mobile_number": "0910000001"
       }
     ],
     "clusters": [
@@ -347,9 +347,9 @@
         "water_source_frequency": "AS_NEEDED",
         "number_of_smallholders": 28,
         "da_name": "Tadesse Berhanu",
-        "da_mobile_number": "0952800638",
+        "da_mobile_number": "0910000006",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320",
+        "supervisor_mobile_number": "0910000001",
         "start_gc": "2026-05-13",
         "end_gc": "2026-12-31",
         "establishing_date": "2026-06-20",
@@ -400,9 +400,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Tadesse Berhanu",
-        "da_mobile_number": "0952800638",
+        "da_mobile_number": "0910000006",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320"
+        "supervisor_mobile_number": "0910000001"
       }
     ],
     "cultivation_clusters": [
@@ -430,9 +430,9 @@
         "water_source_frequency": "AS_NEEDED",
         "number_of_smallholders": 28,
         "da_name": "Tadesse Berhanu",
-        "da_mobile_number": "0952800638",
+        "da_mobile_number": "0910000006",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320",
+        "supervisor_mobile_number": "0910000001",
         "start_gc": "2026-06-11",
         "end_gc": "2026-12-31",
         "establishing_date": "2026-06-20",
@@ -465,9 +465,9 @@
         "cluster_has_pest_disease": false,
         "commodity": "sorghum",
         "da_name": "Tadesse Berhanu",
-        "da_mobile_number": "0952800638",
+        "da_mobile_number": "0910000006",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320"
+        "supervisor_mobile_number": "0910000001"
       }
     ],
     "infestations": [],
@@ -489,9 +489,9 @@
         "cluster_qty_stored": 6.0,
         "cluster_qty_sold": 8.0,
         "da_name": "Tadesse Berhanu",
-        "da_mobile_number": "0952800638",
+        "da_mobile_number": "0910000006",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320"
+        "supervisor_mobile_number": "0910000001"
       }
     ]
   },
@@ -540,9 +540,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Yeshi Kebede",
-        "da_mobile_number": "0912148121",
+        "da_mobile_number": "0910000002",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320"
+        "supervisor_mobile_number": "0910000001"
       }
     ],
     "clusters": [],
@@ -582,9 +582,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Yeshi Kebede",
-        "da_mobile_number": "0912148121",
+        "da_mobile_number": "0910000002",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320"
+        "supervisor_mobile_number": "0910000001"
       }
     ],
     "cultivation_clusters": [],
@@ -604,9 +604,9 @@
         "fertilizer_qty": 150,
         "has_pest_disease": true,
         "da_name": "Yeshi Kebede",
-        "da_mobile_number": "0912148121",
+        "da_mobile_number": "0910000002",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320"
+        "supervisor_mobile_number": "0910000001"
       }
     ],
     "infestations": [
@@ -642,9 +642,9 @@
         "qty_stored": 2.5,
         "qty_sold": 8.0,
         "da_name": "Yeshi Kebede",
-        "da_mobile_number": "0912148121",
+        "da_mobile_number": "0910000002",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320"
+        "supervisor_mobile_number": "0910000001"
       }
     ]
   },
@@ -693,9 +693,9 @@
         "water_source_method": "SPRINKLER",
         "water_source_frequency": "WEEKLY",
         "da_name": "Tadesse Berhanu",
-        "da_mobile_number": "0952800638",
+        "da_mobile_number": "0910000006",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320"
+        "supervisor_mobile_number": "0910000001"
       }
     ],
     "clusters": [],
@@ -735,9 +735,9 @@
         "water_source_method": "SPRINKLER",
         "water_source_frequency": "WEEKLY",
         "da_name": "Tadesse Berhanu",
-        "da_mobile_number": "0952800638",
+        "da_mobile_number": "0910000006",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320"
+        "supervisor_mobile_number": "0910000001"
       }
     ],
     "cultivation_clusters": [],
@@ -757,9 +757,9 @@
         "fertilizer_qty": 90,
         "has_pest_disease": true,
         "da_name": "Tadesse Berhanu",
-        "da_mobile_number": "0952800638",
+        "da_mobile_number": "0910000006",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320"
+        "supervisor_mobile_number": "0910000001"
       }
     ],
     "infestations": [
@@ -798,9 +798,9 @@
         "qty_stored": 12.0,
         "qty_sold": 24.0,
         "da_name": "Tadesse Berhanu",
-        "da_mobile_number": "0952800638",
+        "da_mobile_number": "0910000006",
         "supervisor_name": "Berhanu Abebe",
-        "supervisor_mobile_number": "0941923320"
+        "supervisor_mobile_number": "0910000001"
       }
     ]
   },
@@ -849,9 +849,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Bethlehem Dawit",
-        "da_mobile_number": "0920856921",
+        "da_mobile_number": "0910000010",
         "supervisor_name": "Tigist Mekonnen",
-        "supervisor_mobile_number": "0921118013"
+        "supervisor_mobile_number": "0910000014"
       }
     ],
     "clusters": [
@@ -879,9 +879,9 @@
         "water_source_frequency": "AS_NEEDED",
         "number_of_smallholders": 34,
         "da_name": "Bethlehem Dawit",
-        "da_mobile_number": "0920856921",
+        "da_mobile_number": "0910000010",
         "supervisor_name": "Tigist Mekonnen",
-        "supervisor_mobile_number": "0921118013",
+        "supervisor_mobile_number": "0910000014",
         "start_gc": "2026-05-15",
         "end_gc": "2026-12-31",
         "establishing_date": "2026-06-20",
@@ -932,9 +932,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Bethlehem Dawit",
-        "da_mobile_number": "0920856921",
+        "da_mobile_number": "0910000010",
         "supervisor_name": "Tigist Mekonnen",
-        "supervisor_mobile_number": "0921118013"
+        "supervisor_mobile_number": "0910000014"
       }
     ],
     "cultivation_clusters": [
@@ -962,9 +962,9 @@
         "water_source_frequency": "AS_NEEDED",
         "number_of_smallholders": 34,
         "da_name": "Bethlehem Dawit",
-        "da_mobile_number": "0920856921",
+        "da_mobile_number": "0910000010",
         "supervisor_name": "Tigist Mekonnen",
-        "supervisor_mobile_number": "0921118013",
+        "supervisor_mobile_number": "0910000014",
         "start_gc": "2026-06-14",
         "end_gc": "2026-12-31",
         "establishing_date": "2026-06-20",
@@ -997,9 +997,9 @@
         "cluster_has_pest_disease": false,
         "commodity": "sorghum",
         "da_name": "Bethlehem Dawit",
-        "da_mobile_number": "0920856921",
+        "da_mobile_number": "0910000010",
         "supervisor_name": "Tigist Mekonnen",
-        "supervisor_mobile_number": "0921118013"
+        "supervisor_mobile_number": "0910000014"
       }
     ],
     "infestations": [],
@@ -1021,9 +1021,9 @@
         "cluster_qty_stored": 4.0,
         "cluster_qty_sold": 6.5,
         "da_name": "Bethlehem Dawit",
-        "da_mobile_number": "0920856921",
+        "da_mobile_number": "0910000010",
         "supervisor_name": "Tigist Mekonnen",
-        "supervisor_mobile_number": "0921118013"
+        "supervisor_mobile_number": "0910000014"
       }
     ]
   },
@@ -1072,9 +1072,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Abebe Berhanu",
-        "da_mobile_number": "0959031795",
+        "da_mobile_number": "0910000009",
         "supervisor_name": "Tigist Mekonnen",
-        "supervisor_mobile_number": "0921118013"
+        "supervisor_mobile_number": "0910000014"
       }
     ],
     "clusters": [],
@@ -1114,9 +1114,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Abebe Berhanu",
-        "da_mobile_number": "0959031795",
+        "da_mobile_number": "0910000009",
         "supervisor_name": "Tigist Mekonnen",
-        "supervisor_mobile_number": "0921118013"
+        "supervisor_mobile_number": "0910000014"
       }
     ],
     "cultivation_clusters": [],
@@ -1136,9 +1136,9 @@
         "fertilizer_qty": 100,
         "has_pest_disease": true,
         "da_name": "Abebe Berhanu",
-        "da_mobile_number": "0959031795",
+        "da_mobile_number": "0910000009",
         "supervisor_name": "Tigist Mekonnen",
-        "supervisor_mobile_number": "0921118013"
+        "supervisor_mobile_number": "0910000014"
       }
     ],
     "infestations": [
@@ -1176,9 +1176,9 @@
         "qty_stored": 10.0,
         "qty_sold": 14.0,
         "da_name": "Abebe Berhanu",
-        "da_mobile_number": "0959031795",
+        "da_mobile_number": "0910000009",
         "supervisor_name": "Tigist Mekonnen",
-        "supervisor_mobile_number": "0921118013"
+        "supervisor_mobile_number": "0910000014"
       }
     ]
   },
@@ -1227,9 +1227,9 @@
         "water_source_method": "SPRINKLER",
         "water_source_frequency": "WEEKLY",
         "da_name": "Abebe Berhanu",
-        "da_mobile_number": "0959031795",
+        "da_mobile_number": "0910000009",
         "supervisor_name": "Bethlehem Dawit",
-        "supervisor_mobile_number": "0920856921"
+        "supervisor_mobile_number": "0910000010"
       }
     ],
     "clusters": [],
@@ -1269,9 +1269,9 @@
         "water_source_method": "SPRINKLER",
         "water_source_frequency": "WEEKLY",
         "da_name": "Abebe Berhanu",
-        "da_mobile_number": "0959031795",
+        "da_mobile_number": "0910000009",
         "supervisor_name": "Bethlehem Dawit",
-        "supervisor_mobile_number": "0920856921"
+        "supervisor_mobile_number": "0910000010"
       }
     ],
     "cultivation_clusters": [],
@@ -1291,9 +1291,9 @@
         "fertilizer_qty": 35,
         "has_pest_disease": false,
         "da_name": "Abebe Berhanu",
-        "da_mobile_number": "0959031795",
+        "da_mobile_number": "0910000009",
         "supervisor_name": "Bethlehem Dawit",
-        "supervisor_mobile_number": "0920856921"
+        "supervisor_mobile_number": "0910000010"
       }
     ],
     "infestations": [],
@@ -1313,9 +1313,9 @@
         "qty_stored": 9.0,
         "qty_sold": 17.0,
         "da_name": "Abebe Berhanu",
-        "da_mobile_number": "0959031795",
+        "da_mobile_number": "0910000009",
         "supervisor_name": "Bethlehem Dawit",
-        "supervisor_mobile_number": "0920856921"
+        "supervisor_mobile_number": "0910000010"
       }
     ]
   },
@@ -1364,9 +1364,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Bekele Mulugeta",
-        "da_mobile_number": "0936065802",
+        "da_mobile_number": "0910000018",
         "supervisor_name": "Selamawit Dawit",
-        "supervisor_mobile_number": "0925577406"
+        "supervisor_mobile_number": "0910000019"
       }
     ],
     "clusters": [],
@@ -1406,9 +1406,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Bekele Mulugeta",
-        "da_mobile_number": "0936065802",
+        "da_mobile_number": "0910000018",
         "supervisor_name": "Selamawit Dawit",
-        "supervisor_mobile_number": "0925577406"
+        "supervisor_mobile_number": "0910000019"
       }
     ],
     "cultivation_clusters": [],
@@ -1428,9 +1428,9 @@
         "fertilizer_qty": 150,
         "has_pest_disease": false,
         "da_name": "Bekele Mulugeta",
-        "da_mobile_number": "0936065802",
+        "da_mobile_number": "0910000018",
         "supervisor_name": "Selamawit Dawit",
-        "supervisor_mobile_number": "0925577406"
+        "supervisor_mobile_number": "0910000019"
       }
     ],
     "infestations": [],
@@ -1450,9 +1450,9 @@
         "qty_stored": 13.0,
         "qty_sold": 18.0,
         "da_name": "Bekele Mulugeta",
-        "da_mobile_number": "0936065802",
+        "da_mobile_number": "0910000018",
         "supervisor_name": "Selamawit Dawit",
-        "supervisor_mobile_number": "0925577406"
+        "supervisor_mobile_number": "0910000019"
       }
     ]
   },
@@ -1501,9 +1501,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Selamawit Dawit",
-        "da_mobile_number": "0925577406",
+        "da_mobile_number": "0910000019",
         "supervisor_name": "Aster Mulugeta",
-        "supervisor_mobile_number": "0964815374"
+        "supervisor_mobile_number": "0910000016"
       },
       {
         "land_ref": "L2",
@@ -1542,9 +1542,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Selamawit Dawit",
-        "da_mobile_number": "0925577406",
+        "da_mobile_number": "0910000019",
         "supervisor_name": "Aster Mulugeta",
-        "supervisor_mobile_number": "0964815374"
+        "supervisor_mobile_number": "0910000016"
       }
     ],
     "clusters": [],
@@ -1584,9 +1584,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Selamawit Dawit",
-        "da_mobile_number": "0925577406",
+        "da_mobile_number": "0910000019",
         "supervisor_name": "Aster Mulugeta",
-        "supervisor_mobile_number": "0964815374"
+        "supervisor_mobile_number": "0910000016"
       },
       {
         "is_planning_record_created": true,
@@ -1623,9 +1623,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Selamawit Dawit",
-        "da_mobile_number": "0925577406",
+        "da_mobile_number": "0910000019",
         "supervisor_name": "Aster Mulugeta",
-        "supervisor_mobile_number": "0964815374"
+        "supervisor_mobile_number": "0910000016"
       }
     ],
     "cultivation_clusters": [],
@@ -1645,9 +1645,9 @@
         "fertilizer_qty": 480,
         "has_pest_disease": true,
         "da_name": "Selamawit Dawit",
-        "da_mobile_number": "0925577406",
+        "da_mobile_number": "0910000019",
         "supervisor_name": "Aster Mulugeta",
-        "supervisor_mobile_number": "0964815374"
+        "supervisor_mobile_number": "0910000016"
       },
       {
         "land_ref": "L2",
@@ -1664,9 +1664,9 @@
         "fertilizer_qty": 90,
         "has_pest_disease": false,
         "da_name": "Selamawit Dawit",
-        "da_mobile_number": "0925577406",
+        "da_mobile_number": "0910000019",
         "supervisor_name": "Aster Mulugeta",
-        "supervisor_mobile_number": "0964815374"
+        "supervisor_mobile_number": "0910000016"
       }
     ],
     "infestations": [
@@ -1704,9 +1704,9 @@
         "qty_stored": 22.0,
         "qty_sold": 48.0,
         "da_name": "Selamawit Dawit",
-        "da_mobile_number": "0925577406",
+        "da_mobile_number": "0910000019",
         "supervisor_name": "Aster Mulugeta",
-        "supervisor_mobile_number": "0964815374"
+        "supervisor_mobile_number": "0910000016"
       },
       {
         "land_ref": "L2",
@@ -1723,9 +1723,9 @@
         "qty_stored": 7.0,
         "qty_sold": 10.0,
         "da_name": "Selamawit Dawit",
-        "da_mobile_number": "0925577406",
+        "da_mobile_number": "0910000019",
         "supervisor_name": "Aster Mulugeta",
-        "supervisor_mobile_number": "0964815374"
+        "supervisor_mobile_number": "0910000016"
       }
     ]
   },
@@ -1774,9 +1774,9 @@
         "water_source_method": "SURFACE",
         "water_source_frequency": "AS_NEEDED",
         "da_name": "Bekele Mulugeta",
-        "da_mobile_number": "0936065802",
+        "da_mobile_number": "0910000018",
         "supervisor_name": "Aster Mulugeta",
-        "supervisor_mobile_number": "0964815374"
+        "supervisor_mobile_number": "0910000016"
       }
     ],
     "clusters": [],

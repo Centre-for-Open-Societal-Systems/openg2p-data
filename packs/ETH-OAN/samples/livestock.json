@@ -3,9 +3,9 @@
     "individual_id": "ETH-IND-0001",
     "survey_personnel": {
       "surveyor_name": "Yeshi Kebede",
-      "surveyor_mobile_number": "0912148121",
+      "surveyor_mobile_number": "0910000002",
       "supervisor_name": "Tadesse Berhanu",
-      "supervisor_mobile_number": "0952800638"
+      "supervisor_mobile_number": "0910000006"
     },
     "location": {
       "latitude": 14.41125,
@@ -125,9 +125,9 @@
     "individual_id": "ETH-IND-0002",
     "survey_personnel": {
       "surveyor_name": "Tadesse Berhanu",
-      "surveyor_mobile_number": "0952800638",
+      "surveyor_mobile_number": "0910000006",
       "supervisor_name": "Berhanu Abebe",
-      "supervisor_mobile_number": "0941923320"
+      "supervisor_mobile_number": "0910000001"
     },
     "location": {
       "latitude": 14.40355,
@@ -285,9 +285,9 @@
     "individual_id": "ETH-IND-0006",
     "survey_personnel": {
       "surveyor_name": "Yeshi Kebede",
-      "surveyor_mobile_number": "0912148121",
+      "surveyor_mobile_number": "0910000002",
       "supervisor_name": "Berhanu Abebe",
-      "supervisor_mobile_number": "0941923320"
+      "supervisor_mobile_number": "0910000001"
     },
     "location": {
       "latitude": 14.39207,
@@ -390,9 +390,9 @@
     "individual_id": "ETH-IND-0007",
     "survey_personnel": {
       "surveyor_name": "Tadesse Berhanu",
-      "surveyor_mobile_number": "0952800638",
+      "surveyor_mobile_number": "0910000006",
       "supervisor_name": "Berhanu Abebe",
-      "supervisor_mobile_number": "0941923320"
+      "supervisor_mobile_number": "0910000001"
     },
     "location": {
       "latitude": 14.38497,
@@ -554,9 +554,9 @@
     "individual_id": "ETH-IND-0009",
     "survey_personnel": {
       "surveyor_name": "Bethlehem Dawit",
-      "surveyor_mobile_number": "0920856921",
+      "surveyor_mobile_number": "0910000010",
       "supervisor_name": "Tigist Mekonnen",
-      "supervisor_mobile_number": "0921118013"
+      "supervisor_mobile_number": "0910000014"
     },
     "location": {
       "latitude": 14.03085,
@@ -585,9 +585,9 @@
     "individual_id": "ETH-IND-0010",
     "survey_personnel": {
       "surveyor_name": "Abebe Berhanu",
-      "surveyor_mobile_number": "0959031795",
+      "surveyor_mobile_number": "0910000009",
       "supervisor_name": "Tigist Mekonnen",
-      "supervisor_mobile_number": "0921118013"
+      "supervisor_mobile_number": "0910000014"
     },
     "location": {
       "latitude": 14.02445,
@@ -628,9 +628,9 @@
     "individual_id": "ETH-IND-0014",
     "survey_personnel": {
       "surveyor_name": "Abebe Berhanu",
-      "surveyor_mobile_number": "0959031795",
+      "surveyor_mobile_number": "0910000009",
       "supervisor_name": "Bethlehem Dawit",
-      "supervisor_mobile_number": "0920856921"
+      "supervisor_mobile_number": "0910000010"
     },
     "location": {
       "latitude": 14.36662,
@@ -668,9 +668,9 @@
     "individual_id": "ETH-IND-0016",
     "survey_personnel": {
       "surveyor_name": "Bekele Mulugeta",
-      "surveyor_mobile_number": "0936065802",
+      "surveyor_mobile_number": "0910000018",
       "supervisor_name": "Selamawit Dawit",
-      "supervisor_mobile_number": "0925577406"
+      "supervisor_mobile_number": "0910000019"
     },
     "location": {
       "latitude": 14.09571,
@@ -778,9 +778,9 @@
     "individual_id": "ETH-IND-0018",
     "survey_personnel": {
       "surveyor_name": "Selamawit Dawit",
-      "surveyor_mobile_number": "0925577406",
+      "surveyor_mobile_number": "0910000019",
       "supervisor_name": "Aster Mulugeta",
-      "supervisor_mobile_number": "0964815374"
+      "supervisor_mobile_number": "0910000016"
     },
     "location": {
       "latitude": 14.10502,
@@ -918,9 +918,9 @@
     "individual_id": "ETH-IND-0019",
     "survey_personnel": {
       "surveyor_name": "Bekele Mulugeta",
-      "surveyor_mobile_number": "0936065802",
+      "surveyor_mobile_number": "0910000018",
       "supervisor_name": "Aster Mulugeta",
-      "supervisor_mobile_number": "0964815374"
+      "supervisor_mobile_number": "0910000016"
     },
     "location": {
       "latitude": 14.09692,
